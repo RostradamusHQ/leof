@@ -1,0 +1,40 @@
+[
+  {
+    "transaction_id": "1436767294616240128",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 14,
+    "roster_ids": [
+      7
+    ],
+    "adds": {
+      "12571": 7
+    },
+    "drops": {
+      "5847": 7
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1796914526184,
+    "status_updated": 1796918759290
+  },
+  {
+    "transaction_id": "1436442048671535104",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 14,
+    "roster_ids": [
+      2
+    ],
+    "adds": {
+      "6141": 2
+    },
+    "drops": {
+      "12646": 2
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1796836981507,
+    "status_updated": 1796918759290
+  }
+]

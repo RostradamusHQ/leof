@@ -1105,7 +1105,7 @@
     "label": "Get ARich or Die Trying",
     "on_taxi": false,
     "on_reserve": false,
-    "on_current_starters": false,
+    "on_current_starters": true,
     "snapshot": "2026 Sleeper roster file"
   },
   "original_draft": {

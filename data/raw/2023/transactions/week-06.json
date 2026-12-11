@@ -454,24 +454,24 @@
     "draft_picks": [
       {
         "round": 1,
-        "season": "2024",
         "league_id": null,
+        "season": "2024",
         "roster_id": 10,
         "owner_id": 2,
         "previous_owner_id": 10
       },
       {
         "round": 1,
-        "season": "2025",
         "league_id": null,
+        "season": "2025",
         "roster_id": 10,
         "owner_id": 2,
         "previous_owner_id": 10
       },
       {
         "round": 3,
-        "season": "2025",
         "league_id": null,
+        "season": "2025",
         "roster_id": 2,
         "owner_id": 10,
         "previous_owner_id": 2
@@ -518,8 +518,8 @@
     "draft_picks": [
       {
         "round": 4,
-        "season": "2024",
         "league_id": null,
+        "season": "2024",
         "roster_id": 2,
         "owner_id": 1,
         "previous_owner_id": 2

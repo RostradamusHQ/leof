@@ -210,8 +210,8 @@
     "draft_picks": [
       {
         "round": 2,
-        "season": "2024",
         "league_id": null,
+        "season": "2024",
         "roster_id": 5,
         "owner_id": 2,
         "previous_owner_id": 5

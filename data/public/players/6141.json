@@ -98,7 +98,16 @@
   "proven_points_in_listed_weeks": 22.0,
   "proven_points_as_starter": 13.0,
   "stats_are_partial": true,
-  "current_franchise": null,
+  "current_franchise": {
+    "roster_id": 2,
+    "display_name": "Odog689",
+    "team_name": "Get ARich or Die Trying",
+    "label": "Get ARich or Die Trying",
+    "on_taxi": false,
+    "on_reserve": false,
+    "on_current_starters": false,
+    "snapshot": "2026 Sleeper roster file"
+  },
   "original_draft": null,
   "timeline": [
     {
@@ -224,6 +233,37 @@
         "label": "Joe Buck Yourself"
       },
       "label": "Dropped as part of a waiver claim by Joe Buck Yourself in 2026 week 13 (2026-12-02 17:54:14 EST)."
+    },
+    {
+      "kind": "waiver_add",
+      "txn_type": "waiver",
+      "role": "add",
+      "season": "2026",
+      "week": 14,
+      "created_local": "2026-12-09 12:23:01 EST",
+      "roster_id": 2,
+      "from_roster_id": null,
+      "to_roster_id": 2,
+      "transaction_id": "1436442048671535104",
+      "trade_path": null,
+      "draft_path": null,
+      "pick_no": null,
+      "round": null,
+      "waiver_budget": null,
+      "trade": null,
+      "franchise": {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "Get ARich or Die Trying",
+        "label": "Get ARich or Die Trying"
+      },
+      "to_franchise": {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "Get ARich or Die Trying",
+        "label": "Get ARich or Die Trying"
+      },
+      "label": "Added on waivers by Get ARich or Die Trying in 2026 week 14 (2026-12-09 12:23:01 EST)."
     }
   ],
   "ownership": [
@@ -275,6 +315,28 @@
           "name": "Joe Buck Yourself"
         }
       ],
+      "unproven": false
+    },
+    {
+      "roster_id": 2,
+      "display_name": "Odog689",
+      "team_name": "Get ARich or Die Trying",
+      "label": "Get ARich or Die Trying",
+      "from_season": "2026",
+      "from_week": 14,
+      "from_local": "2026-12-09 12:23:01 EST",
+      "to_season": "2026",
+      "to_week": null,
+      "to_local": null,
+      "how_acquired": "Waiver claim",
+      "how_departed": "Still on the current (2026) Sleeper roster file",
+      "acquired_unproven": false,
+      "departed_unproven": false,
+      "is_current": true,
+      "notes": [
+        "Offseason continuity between seasons is inferred from consecutive appearances and the absence of a completed drop; Sleeper files do not record an offseason roster snapshot for each week."
+      ],
+      "team_names_seen": [],
       "unproven": false
     }
   ],
