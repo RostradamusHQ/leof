@@ -1,0 +1,657 @@
+[
+  {
+    "transaction_id": "1020239804992167936",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      3
+    ],
+    "adds": {
+      "1833": 3
+    },
+    "drops": null,
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697606633950,
+    "status_updated": 1697641233439
+  },
+  {
+    "transaction_id": "1020211214762196992",
+    "type": "free_agent",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      9
+    ],
+    "adds": null,
+    "drops": {
+      "4223": 9
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697599817508,
+    "status_updated": 1697599817508
+  },
+  {
+    "transaction_id": "1020146730299424768",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      2
+    ],
+    "adds": {
+      "6955": 2
+    },
+    "drops": {
+      "8153": 2
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697584443214,
+    "status_updated": 1697641233439
+  },
+  {
+    "transaction_id": "1020087800361795584",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      6
+    ],
+    "adds": {
+      "947": 6
+    },
+    "drops": {
+      "6853": 6
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697570393222,
+    "status_updated": 1697641233439
+  },
+  {
+    "transaction_id": "1020044868954963968",
+    "type": "free_agent",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      5
+    ],
+    "adds": null,
+    "drops": {
+      "10898": 5
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697560157577,
+    "status_updated": 1697560157577
+  },
+  {
+    "transaction_id": "1020040006934736896",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      12
+    ],
+    "adds": {
+      "7627": 12
+    },
+    "drops": {
+      "5841": 12
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697558998381,
+    "status_updated": 1697641233439
+  },
+  {
+    "transaction_id": "1020037779364909056",
+    "type": "trade",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      9,
+      12
+    ],
+    "adds": {
+      "1166": 12,
+      "4098": 9,
+      "8162": 9
+    },
+    "drops": {
+      "1166": 9,
+      "4098": 12,
+      "8162": 12
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697558467287,
+    "status_updated": 1698724232308
+  },
+  {
+    "transaction_id": "1020024521018941440",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      7
+    ],
+    "adds": {
+      "7765": 7
+    },
+    "drops": {
+      "6124": 7
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697555306251,
+    "status_updated": 1697641233439
+  },
+  {
+    "transaction_id": "1020005763906953216",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      2
+    ],
+    "adds": {
+      "5348": 2
+    },
+    "drops": {
+      "11370": 2
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697550834207,
+    "status_updated": 1697641233439
+  },
+  {
+    "transaction_id": "1019787002914848768",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      8
+    ],
+    "adds": {
+      "8280": 8
+    },
+    "drops": {
+      "8286": 8
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697498677522,
+    "status_updated": 1697641233439
+  },
+  {
+    "transaction_id": "1019785888878002176",
+    "type": "free_agent",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      8
+    ],
+    "adds": null,
+    "drops": {
+      "8188": 8
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697498411915,
+    "status_updated": 1697498411915
+  },
+  {
+    "transaction_id": "1019273062770548736",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      10
+    ],
+    "adds": {
+      "7064": 10
+    },
+    "drops": null,
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697376144643,
+    "status_updated": 1697382007958
+  },
+  {
+    "transaction_id": "1018970472697905152",
+    "type": "free_agent",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      10
+    ],
+    "adds": null,
+    "drops": {
+      "6291": 10
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697304001548,
+    "status_updated": 1697304001548
+  },
+  {
+    "transaction_id": "1018706832350691328",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      5
+    ],
+    "adds": {
+      "5906": 5
+    },
+    "drops": null,
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697241144791,
+    "status_updated": 1697295658289
+  },
+  {
+    "transaction_id": "1018611339792654336",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      8
+    ],
+    "adds": {
+      "10860": 8
+    },
+    "drops": {
+      "8111": 8
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697218377591,
+    "status_updated": 1697295658289
+  },
+  {
+    "transaction_id": "1018602296747311104",
+    "type": "free_agent",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      10
+    ],
+    "adds": null,
+    "drops": {
+      "4464": 10
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697216221561,
+    "status_updated": 1697216221561
+  },
+  {
+    "transaction_id": "1018602177943805952",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      10
+    ],
+    "adds": {
+      "8255": 10
+    },
+    "drops": null,
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697216193236,
+    "status_updated": 1697295658289
+  },
+  {
+    "transaction_id": "1018601109289684992",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      10
+    ],
+    "adds": {
+      "6885": 10
+    },
+    "drops": null,
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697215938449,
+    "status_updated": 1697295658289
+  },
+  {
+    "transaction_id": "1018600123871428608",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      5
+    ],
+    "adds": {
+      "10898": 5
+    },
+    "drops": {
+      "8476": 5
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697215703507,
+    "status_updated": 1697295658289
+  },
+  {
+    "transaction_id": "1018516154060570624",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      3
+    ],
+    "adds": {
+      "7496": 3
+    },
+    "drops": {
+      "5374": 3
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697195683544,
+    "status_updated": 1697209251050
+  },
+  {
+    "transaction_id": "1018515589851070464",
+    "type": "free_agent",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      3
+    ],
+    "adds": null,
+    "drops": {
+      "4381": 3
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697195549026,
+    "status_updated": 1697195549026
+  },
+  {
+    "transaction_id": "1018247533606387712",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      1
+    ],
+    "adds": {
+      "2359": 1
+    },
+    "drops": null,
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697131639437,
+    "status_updated": 1697209251050
+  },
+  {
+    "transaction_id": "1018239404961255424",
+    "type": "free_agent",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      5
+    ],
+    "adds": null,
+    "drops": {
+      "7677": 5
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697129701417,
+    "status_updated": 1697129701417
+  },
+  {
+    "transaction_id": "1018226060711776256",
+    "type": "free_agent",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      2
+    ],
+    "adds": null,
+    "drops": {
+      "7565": 2
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697126519900,
+    "status_updated": 1697126519900
+  },
+  {
+    "transaction_id": "1018223764724686848",
+    "type": "trade",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      2,
+      10
+    ],
+    "adds": {
+      "5870": 2,
+      "7591": 10,
+      "9757": 2
+    },
+    "drops": {
+      "5870": 10,
+      "7591": 2,
+      "9757": 10
+    },
+    "draft_picks": [
+      {
+        "round": 1,
+        "season": "2024",
+        "league_id": null,
+        "roster_id": 10,
+        "owner_id": 2,
+        "previous_owner_id": 10
+      },
+      {
+        "round": 1,
+        "season": "2025",
+        "league_id": null,
+        "roster_id": 10,
+        "owner_id": 2,
+        "previous_owner_id": 10
+      },
+      {
+        "round": 3,
+        "season": "2025",
+        "league_id": null,
+        "roster_id": 2,
+        "owner_id": 10,
+        "previous_owner_id": 2
+      }
+    ],
+    "waiver_budget": [],
+    "created": 1697125972494,
+    "status_updated": 1697126165508
+  },
+  {
+    "transaction_id": "1018222481347268608",
+    "type": "free_agent",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      3
+    ],
+    "adds": null,
+    "drops": {
+      "9501": 3
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697125666513,
+    "status_updated": 1697125666513
+  },
+  {
+    "transaction_id": "1018191337847398400",
+    "type": "trade",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      1,
+      2
+    ],
+    "adds": {
+      "6783": 1,
+      "9488": 2
+    },
+    "drops": {
+      "6783": 2,
+      "9488": 1
+    },
+    "draft_picks": [
+      {
+        "round": 4,
+        "season": "2024",
+        "league_id": null,
+        "roster_id": 2,
+        "owner_id": 1,
+        "previous_owner_id": 2
+      }
+    ],
+    "waiver_budget": [],
+    "created": 1697118241324,
+    "status_updated": 1697119093996
+  },
+  {
+    "transaction_id": "1018190554645057536",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      2
+    ],
+    "adds": {
+      "11370": 2
+    },
+    "drops": null,
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697118054594,
+    "status_updated": 1697122832793
+  },
+  {
+    "transaction_id": "1018190279037370368",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      2
+    ],
+    "adds": {
+      "2036": 2
+    },
+    "drops": {
+      "5049": 2
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697117988884,
+    "status_updated": 1697122832793
+  },
+  {
+    "transaction_id": "1017946863535788032",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      11
+    ],
+    "adds": {
+      "5121": 11
+    },
+    "drops": null,
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697059954106,
+    "status_updated": 1697122832793
+  },
+  {
+    "transaction_id": "1017921424729800704",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      7
+    ],
+    "adds": {
+      "6124": 7
+    },
+    "drops": {
+      "7765": 7
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697053889022,
+    "status_updated": 1697122832793
+  },
+  {
+    "transaction_id": "1017915083441135616",
+    "type": "free_agent",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      5
+    ],
+    "adds": null,
+    "drops": {
+      "8280": 5
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697052377141,
+    "status_updated": 1697052377141
+  },
+  {
+    "transaction_id": "1017817306602307584",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      10
+    ],
+    "adds": {
+      "4335": 10
+    },
+    "drops": {
+      "6799": 10
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697029065326,
+    "status_updated": 1697036421597
+  },
+  {
+    "transaction_id": "1017746439444811776",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 6,
+    "roster_ids": [
+      8
+    ],
+    "adds": {
+      "5917": 8
+    },
+    "drops": null,
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1697012169279,
+    "status_updated": 1697036421597
+  }
+]

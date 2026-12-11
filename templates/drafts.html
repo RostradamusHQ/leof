@@ -1,0 +1,10 @@
+{% extends "page.html" %}
+{% block page %}
+<section class="section tier-analytical">
+<ul class="index-cards">
+{% for d in drafts %}
+  <li><a href="{{ base }}drafts/{{ d.season }}.html"><strong>{{ d.season }} draft</strong><span>{{ d.type | capitalize }} · {{ d.rounds }} rounds · {{ d.picks | length }} picks{% if d.start_local %}<br>Began {{ d.start_local[:10] }}{% endif %}</span></a></li>
+{% endfor %}
+</ul>
+</section>
+{% endblock %}

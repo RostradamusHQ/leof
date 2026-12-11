@@ -1,0 +1,29 @@
+PASS  first Tab stops on skip link  — {"t":"Skip to content","cls":"skip-link","vis":"8px"}
+PASS  skip link jumps to #main and moves focus  — {"h":"#main","f":"main"}
+PASS  focus ring visible on focused nav link  — {"tag":"Home","outline":"solid 3px rgb(245, 207, 99)"}
+PASS  typing "burrow" opens listbox with results  — {"n":1,"first":"PlayerJoe BurrowQB · CIN","exp":"true"}
+PASS  ArrowDown sets aria-activedescendant / aria-selected  — {"ad":"sr-opt-0","sel":"PlayerJoe BurrowQB · CIN"}
+PASS  Enter on active result navigates  — http://127.0.0.1:8766/leof/players/6770.html
+PASS  Escape closes results
+PASS  search page "Bonitto" finds players/8280.html  — 1 results; top: /leof/players/8280.html
+PASS  search page "Forgot About Trey" finds franchises/8.html  — 74 results; top: /leof/franchises/8.html,/leof/rivalries/8-vs-10.html
+PASS  search page "2025 champion" finds championships.html#season-2025  — 3 results; top: /leof/championships.html#season-2025,/leof/seasons/2025/week-17/roster-1-vs-roster-8.html
+PASS  search page "O-Bijan" finds franchises/8.html  — 1 results; top: /leof/franchises/8.html
+PASS  search page "closest game" finds seasons/2025/week-1/roster-1-vs-roster-2.html  — 1 results; top: /leof/seasons/2025/week-1/roster-1-vs-roster-2.html
+PASS  Road to the Championship <details> toggles with Enter and Space  — closed→open→closed
+PASS  mobile: hamburger visible, menu collapsed, aria-controls=site-nav  — {"btn":"flex","nav":"none","exp":"false","ctl":"site-nav"}
+PASS  mobile: Enter opens menu and sets aria-expanded=true  — {"nav":"flex","exp":"true"}
+PASS  mobile: Tab moves into first menu link  — Home
+PASS  mobile: Escape closes menu and returns focus to button  — {"nav":"none","exp":"false","f":"nav-toggle"}
+PASS  dropdown: Enter on group button opens menu (aria-expanded=true)  — {"exp":"true","vis":"block"}
+PASS  dropdown: ArrowDown moves through menu links  — All seasons
+PASS  dropdown: Escape closes and refocuses the group button  — {"exp":"false","f":"menu-history"}
+PASS  dropdown: clicking outside closes it  — false
+PASS  dropdown: tabbing out of the group closes it  — false
+PASS  breadcrumbs + prev/next on a season page  — {"crumbs":["Home","Seasons","2025 season"],"cur":"2025 season","pn":2}
+PASS  sortable: Enter on PF header sorts (aria-sort set, button keeps focus)  — {"as":"descending","first":"2411.44","f":"sort-btn"}
+PASS  sortable: Space toggles direction; PF values actually ordered  — {"as":"ascending","first3":[1894.56,1914.98,1992.32],"last":2411.44}
+PASS  filter: season select filters trades, updates URL, announces count  — {"c":"Showing 43 of 126","u":"?season=2024","live":"polite"}
+PASS  matchup card: whole card is one <a> with visible focus ring, no nested links  — {"o":"solid 3px","tag":"A","nested":0,"links":6,"cards":6}
+PASS  JS disabled: no hamburger, full link list visible (16 links: Home + 15 grouped)  — {"btn":"none","nav":"flex","links":16}
+SUMMARY: 28 pass, 0 fail

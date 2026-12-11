@@ -1,0 +1,168 @@
+# Optional refresh of public Sleeper-derived data (public Sleeper API, no credentials).
+# Opens a pull request; never pushes to main and never merges.
+#
+# Repo setting required (off by default):
+#   Settings → Actions → General → Workflow permissions
+#   → enable "Allow GitHub Actions to create and approve pull requests"
+# This workflow creates PRs only. It does not approve or merge them.
+#
+# Limitation (GitHub docs, checked Dec 10, 2026): pushes made with GITHUB_TOKEN start no workflow, and a PR it opens
+# gets "Validate and build" only in an approval-required state (owner clicks "Approve workflows to run", or runs it
+# by hand on the branch). This job therefore runs the same gates as the deploy workflow before it opens the PR.
+# Owner review procedure: docs/GITHUB-SETTINGS.md part C.
+#
+# rc3 (owner directive t23u section 7):
+#   * Unique branch per run: data/sleeper-refresh-<date>-<ISO week>-r<run_id>-a<run_attempt>
+#     (scripts/refresh_guard.py; tested by scripts/tests/test_refresh_guard.py).
+#   * Schedule (DISABLED): two UTC crons; the guard accepts only Wednesday 10:00-13:59 America/Toronto
+#     (10:00 target + up to 4 h of GitHub delay) and skips if this ISO week was already refreshed.
+#   * concurrency group "sleeper-refresh" serialises runs so the dedupe sees an earlier run's branch.
+# Leave the schedule commented out until the owner approves automated data updates. cron is UTC.
+
+name: Refresh Sleeper data
+
+on:
+  # SCHEDULE DISABLED (rc3): no schedule is active. Only a manual run (workflow_dispatch) starts this workflow.
+  # To enable later (owner approval only), uncomment the three lines below. Two entries cover daylight
+  # saving time: 14:00 UTC = 10:00 EDT (summer), 15:00 UTC = 10:00 EST (winter). The guard step lets only
+  # one run per ISO week continue.
+  # schedule:
+  #   - cron: "0 14 * * 3"
+  #   - cron: "0 15 * * 3"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: sleeper-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    name: Refresh and open PR
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # full history for the secret scan
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Schedule guard (Toronto window, ISO-week dedupe, unique branch name)
+        id: guard
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
+        run: |
+          set -euo pipefail
+          git ls-remote --heads origin 'data/sleeper-refresh-*' | awk '{print $2}' > "$RUNNER_TEMP/refresh-branches.txt" || true
+          python scripts/refresh_guard.py --event "$EVENT_NAME" --run-id "$RUN_ID" --run-attempt "$RUN_ATTEMPT" \
+            --existing-branches "$RUNNER_TEMP/refresh-branches.txt"
+
+      - name: Install dependencies (pinned)
+        if: steps.guard.outputs.proceed == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Pull Sleeper (public API) and write sanitized public data
+        if: steps.guard.outputs.proceed == 'true'
+        env:
+          # Keep the large NFL player catalog out of the workspace so it can never be committed.
+          SLEEPER_PLAYERS: ${{ runner.temp }}/players-nfl.json
+        run: python scripts/pull_sleeper.py
+
+      - name: Sync branding (approved logos, locked temporary original emblems)
+        if: steps.guard.outputs.proceed == 'true'
+        run: python scripts/branding_sync.py
+
+      - name: "Gate 1: validate public data"
+        if: steps.guard.outputs.proceed == 'true'
+        run: python scripts/validate.py
+
+      - name: "Gate 2: repository guard"
+        if: steps.guard.outputs.proceed == 'true'
+        run: python scripts/repo_guard.py
+
+      - name: "Gate 3: public-data allowlist"
+        if: steps.guard.outputs.proceed == 'true'
+        run: python scripts/public_allowlist.py --check
+
+      - name: "Gate 4: secret scan (gitleaks, full git history)"
+        if: steps.guard.outputs.proceed == 'true'
+        env:
+          GITLEAKS_VERSION: "8.30.1"
+          GITLEAKS_SHA256: "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb"
+        run: |
+          set -euo pipefail
+          curl -sSfL -o /tmp/gitleaks.tgz "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz"
+          echo "${GITLEAKS_SHA256}  /tmp/gitleaks.tgz" | sha256sum -c -
+          tar -xzf /tmp/gitleaks.tgz -C /tmp gitleaks
+          /tmp/gitleaks git . --no-banner --redact
+
+      - name: "Gate 5: approved images"
+        if: steps.guard.outputs.proceed == 'true'
+        run: python scripts/approved_images_check.py
+
+      - name: "Gate 5b: branding lock (owner-approved logos, colours and league branding)"
+        if: steps.guard.outputs.proceed == 'true'
+        run: python scripts/branding_lock.py --check
+
+      - name: "Gate 6: build static site"
+        if: steps.guard.outputs.proceed == 'true'
+        env:
+          SITE_BASE_PATH: /leof/
+        run: python scripts/build_site.py
+
+      - name: "Gate 7: internal links (production base path)"
+        if: steps.guard.outputs.proceed == 'true'
+        run: python scripts/check_links.py _site /leof/
+
+      - name: Built-site guard
+        if: steps.guard.outputs.proceed == 'true'
+        run: python scripts/repo_guard.py --site _site
+
+      - name: Open pull request if data changed
+        if: steps.guard.outputs.proceed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BRANCH: ${{ steps.guard.outputs.branch }}
+          ISO_WEEK: ${{ steps.guard.outputs.iso_week }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git diff --quiet -- data/raw data/public data/branding assets/franchises && [ -z "$(git ls-files --others --exclude-standard -- data/branding)" ]; then
+            echo "No data changes; not opening a PR."
+            exit 0
+          fi
+
+          git checkout -b "$BRANCH"
+          git add data/raw data/public data/branding assets/franchises
+          git commit -m "chore: refresh Sleeper public data ($ISO_WEEK, $BRANCH)"
+          git push -u origin "$BRANCH"
+
+          {
+            echo "Automated refresh of sanitized Sleeper data (standings, matchups, transactions, brackets)."
+            echo
+            echo "Branch: $BRANCH (ISO week $ISO_WEEK). This PR does not merge itself."
+            echo "All seven gates (validate, repository guard, allowlist, gitleaks, approved images, build, internal links) ran in the refresh job before this PR was opened."
+            echo
+            echo "Please review the diff and merge if it looks correct."
+            if [ -f data/branding/pending-logo-changes.json ]; then
+              echo
+              echo "**Franchise logo change detected.** No approved logo or locked emblem was replaced. Review data/branding/pending-logo-changes.json."
+            fi
+          } > "$RUNNER_TEMP/refresh-pr-body.md"
+          gh pr create \
+            --base main \
+            --head "$BRANCH" \
+            --title "Sleeper data refresh $ISO_WEEK" \
+            --body-file "$RUNNER_TEMP/refresh-pr-body.md"

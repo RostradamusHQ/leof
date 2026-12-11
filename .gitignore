@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+_site/
+.tmp/
+tmp-sleeper-dump/
+.env
+.env.*
+*.pem
+.DS_Store
+.cache/
+scripts/qa/results/
+scripts/qa/node_modules/
+data/branding/pending-logo-changes.local.json
+*.key
+*.p12

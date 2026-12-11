@@ -1,0 +1,128 @@
+season,week,created_local,rosters,summary,transaction_id
+2023,1,2023-08-03 20:22:05 EDT,"2,8",2026 R1 pick to R8; 2026 R1 pick to R2,992984762815975424
+2023,1,2023-08-15 19:06:54 EDT,"3,5",Cedric Tillman to R5; Ezekiel Elliott to R3; Parris Campbell to R5; 2025 R3 pick to R5; 2025 R5 pick to R3,997314496345493504
+2023,1,2023-08-16 17:25:54 EDT,"5,6","Alvin Kamara to R6; Elijah Moore to R5; 2024 R2 pick to R5; {'kind': 'faab', 'amount': 10, 'sender': 5, 'receiver': 6}",997651467068665856
+2023,1,2023-08-26 16:18:35 EDT,"1,2",Tyler Higbee to R1; 2025 R3 pick to R2,1001258403504717824
+2023,1,2023-09-12 18:54:47 EDT,"2,3",Jahmyr Gibbs to R3; Puka Nacua to R2; 2024 R5 pick to R3; 2025 R5 pick to R3; 2024 R1 pick to R2; 2025 R1 pick to R2,1007458307814088704
+2023,2,2023-09-15 21:01:54 EDT,"2,3",Tyler Allgeier to R2; 2024 R3 pick to R3; 2025 R4 pick to R3,1008577459542978560
+2023,2,2023-09-19 18:44:52 EDT,"1,8",Travis Etienne Jr. to R1; Chris Olave to R8,1009992528222941184
+2023,2,2023-09-19 18:57:01 EDT,"6,8",Alvin Kamara to R8; Calvin Ridley to R6; Jaylen Waddle to R8; Treylon Burks to R6; Kyren Williams to R6,1009995585165824000
+2023,2,2023-09-19 18:57:16 EDT,"3,10",DK Metcalf to R3; Daniel Jones to R10; 2024 R4 pick to R3,1009995646369136640
+2023,3,2023-09-20 18:37:40 EDT,"3,9",Ryan Tannehill to R9; Derek Carr to R3; Gus Edwards to R9; 2024 R3 pick to R3,1010353101511020544
+2023,3,2023-09-26 19:00:14 EDT,"3,7",Jake Ferguson to R3; Jerome Ford to R7; 2024 R2 pick to R3; 2025 R2 pick to R3,1012533110640119808
+2023,4,2023-09-28 14:04:52 EDT,"2,3",Joshua Dobbs to R3; 2024 R2 pick to R2,1013183554936819712
+2023,4,2023-09-28 15:07:58 EDT,"3,6",Christian Watson to R6; Tank Bigsby to R3; 2024 R5 pick to R6; 2024 R3 pick to R3; 2025 R2 pick to R3,1013199435238637568
+2023,4,2023-09-29 19:29:31 EDT,"5,8",Zach Wilson to R5; 2024 R3 pick to R8; 2024 R4 pick to R5,1013627642643402752
+2023,4,2023-10-02 20:29:42 EDT,"2,7",Latavius Murray to R7; Ty Chandler to R2; 2024 R5 pick to R2,1014729953075949568
+2023,5,2023-10-08 00:41:31 EDT,"2,5",Drake London to R2; Jameson Williams to R5; 2024 R2 pick to R2,1016605261190049792
+2023,6,2023-10-12 09:44:01 EDT,"1,2",Jerry Jeudy to R1; Jaxon Smith-Njigba to R2; 2024 R4 pick to R1,1018191337847398400
+2023,6,2023-10-12 11:52:52 EDT,"2,10",Daniel Jones to R2; Justin Fields to R10; Kendre Miller to R2; 2024 R1 pick to R2; 2025 R1 pick to R2; 2025 R3 pick to R10,1018223764724686848
+2023,6,2023-10-17 12:01:07 EDT,"9,12",Kirk Cousins to R12; Kareem Hunt to R9; Sam Howell to R9,1020037779364909056
+2023,7,2023-10-24 15:34:03 EDT,"1,6",Roschon Johnson to R6; Raheem Mostert to R1; Julian Love to R6; Kyle Pitts Sr. to R1; Jaylen Warren to R6; Jalen Pitre to R1; Michael Mayer to R6,1022628080503955456
+2023,8,2023-10-25 22:00:09 EDT,"2,5",Sam Darnold to R5; DJ Chark to R5; Jessie Bates III to R2; Jameson Williams to R2; Jordan Mason to R5,1023087635067142144
+2023,8,2023-10-29 21:46:51 EDT,"1,9",Marcus Mariota to R9; 2026 R2 pick to R1,1024533839559139328
+2023,8,2023-10-30 17:26:26 EDT,"6,8",Geno Smith to R8; Aaron Jones Sr. to R8; Calvin Ridley to R8; George Pickens to R6; 2024 R2 pick to R6,1024830692376616960
+2023,8,2023-10-30 23:55:47 EDT,"9,12",Kirk Cousins to R9; Kareem Hunt to R12; Sam Howell to R12,1024928673348616192
+2023,8,2023-10-31 20:40:12 EDT,"2,8",Drew Lock to R8; Brian Robinson Jr. to R2; 2025 R3 pick to R8; 2024 R5 pick to R8,1025241840976543744
+2023,9,2023-11-01 12:30:36 EDT,"4,5",Desmond Ridder to R4; 2024 R2 pick to R5,1025481017995476992
+2023,9,2023-11-01 18:58:48 EDT,"2,9",Devin Singletary to R9; Pierre Strong Jr. to R2; 2025 R3 pick to R2,1025578711095025664
+2023,9,2023-11-07 19:19:01 EST,"6,9",Gardner Minshew II to R9; Juwan Johnson to R9; Luke Musgrave to R6; 2024 R4 pick to R6,1027773226564395008
+2023,11,2023-11-16 18:55:01 EST,"5,6",Jahan Dotson to R5; 2024 R2 pick to R6,1031028675803938816
+2023,11,2023-11-17 10:41:13 EST,"2,7",Taysom Hill to R7; Trayveon Williams to R2; 2025 R5 pick to R2,1031266794532700160
+2023,11,2023-11-20 18:00:15 EST,"6,9",Leonard Fournette to R6; A.J. Dillon to R9; 2024 R5 pick to R9; 2025 R2 pick to R6,1032464445374566400
+2024,1,2024-01-06 01:58:24 EST,"2,6",2024 R1 pick to R2; 2024 R2 pick to R6; 2024 R1 pick to R6,1049254618628251648
+2024,1,2024-01-19 13:44:56 EST,"6,11",Christian Watson to R11; Brock Purdy to R6; Jaylen Warren to R11; 2024 R4 pick to R6; 2024 R2 pick to R11,1054143466051108864
+2024,1,2024-03-15 21:18:40 EDT,"2,3",Breece Hall to R2; 2024 R1 pick to R3; 2025 R2 pick to R2,1074536270950498304
+2024,1,2024-03-18 07:51:29 EDT,"6,10",Ja'Marr Chase to R6; George Pickens to R10; Brock Purdy to R10; 2025 R2 pick to R6; 2025 R1 pick to R10,1075420300898091008
+2024,1,2024-06-02 14:51:33 EDT,"1,2",Kyle Pitts Sr. to R2; Chig Okonkwo to R1; 2024 R3 pick to R2; 2024 R2 pick to R1; 2024 R2 pick to R1,1103067491649114112
+2024,1,2024-06-08 10:02:55 EDT,"6,8",Derrick Henry to R6; Jaylen Waddle to R6; Kyren Williams to R8; Tank Dell to R8,1105169182532014080
+2024,1,2024-07-22 09:03:35 EDT,"3,12",Joe Mixon to R3; Lamar Jackson to R3; Josh Allen to R12; DK Metcalf to R12; 2024 R1 pick to R3; 2024 R2 pick to R12,1121099318926176256
+2024,1,2024-07-22 10:42:06 EDT,"2,5",2024 R1 pick to R5; 2024 R2 pick to R2; 2024 R1 pick to R2,1121124110341394432
+2024,1,2024-07-23 14:35:24 EDT,"2,5",2026 R5 pick to R5; 2024 R5 pick to R2,1121545207318724608
+2024,1,2024-08-12 16:04:41 EDT,"8,12",Mitchell Trubisky to R12; 2025 R3 pick to R8,1128815434624573440
+2024,1,2024-08-21 17:18:02 EDT,"2,8",Drake Maye to R8; Matthew Stafford to R8; Anthony Richardson Sr. to R2; 2025 R2 pick to R8; 2025 R4 pick to R2,1132095385297670144
+2024,1,2024-08-21 17:40:50 EDT,"6,8",Ladd McConkey to R8; Calvin Ridley to R6; Dalton Schultz to R6; Michael Mayer to R8; 2025 R3 pick to R6,1132101123977920512
+2024,1,2024-09-01 15:20:12 EDT,"2,8",2025 R3 pick to R2; 2025 R3 pick to R8,1136051997800689664
+2024,2,2024-09-11 18:52:49 EDT,"6,12",Jaylen Wright to R6; Calvin Ridley to R12; 2025 R3 pick to R12,1139729383691927552
+2024,2,2024-09-16 19:22:13 EDT,"4,12",Bo Nix to R12; Kareem Hunt to R4; 2025 R3 pick to R4,1141548720028774400
+2024,2,2024-09-16 23:57:02 EDT,"6,11",Caleb Williams to R11; Brock Bowers to R6; Mike Williams to R11; 2025 R2 pick to R6,1141617882464641024
+2024,3,2024-09-18 21:46:45 EDT,"11,12",Keon Coleman to R12; Tyler Huntley to R11; 2025 R4 pick to R11,1142309870927163392
+2024,3,2024-09-19 15:09:40 EDT,"3,6",Bucky Irving to R6; Rome Odunze to R6; DeAndre Hopkins to R6; Derrick Henry to R3; Khalil Shakir to R3,1142572327079780352
+2024,5,2024-10-08 22:43:06 EDT,"2,10",Rico Dowdle to R10; 2027 R1 pick to R2; 2025 R3 pick to R10; 2025 R4 pick to R10,1149571809289895936
+2024,6,2024-10-09 10:28:23 EDT,"6,10",Tyler Conklin to R10; 2025 R3 pick to R6,1149749299090362368
+2024,6,2024-10-13 00:13:07 EDT,"7,12",Bo Nix to R7; Audric Estime to R7; Keon Coleman to R7; Taysom Hill to R12; Bobby Okereke to R12; Justin Herbert to R12,1151044015593250816
+2024,8,2024-10-23 22:21:50 EDT,"2,6",Braelon Allen to R2; Daniel Jones to R6,1155002276315176960
+2024,8,2024-10-24 17:40:00 EDT,"6,7",DeAndre Hopkins to R7; 2026 R2 pick to R6,1155293737996918784
+2024,8,2024-10-25 12:54:43 EDT,"7,9",Roman Wilson to R9; 2026 R5 pick to R7,1155584331176427520
+2024,8,2024-10-25 14:21:50 EDT,"3,9",Kirk Cousins to R3; Joe Mixon to R9; Quentin Johnston to R9; 2025 R2 pick to R9; 2026 R1 pick to R9,1155606255088607232
+2024,8,2024-10-27 11:50:38 EDT,"6,9",Jonnu Smith to R6; Cade Otton to R9; 2027 R2 pick to R6,1156292980270776320
+2024,9,2024-10-30 18:00:53 EDT,"3,8",Tank Dell to R3; 2025 R4 pick to R8; 2026 R2 pick to R8; 2025 R2 pick to R8; 2025 R5 pick to R3,1157473319969705984
+2024,9,2024-10-31 21:00:04 EDT,"1,6",Jayden Reed to R6; Jared Goff to R6; Najee Harris to R1; Travis Etienne Jr. to R6; Ja'Marr Chase to R1; 2026 R2 pick to R6,1157880798989795328
+2024,9,2024-11-03 18:07:48 EST,"6,11",Jared Goff to R11; Jordan Love to R6; 2025 R2 pick to R11; 2025 R3 pick to R11,1158939711550746624
+2024,9,2024-11-03 18:40:46 EST,"6,8",Drake Maye to R6; Trevor Lawrence to R8; 2026 R2 pick to R8; 2025 R2 pick to R8; 2025 R2 pick to R6,1158948009276608512
+2024,9,2024-11-04 17:22:17 EST,"2,12",Kyler Murray to R12; Justin Herbert to R2; 2025 R5 pick to R12,1159290646038044672
+2024,10,2024-11-08 16:44:10 EST,"3,7",Brandon Aiyuk to R3; J.K. Dobbins to R7; 2025 R3 pick to R3,1160730605164818432
+2024,12,2024-11-20 09:30:31 EST,"1,12",Raheem Mostert to R12; Taysom Hill to R1,1164970126962307072
+2024,12,2024-11-23 10:30:01 EST,"6,8",Jayden Reed to R8; Michael Mayer to R6; 2025 R4 pick to R6; 2025 R1 pick to R6,1166072263259820032
+2024,12,2024-11-23 16:02:10 EST,"2,10",Brandon Allen to R10; 2027 R3 pick to R2,1166155851489529856
+2024,12,2024-11-23 23:23:24 EST,"2,3",Tommy DeVito to R3; 2027 R5 pick to R3; 2027 R3 pick to R2,1166266892626087936
+2024,14,2024-12-05 13:04:36 EST,"2,9",Ben Sinnott to R2; Jameson Williams to R9; 2026 R4 pick to R9; 2026 R1 pick to R2,1170459821087367168
+2024,15,2024-12-12 18:20:23 EST,"3,6",Jonnu Smith to R3; Jauan Jennings to R3; Tank Bigsby to R6; 2026 R3 pick to R6; 2025 R3 pick to R6,1173076004601458688
+2024,16,2024-12-19 11:33:18 EST,"10,12",Travis Kelce to R12; Hunter Henry to R10; 2025 R1 pick to R10,1175510273274523648
+2024,16,2024-12-19 15:57:36 EST,"3,7",Mason Rudolph to R3; 2025 R4 pick to R7; 2027 R2 pick to R7,1175576788528214016
+2024,16,2024-12-21 03:17:22 EST,"2,3",Derek Carr to R2; Cooper Rush to R3,1176110244899647488
+2024,17,2024-12-29 10:15:33 EST,"2,10",Ameer Abdullah to R10; 2027 R5 pick to R2,1179114585830723584
+2024,17,2025-01-02 19:53:52 EST,"3,6",Jonnu Smith to R6; 2025 R3 pick to R3; 2025 R5 pick to R3,1180709676239187968
+2025,1,2025-01-03 21:54:09 EST,"3,6",Jonnu Smith to R6; 2025 R3 pick to R3; 2025 R5 pick to R3,1181102332296663040
+2025,1,2025-03-16 09:56:29 EDT,"2,10",Michael Wilson to R10; 2025 R5 pick to R2,1206998554149658624
+2025,1,2025-05-01 17:40:38 EDT,"5,9",Darnell Mooney to R9; Alec Pierce to R5,1223785201696505856
+2025,1,2025-05-26 13:08:31 EDT,"2,6",Braelon Allen to R6; Daniel Jones to R2; 2025 R2 pick to R6; 2025 R1 pick to R6; 2025 R1 pick to R2; 2025 R2 pick to R2,1232776420711727104
+2025,1,2025-06-19 16:30:18 EDT,"2,5",2027 R3 pick to R5; 2025 R2 pick to R2; 2025 R2 pick to R5,1241524507391311872
+2025,1,2025-07-14 17:55:01 EDT,"6,11",Roschon Johnson to R11; Jaylen Wright to R11; Josh Downs to R6; 2026 R2 pick to R11,1250605525930876928
+2025,1,2025-08-19 15:54:15 EDT,"2,6",2025 R4 pick to R2; 2026 R2 pick to R6; 2026 R5 pick to R2,1263621095919996928
+2025,1,2025-08-21 11:09:02 EDT,"8,11",Alvin Kamara to R11; 2026 R2 pick to R8,1264274092987527168
+2025,1,2025-08-24 13:26:42 EDT,"3,7",Ja'Tavion Sanders to R7; Romeo Doubs to R3,1265395902055469056
+2025,1,2025-08-30 11:46:22 EDT,"7,9",Bo Nix to R9; J.K. Dobbins to R9; Jalen Hurts to R7,1267544979815800832
+2025,1,2025-09-07 12:27:25 EDT,"3,10",Ollie Gordon II to R10; Aaron Rodgers to R3; 2026 R4 pick to R3,1270454414984871936
+2025,1,2025-09-09 22:50:35 EDT,"6,9",Kaleb Johnson to R6; Jacory Croskey-Merritt to R9,1271336012655661056
+2025,2,2025-09-11 09:31:15 EDT,"5,12",Tre' Harris to R5; Carson Wentz to R5; Sam Darnold to R12; 2026 R2 pick to R5; 2027 R2 pick to R5,1271859633656446976
+2025,6,2025-10-09 19:07:58 EDT,"5,10",Jacoby Brissett to R5; 2026 R3 pick to R10,1282151628559876096
+2025,6,2025-10-14 17:28:58 EDT,"5,11",Jared Goff to R5; 2026 R2 pick to R11; 2026 R1 pick to R11; 2026 R4 pick to R11,1283938653621477376
+2025,7,2025-10-21 11:22:50 EDT,"2,5",Rhamondre Stevenson to R2; 2027 R2 pick to R5,1286383225626705920
+2025,8,2025-10-26 15:39:23 EDT,"3,10",Tony Pollard to R3; Brandon Aiyuk to R10; 2027 R1 pick to R10,1288259729935581184
+2025,8,2025-10-28 22:06:55 EDT,"6,7",Malik Washington to R7; Javonte Williams to R6; 2026 R1 pick to R7; 2026 R2 pick to R7; 2026 R5 pick to R6,1289082029085839360
+2025,9,2025-11-02 09:11:24 EST,"2,7",Chris Rodriguez Jr. to R7; Michael Carter to R2; 2026 R3 pick to R7; 2026 R5 pick to R7,1290713903411511296
+2025,10,2025-11-05 11:47:47 EST,"2,5","Greg Dulcich to R5; 2027 R4 pick to R2; {'kind': 'faab', 'amount': 5, 'sender': 5, 'receiver': 2}",1291840424729661440
+2025,12,2025-11-19 22:35:31 EST,"2,9",Bo Nix to R2; Daniel Jones to R9,1297076860978462720
+2025,12,2025-11-20 11:21:41 EST,"2,6",Bo Nix to R6; Jordan Love to R2; 2027 R5 pick to R2; 2026 R5 pick to R2,1297269672793616384
+2025,12,2025-11-21 07:31:41 EST,"7,9",Chris Rodriguez Jr. to R9; Roman Wilson to R7,1297574178458701824
+2025,12,2025-11-23 12:24:05 EST,"3,8",Romeo Doubs to R8; 2026 R2 pick to R3; 2026 R5 pick to R3,1298372538568548352
+2025,14,2025-12-08 18:34:41 EST,"3,9",Kirk Cousins to R9; 2026 R3 pick to R3,1303901622455246848
+2025,14,2025-12-09 16:11:42 EST,"2,3",MarShawn Lloyd to R3; Derrick Henry to R2; Lamar Jackson to R2; Jordan Love to R3; Tyler Allgeier to R3; 2028 R1 pick to R2; 2026 R1 pick to R3; 2026 R1 pick to R3,1304228027986644992
+2025,14,2025-12-09 17:34:49 EST,"3,12",Jauan Jennings to R12; Michael Carter to R3; 2026 R3 pick to R3,1304248943634313216
+2025,16,2025-12-17 17:28:50 EST,"2,8",Malik Nabers to R2; Tee Higgins to R8; Nico Collins to R8; 2026 R3 pick to R2; 2026 R4 pick to R2,1307146542196469760
+2026,1,2026-02-23 22:17:03 EST,"2,5",2028 R5 pick to R5; 2028 R5 pick to R2,1331861448825012224
+2026,1,2026-03-16 12:25:31 EDT,"2,6",Isaiah Williams to R6; Kaleb Johnson to R2; 2027 R4 pick to R6,1339307630895566848
+2026,1,2026-05-31 10:51:30 EDT,"2,6",Bhayshul Tuten to R2; Tyler Higbee to R6; 2027 R1 pick to R6,1366825449874812928
+2026,1,2026-06-10 17:09:41 EDT,"2,8",Colston Loveland to R2; Derrick Henry to R8; Brian Robinson Jr. to R8; Brenton Strange to R8,1370544501419941888
+2026,1,2026-07-20 17:28:10 EDT,"4,9",Dak Prescott to R9; 2026 R4 pick to R4; 2026 R1 pick to R4; 2027 R2 pick to R9,1385044664188407808
+2026,1,2026-07-20 22:34:01 EDT,"4,7",Malik Washington to R4; Isiah Pacheco to R7; 2027 R3 pick to R7; 2026 R5 pick to R4,1385121633668194304
+2026,1,2026-07-24 23:14:01 EDT,"5,9",Jared Goff to R9; Dak Prescott to R5; 2027 R2 pick to R9; 2027 R3 pick to R5,1386581255016968192
+2026,1,2026-07-27 18:26:47 EDT,"4,7",Travis Hunter to R7; 2027 R1 pick to R7; 2026 R5 pick to R7; 2026 R1 pick to R4; 2026 R3 pick to R4; 2026 R4 pick to R4,1387596133093634048
+2026,1,2026-08-06 00:23:46 EDT,"4,9",David Njoku to R9; Justice Hill to R4,1390947462117625856
+2026,1,2026-08-26 16:10:15 EDT,"2,12",Dalton Kincaid to R12; Kaleb Johnson to R12; Jalen Milroe to R12; Kyler Murray to R2; Kayshon Boutte to R12,1398433409755312128
+2026,1,2026-08-27 03:24:11 EDT,"3,4",MarShawn Lloyd to R4; Dallas Goedert to R4; T.J. Hockenson to R3; Justice Hill to R3; Tyler Allgeier to R4; Tyjae Spears to R3,1398603010401185792
+2026,1,2026-09-12 12:18:17 EDT,"2,7",Travis Hunter to R2; Kyler Murray to R7; 2028 R2 pick to R2,1404535625348038656
+2026,2,2026-09-21 17:11:53 EDT,"8,11",Terrance Ferguson to R11; RJ Harvey to R8; Abdul Carter to R8; Jonah Coleman to R8; Matthew Stafford to R11; Nick Bolton to R11; 2027 R3 pick to R8; 2027 R3 pick to R11,1407871003987640320
+2026,3,2026-09-23 11:21:41 EDT,"2,5","Alex Highsmith to R2; Greg Rousseau to R5; {'kind': 'faab', 'amount': 3, 'sender': 5, 'receiver': 2}",1408507648906629120
+2026,4,2026-09-30 19:48:38 EDT,"2,5",Jordan James to R5; Konata Mumpfield to R5; Tyler Higbee to R5; Trey Lance to R2; Rhamondre Stevenson to R5; Tucker Kraft to R2; 2027 R3 pick to R5; 2027 R5 pick to R2,1411171940583956480
+2026,4,2026-10-02 16:30:33 EDT,"3,8",Makai Lemon to R8; Tee Higgins to R3; 2027 R4 pick to R8; 2027 R4 pick to R3; 2027 R5 pick to R3,1411846870048739328
+2026,5,2026-10-07 16:15:52 EDT,"4,9",Kirk Cousins to R4; Stefon Diggs to R9; 2028 R2 pick to R9; 2027 R4 pick to R4; 2027 R5 pick to R4,1413655114035585024
+2026,6,2026-10-17 16:55:06 EDT,"1,7",Tanner McKee to R7; 2027 R3 pick to R1; 2029 R3 pick to R1,1417288864975843328
+2026,7,2026-10-24 19:58:28 EDT,"2,6",TreVeyon Henderson to R6; Tyler Huntley to R2; Travis Etienne Jr. to R2,1419871724228390912
+2026,10,2026-11-12 19:58:29 EST,"4,7",Kirk Cousins to R7; 2027 R2 pick to R4; 2027 R3 pick to R4; 2027 R4 pick to R7,1426772197933871104
+2026,10,2026-11-14 11:26:17 EST,"8,9",Aaron Jones Sr. to R9; J.K. Dobbins to R8,1427368073093971968
+2026,10,2026-11-15 09:55:35 EST,"8,10",Chase Brown to R10; 2027 R2 pick to R8; 2028 R2 pick to R8,1427707638782627857
+2026,12,2026-11-26 11:11:55 EST,"6,12",Carson Beck to R12; Deshaun Watson to R6; 2027 R2 pick to R12,1431713113329111040
+2026,12,2026-12-01 20:50:44 EST,"1,3",Chris Godwin Jr. to R3; Jerry Jeudy to R3; 2027 R5 pick to R1; 2028 R2 pick to R1,1433670717018222592
+2026,13,2026-12-08 18:39:08 EST,"2,4",Chris Brooks to R4; Trevor Etienne to R2; Jalon Daniels to R4; Chuba Hubbard to R2; 2028 R1 pick to R4; 2029 R1 pick to R4,1436174314247294976

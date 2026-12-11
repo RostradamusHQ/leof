@@ -1,0 +1,405 @@
+{
+  "player_id": "8174",
+  "full_name": "Kevin Harris",
+  "position": "RB",
+  "nfl_team": null,
+  "fantasy_positions": [
+    "RB"
+  ],
+  "catalog_snapshot": true,
+  "path": "players/8174.html",
+  "appearances": [
+    {
+      "season": "2023",
+      "week": 14,
+      "roster_id": 2,
+      "team_name": "First Take",
+      "display_name": "Odog689",
+      "points": 0.0,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2023/week-14/roster-2-vs-roster-5.html",
+      "opponent_roster_id": 5,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
+    },
+    {
+      "season": "2023",
+      "week": 15,
+      "roster_id": 2,
+      "team_name": "First Take",
+      "display_name": "Odog689",
+      "points": 8.5,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2023/week-15/roster-2-vs-roster-8.html",
+      "opponent_roster_id": 8,
+      "kind": "consolation",
+      "unverified_ownership": true,
+      "kind_label": "Consolation (losers bracket)",
+      "is_championship": false
+    },
+    {
+      "season": "2023",
+      "week": 16,
+      "roster_id": 2,
+      "team_name": "First Take",
+      "display_name": "Odog689",
+      "points": 2.1,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2023/week-16/roster-2-vs-roster-10.html",
+      "opponent_roster_id": 10,
+      "kind": "consolation",
+      "unverified_ownership": true,
+      "kind_label": "Consolation (losers bracket)",
+      "is_championship": false
+    },
+    {
+      "season": "2023",
+      "week": 17,
+      "roster_id": 2,
+      "team_name": "First Take",
+      "display_name": "Odog689",
+      "points": 9.9,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2023/week-17/roster-2-vs-roster-6.html",
+      "opponent_roster_id": 6,
+      "kind": "consolation",
+      "unverified_ownership": true,
+      "kind_label": "Consolation (losers bracket)",
+      "is_championship": false
+    }
+  ],
+  "drafts": [
+    {
+      "season": "2023",
+      "pick_no": 393,
+      "round": 33,
+      "roster_id": 2,
+      "display_name": "Odog689",
+      "team_name": "First Take",
+      "draft_path": "drafts/2023.html"
+    }
+  ],
+  "trades": [],
+  "completeness": {
+    "status": "incomplete",
+    "notes": [
+      "Career timeline and ownership rows are built only from completed Sleeper drafts and completed transactions (trades, waiver claims, free-agent adds and drops, commissioner moves). Failed waiver bids are not in the public archive.",
+      "A listed matchup week proves only that the player was on that week’s Sleeper matchup roster. Weeks without a listing, including most of the offseason, are not proof of being unowned or owned.",
+      "First-round bye weeks have official points but no paired opponent; those weeks are included in point totals and labeled unpaired. Week 18 unpaired points are excluded, consistent with official PF.",
+      "Playoff splits count winners-bracket games only as playoffs. Losers-bracket games are labeled consolation. They are not league title games.",
+      "The 2026 franchise is taken from the current Sleeper roster file, which is a snapshot, not a week-by-week history.",
+      "NFL name, position and team are from the player catalog snapshot at build time, not a historical NFL record.",
+      "Point totals add official players_points only for listed weeks 1–17. Scoring rules changed by season (see the season table). They are not a Sleeper-published career stat line.",
+      "Ownership and statistics below are limited to what the public Sleeper files prove.",
+      "A week is listed only when this player appears in that week's matchup `players` list. Gaps do not prove the player was unowned, and a listing does not reconstruct taxi, IR, or waiver timing.",
+      "Name, position and NFL team come from the NFL player catalog snapshot used at build time (and draft metadata when present). They are not a weekly historical record and may not match the player's team or status in that season.",
+      "Sleeper matchup files do not include weekly taxi or IR lists, so those assignments cannot be verified here.",
+      "Where a figure cannot be proven, it is omitted rather than estimated."
+    ]
+  },
+  "proven_start_count": 0,
+  "proven_appearance_count": 4,
+  "proven_points_in_listed_weeks": 20.5,
+  "proven_points_as_starter": 0.0,
+  "stats_are_partial": true,
+  "current_franchise": null,
+  "original_draft": {
+    "season": "2023",
+    "pick_no": 393,
+    "round": 33,
+    "roster_id": 2,
+    "display_name": "Odog689",
+    "team_name": "First Take",
+    "draft_path": "drafts/2023.html",
+    "start_local": "2023-07-30 18:00:13 EDT"
+  },
+  "timeline": [
+    {
+      "kind": "drafted",
+      "txn_type": "draft",
+      "role": "add",
+      "season": "2023",
+      "week": null,
+      "created_local": "2023-07-30 18:00:13 EDT",
+      "roster_id": 2,
+      "from_roster_id": null,
+      "to_roster_id": 2,
+      "transaction_id": null,
+      "trade_path": null,
+      "draft_path": "drafts/2023.html",
+      "pick_no": 393,
+      "round": 33,
+      "waiver_budget": null,
+      "trade": null,
+      "franchise": {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "First Take",
+        "label": "First Take"
+      },
+      "to_franchise": {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "First Take",
+        "label": "First Take"
+      },
+      "label": "Drafted by First Take in 2023, round 33, pick 393."
+    },
+    {
+      "kind": "dropped",
+      "txn_type": "free_agent",
+      "role": "drop",
+      "season": "2023",
+      "week": 1,
+      "created_local": "2023-08-16 23:01:32 EDT",
+      "roster_id": 2,
+      "from_roster_id": 2,
+      "to_roster_id": null,
+      "transaction_id": "997735933975760896",
+      "trade_path": null,
+      "draft_path": null,
+      "pick_no": null,
+      "round": null,
+      "waiver_budget": null,
+      "trade": null,
+      "franchise": {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "First Take",
+        "label": "First Take"
+      },
+      "from_franchise": {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "First Take",
+        "label": "First Take"
+      },
+      "label": "Dropped by First Take in 2023 week 1 (2023-08-16 23:01:32 EDT)."
+    },
+    {
+      "kind": "waiver_add",
+      "txn_type": "waiver",
+      "role": "add",
+      "season": "2023",
+      "week": 13,
+      "created_local": "2023-12-05 21:20:18 EST",
+      "roster_id": 2,
+      "from_roster_id": null,
+      "to_roster_id": 2,
+      "transaction_id": "1037950608986222592",
+      "trade_path": null,
+      "draft_path": null,
+      "pick_no": null,
+      "round": null,
+      "waiver_budget": null,
+      "trade": null,
+      "franchise": {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "First Take",
+        "label": "First Take"
+      },
+      "to_franchise": {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "First Take",
+        "label": "First Take"
+      },
+      "label": "Added on waivers by First Take in 2023 week 13 (2023-12-05 21:20:18 EST)."
+    },
+    {
+      "kind": "dropped",
+      "txn_type": "free_agent",
+      "role": "drop",
+      "season": "2024",
+      "week": 1,
+      "created_local": "2024-07-23 09:36:12 EDT",
+      "roster_id": 2,
+      "from_roster_id": 2,
+      "to_roster_id": null,
+      "transaction_id": "1121469912133742592",
+      "trade_path": null,
+      "draft_path": null,
+      "pick_no": null,
+      "round": null,
+      "waiver_budget": null,
+      "trade": null,
+      "franchise": {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "One last breath",
+        "label": "One last breath"
+      },
+      "from_franchise": {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "One last breath",
+        "label": "One last breath"
+      },
+      "label": "Dropped by One last breath in 2024 week 1 (2024-07-23 09:36:12 EDT)."
+    }
+  ],
+  "ownership": [
+    {
+      "roster_id": 2,
+      "display_name": "Odog689",
+      "team_name": "First Take",
+      "label": "First Take",
+      "from_season": "2023",
+      "from_week": null,
+      "from_local": "2023-07-30 18:00:13 EDT",
+      "to_season": "2023",
+      "to_week": 1,
+      "to_local": "2023-08-16 23:01:32 EDT",
+      "how_acquired": "Drafted (round 33, pick 393)",
+      "how_departed": "Dropped (free agent)",
+      "acquired_unproven": false,
+      "departed_unproven": false,
+      "is_current": null,
+      "notes": [],
+      "team_names_seen": [],
+      "unproven": false
+    },
+    {
+      "roster_id": 2,
+      "display_name": "Odog689",
+      "team_name": "First Take",
+      "label": "First Take",
+      "from_season": "2023",
+      "from_week": 13,
+      "from_local": "2023-12-05 21:20:18 EST",
+      "to_season": "2024",
+      "to_week": 1,
+      "to_local": "2024-07-23 09:36:12 EDT",
+      "how_acquired": "Waiver claim",
+      "how_departed": "Dropped (free agent)",
+      "acquired_unproven": false,
+      "departed_unproven": false,
+      "is_current": null,
+      "notes": [],
+      "team_names_seen": [
+        {
+          "season": "2023",
+          "name": "First Take"
+        }
+      ],
+      "unproven": false
+    }
+  ],
+  "points_by_season_franchise": [
+    {
+      "season": "2023",
+      "roster_id": 2,
+      "team_name": "First Take",
+      "display_name": "Odog689",
+      "points": 20.5,
+      "starter_points": 0.0,
+      "games_listed": 4,
+      "starts": 0,
+      "regular_points": 0.0,
+      "winners_bracket_points": 0.0,
+      "consolation_points": 20.5,
+      "unpaired_playoff_points": 0.0,
+      "other_playoff_points": 0.0,
+      "has_any_points": true,
+      "scoring_note": "2023 scoring did not include kickoff or punt return yards. Bench was 16 spots."
+    }
+  ],
+  "career_points_listed_weeks": 20.5,
+  "career_starter_points": 0.0,
+  "top_performances": [
+    {
+      "season": "2023",
+      "week": 17,
+      "points": 9.9,
+      "started": false,
+      "slot": null,
+      "roster_id": 2,
+      "team_name": "First Take",
+      "display_name": "Odog689",
+      "matchup_path": "seasons/2023/week-17/roster-2-vs-roster-6.html",
+      "kind": "consolation",
+      "kind_label": "Consolation (losers bracket)",
+      "is_championship": false,
+      "unpaired": null
+    },
+    {
+      "season": "2023",
+      "week": 15,
+      "points": 8.5,
+      "started": false,
+      "slot": null,
+      "roster_id": 2,
+      "team_name": "First Take",
+      "display_name": "Odog689",
+      "matchup_path": "seasons/2023/week-15/roster-2-vs-roster-8.html",
+      "kind": "consolation",
+      "kind_label": "Consolation (losers bracket)",
+      "is_championship": false,
+      "unpaired": null
+    },
+    {
+      "season": "2023",
+      "week": 16,
+      "points": 2.1,
+      "started": false,
+      "slot": null,
+      "roster_id": 2,
+      "team_name": "First Take",
+      "display_name": "Odog689",
+      "matchup_path": "seasons/2023/week-16/roster-2-vs-roster-10.html",
+      "kind": "consolation",
+      "kind_label": "Consolation (losers bracket)",
+      "is_championship": false,
+      "unpaired": null
+    },
+    {
+      "season": "2023",
+      "week": 14,
+      "points": 0.0,
+      "started": false,
+      "slot": null,
+      "roster_id": 2,
+      "team_name": "First Take",
+      "display_name": "Odog689",
+      "matchup_path": "seasons/2023/week-14/roster-2-vs-roster-5.html",
+      "kind": "regular",
+      "kind_label": "Regular season",
+      "is_championship": false,
+      "unpaired": null
+    }
+  ],
+  "splits": [
+    {
+      "kind": "regular",
+      "label": "Regular season",
+      "points": 0.0,
+      "starter_points": 0.0,
+      "games_listed": 1,
+      "starts": 0,
+      "has_points": true
+    },
+    {
+      "kind": "consolation",
+      "label": "Consolation (losers bracket)",
+      "points": 20.5,
+      "starter_points": 0.0,
+      "games_listed": 3,
+      "starts": 0,
+      "has_points": true
+    }
+  ],
+  "championship_appearances": [],
+  "scoring_notes": {
+    "2023": "2023 scoring did not include kickoff or punt return yards. Bench was 16 spots.",
+    "2024": "2024 scoring: kickoff and punt return yards were worth 0.1 points each. Bench was 20 spots.",
+    "2025": "2025 scoring: kickoff and punt return yards were worth 0.1 points each. Bench was 20 spots.",
+    "2026": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
+  }
+}

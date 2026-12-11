@@ -1,0 +1,42 @@
+{
+  "draft_id": "1181074642106073089",
+  "type": "linear",
+  "status": "complete",
+  "season": "2025",
+  "season_type": "regular",
+  "league_id": "1181074642106073088",
+  "start_time": 1755517880348,
+  "last_picked": 1755732290209,
+  "created": 1735952647284,
+  "settings": {
+    "alpha_sort": 0,
+    "autopause_enabled": 1,
+    "autopause_end_time": 600,
+    "autopause_start_time": 240,
+    "autostart": 0,
+    "cpu_autopick": 1,
+    "enforce_position_limits": 1,
+    "nomination_timer": 60,
+    "pick_timer": 28800,
+    "player_type": 0,
+    "reversal_round": 0,
+    "rounds": 5,
+    "slots_bn": 20,
+    "slots_db": 1,
+    "slots_dl": 1,
+    "slots_flex": 2,
+    "slots_idp_flex": 1,
+    "slots_lb": 1,
+    "slots_qb": 1,
+    "slots_rb": 2,
+    "slots_super_flex": 1,
+    "slots_te": 1,
+    "slots_wr": 2,
+    "teams": 12
+  },
+  "metadata": {
+    "name": "The League of Extraordinary Footballers ",
+    "scoring_type": "idp",
+    "description": ""
+  }
+}

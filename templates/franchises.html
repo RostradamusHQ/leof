@@ -1,0 +1,19 @@
+{% extends "page.html" %}
+{% from "macros.html" import logo %}
+{% from "components.html" import chip, method_note %}
+{% block body_class %}tier-competitive{% endblock %}
+{% block page %}
+<h2 class="sr-only">The twelve franchises</h2>
+<div class="legacy-grid franchise-grid">
+{% for fr in franchise_list %}
+  <a class="legacy" href="{{ base }}franchises/{{ fr.roster_id }}.html">
+    {{ logo(fr, 72, base) }}
+    <h3>{{ fr.team_name or fr.display_name }}</h3>
+    <p>{{ fr.display_name }}</p>
+    {% set cr = career_by_id.get(fr.roster_id) %}
+    {% if cr %}<div class="chips">{% if cr.titles %}{{ chip('champ', cr.titles ~ (' title' if cr.titles == 1 else ' titles')) }}{% endif %}{% if cr.playoff_apps %}{{ chip('playoff', cr.playoff_apps ~ ' playoff trips') }}{% endif %}{{ chip('muted', cr.wins ~ '–' ~ cr.losses) }}</div>{% endif %}
+  </a>
+{% endfor %}
+</div>
+{% call method_note('About team names and logos') %}<p>Team names are the current Sleeper team names. Logos are each manager’s Sleeper team upload; a monogram stands in only where no original is on file.</p>{% endcall %}
+{% endblock %}

@@ -1,0 +1,182 @@
+{% extends "base.html" %}
+{% from "macros.html" import logo %}
+{% from "components.html" import crumbs, vs_shield, prev_next %}
+{% block title %}{% if game.is_championship %}{{ game.season }} Championship — {% endif %}{{ game.team_a }} vs {{ game.team_b }}, {{ game.season }} week {{ game.week }} — LOEF{% endblock %}
+{% block body_class %}tier-competitive{% if game.is_championship %} is-championship-matchup tier-ceremonial{% endif %}{% endblock %}
+{% block main %}
+<div class="wrap">
+  {{ crumbs([('Home', base ~ 'index.html'), ('Seasons', base ~ 'seasons/index.html'), (game.season ~ ' season', base ~ 'seasons/' ~ game.season ~ '.html'), ('Week ' ~ game.week, (base ~ 'seasons/' ~ game.season ~ '/week-' ~ game.week ~ '.html') if week_in_list else None), (game.team_a ~ ' vs ' ~ game.team_b, None)]) }}
+  {% if game.is_championship %}
+  <p class="champ-banner">♛ {{ game.season }} Championship</p>
+  {% endif %}
+  <h1 class="page-title">{{ game.season }} · Week {{ game.week }}</h1>
+  <p class="lede">{{ game.kind | replace('_',' ') | capitalize }} season matchup
+    · <a href="{{ base }}seasons/{{ game.season }}.html">{{ game.season }} season</a>
+    {% if game.is_championship %} · <a href="{{ base }}championships.html#season-{{ game.season }}">Championship bracket</a>{% endif %}
+  </p>
+
+  <div class="matchup-hero">
+    <div class="club">
+      {{ logo(franchises[game.roster_a], 96, base) }}
+      <div>
+        <p class="kicker">Franchise {{ game.roster_a }}</p>
+        <p class="name" style="font-family:var(--display);text-transform:uppercase;margin:0"><a href="{{ base }}franchises/{{ game.roster_a }}.html">{{ game.team_a }}</a></p>
+        <p class="owner">{{ game.display_a }}</p>
+      </div>
+    </div>
+    <div class="scoreline">
+      <p class="vs-wrap">{{ vs_shield(64) }}</p>
+      <p class="score"><span class="{% if game.winner == game.roster_a %}win{% endif %}">{{ '%.2f'|format(game.points_a) }}</span>
+        <span style="opacity:.5">–</span>
+        <span class="{% if game.winner == game.roster_b %}win{% endif %}">{{ '%.2f'|format(game.points_b) }}</span></p>
+      <p class="meta">
+        <span class="mc-status st-final">Final</span> <span class="label-official">Official Sleeper result</span><br>
+        {% if game.margin is not none %}Margin {{ '%.2f'|format(game.margin) }}{% endif %}
+        {% if game.combined is not none %} · Combined {{ '%.2f'|format(game.combined) }}{% endif %}
+      </p>
+    </div>
+    <div class="club">
+      {{ logo(franchises[game.roster_b], 96, base) }}
+      <div>
+        <p class="kicker">Franchise {{ game.roster_b }}</p>
+        <p class="name" style="font-family:var(--display);text-transform:uppercase;margin:0"><a href="{{ base }}franchises/{{ game.roster_b }}.html">{{ game.team_b }}</a></p>
+        <p class="owner">{{ game.display_b }}</p>
+      </div>
+    </div>
+  </div>
+
+
+  {% set starters = (game.lineup_a or []) + (game.lineup_b or []) %}
+  {% set starters = starters | selectattr('player_id') | list %}
+  {% if starters %}
+  {% set best = starters | sort(attribute='points') | last %}
+  {% set best_team = game.team_a if best in game.lineup_a else game.team_b %}
+  <p class="top-starter"><span class="label-calc">Calculated by LOEF</span> Top starter: <a href="{{ base }}{{ best.path }}"><strong>{{ best.player_name }}</strong></a>{% if best.position %} <span class="pos">{{ best.position }}</span>{% endif %} · {{ '%.2f'|format(best.points) }} pts for {{ best_team }} <span class="note">(highest official starter score in this game)</span></p>
+  {% endif %}
+
+  <section class="section">
+    <h2>Starting lineups</h2>
+    <p><span class="label-official">Official Sleeper result</span> Starters by official slot, with official starters_points.</p>
+    <div class="lineup-pair">
+      {% for side, lineup, bench, high, split, opt, mismatch, ssum in [
+        ('a', game.lineup_a, game.bench_a, game.highest_a, game.split_a, game.optimal_a, game.starters_sum_mismatch_a, game.starters_sum_a),
+        ('b', game.lineup_b, game.bench_b, game.highest_b, game.split_b, game.optimal_b, game.starters_sum_mismatch_b, game.starters_sum_b)
+      ] %}
+      <div>
+        <h3><a href="{{ base }}franchises/{{ game['roster_' + side] }}.html">{{ game['team_' + side] }}</a></h3>
+        {% if lineup %}
+        <table class="data lineup-table">
+          <thead><tr><th>Slot</th><th>Player</th><th>Pos</th><th class="num">Pts</th></tr></thead>
+          <tbody>
+          {% for row in lineup %}
+            <tr>
+              <td>{{ row.slot }}</td>
+              <td>{% if row.path %}<a href="{{ base }}{{ row.path }}">{{ row.player_name or 'Empty slot' }}</a>{% else %}{{ row.player_name or 'Empty slot' }}{% endif %}</td>
+              <td>{{ row.position or '—' }}</td>
+              <td class="num">{% if row.points is not none %}{{ '%.2f'|format(row.points) }}{% else %}—{% endif %}</td>
+            </tr>
+          {% endfor %}
+          </tbody>
+        </table>
+        {% if mismatch %}<p class="caveat">Warning: sum of starters_points ({{ '%.2f'|format(ssum) }}) does not equal the official matchup total.</p>{% endif %}
+        {% else %}
+        <p class="caveat">Starting lineup data is not available for this side.</p>
+        {% endif %}
+
+        {% if split %}
+        <p class="kicker" style="margin-top:1rem">Offensive vs defensive scoring</p>
+        <p><span class="label-calc">Calculated by LOEF Lorekeeper</span></p>
+        <div class="split">
+          <p>Offense {{ '%.2f'|format(split.offense) }}</p>
+          <p>Defense (IDP) {{ '%.2f'|format(split.defense) }}</p>
+        </div>
+        <p class="caveat">{{ split.method }}</p>
+        {% endif %}
+
+        {% if high %}
+        <p class="kicker" style="margin-top:1rem">Highest-scoring player</p>
+        <p><span class="label-official">Official Sleeper result</span> From this week’s players_points, including bench.</p>
+        <ul>{% for p in high %}<li>{% if p.path %}<a href="{{ base }}{{ p.path }}">{{ p.player_name }}</a>{% else %}{{ p.player_name }}{% endif %} {{ '%.2f'|format(p.points) }}{% if p.position %} ({{ p.position }}){% endif %}</li>{% endfor %}</ul>
+        {% endif %}
+
+        {% if bench %}
+        <p class="kicker" style="margin-top:1rem">Bench</p>
+        <p><span class="label-official">Official Sleeper result</span> Players listed on the matchup roster minus starters, with official players_points.</p>
+        <table class="data">
+          <thead><tr><th>Player</th><th>Pos</th><th class="num">Pts</th></tr></thead>
+          <tbody>
+          {% for row in bench %}
+            <tr>
+              <td>{% if row.path %}<a href="{{ base }}{{ row.path }}">{{ row.player_name }}</a>{% else %}{{ row.player_name }}{% endif %}</td>
+              <td>{{ row.position or '—' }}</td>
+              <td class="num">{% if row.points is not none %}{{ '%.2f'|format(row.points) }}{% else %}—{% endif %}</td>
+            </tr>
+          {% endfor %}
+          </tbody>
+        </table>
+        {% endif %}
+
+        {% if opt %}
+        <p class="kicker" style="margin-top:1rem">Optimal lineup</p>
+        <p><span class="label-calc">Calculated by LOEF Lorekeeper</span>
+          {{ '%.2f'|format(opt.points) }}{% if opt.missed_points is not none %} · missed points {{ '%.2f'|format(opt.missed_points) }}{% endif %}</p>
+        <table class="data">
+          <thead><tr><th>Slot</th><th>Player</th><th class="num">Pts</th></tr></thead>
+          <tbody>
+          {% for row in opt.lineup %}
+            <tr>
+              <td>{{ row.slot }}</td>
+              <td>{% if row.path %}<a href="{{ base }}{{ row.path }}">{{ row.player_name }}</a>{% else %}{{ row.player_name }}{% endif %}</td>
+              <td class="num">{{ '%.2f'|format(row.points) }}</td>
+            </tr>
+          {% endfor %}
+          </tbody>
+        </table>
+        <p class="caveat">{{ opt.note }}</p>
+        {% else %}
+        <p class="caveat">Optimal lineup is omitted because a required input (catalog eligibility or a fillable slot) was missing.</p>
+        {% endif %}
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Head-to-head entering this game</h2>
+    <p><span class="label-calc">Calculated by LOEF Lorekeeper</span> Official paired results dated before this week, split by regular season and playoffs. A 0–0–0 line means no prior meetings of that kind were on file.</p>
+    <div class="lineup-pair">
+      {% for side, h2h in [('a', game.h2h_entering_a), ('b', game.h2h_entering_b)] %}
+      <div>
+        <h3>{{ game['team_' + side] }}</h3>
+        {% if h2h %}
+        <table class="data">
+          <thead><tr><th>Scope</th><th>Record</th></tr></thead>
+          <tbody>
+            <tr><td>This season, regular</td><td>{{ h2h.season_regular.text }}</td></tr>
+            <tr><td>This season, playoffs</td><td>{{ h2h.season_playoff.text }}</td></tr>
+            <tr><td>All years, regular</td><td>{{ h2h.alltime_regular.text }}</td></tr>
+            <tr><td>All years, playoffs</td><td>{{ h2h.alltime_playoff.text }}</td></tr>
+          </tbody>
+        </table>
+        {% else %}<p>Prior meetings could not be compiled.</p>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  {{ prev_next(('Game ' ~ (game_pos[0] - 1) ~ ' of ' ~ game_pos[1] ~ ' this week', base ~ prev_game) if prev_game else None, ('Game ' ~ (game_pos[0] + 1) ~ ' of ' ~ game_pos[1] ~ ' this week', base ~ next_game) if next_game else None, 'matchup') }}
+  <p class="sec-link-row">{% if week_in_list %}<a href="{{ base }}seasons/{{ game.season }}/week-{{ game.week }}.html">All week {{ game.week }} results</a> · {% endif %}<a href="{{ base }}{{ rivalry_path }}">Rivalry history</a> · <a href="{{ base }}seasons/{{ game.season }}.html">{{ game.season }} season</a></p>
+  {% if game.nav and game.nav.franchise %}
+  <p class="caveat">
+    {% for rid, n in game.nav.franchise.items() %}
+      Franchise {{ rid }}:
+      {% if n.prev %}<a href="{{ base }}{{ n.prev.path }}">previous week {{ n.prev.week }}</a>{% else %}no prior game this season{% endif %}
+      ·
+      {% if n.next %}<a href="{{ base }}{{ n.next.path }}">next week {{ n.next.week }}</a>{% else %}no later game this season{% endif %}
+      {% if not loop.last %}<br>{% endif %}
+    {% endfor %}
+  </p>
+  {% endif %}
+  <p class="caveat">Official figures are copied from Sleeper matchup points, starters, starters_points and players_points. Calculated sections are labeled and are omitted when a required input is missing. Names as of this season come from that season’s Sleeper standings. Franchise logos are current archive marks.</p>
+</div>
+{% endblock %}

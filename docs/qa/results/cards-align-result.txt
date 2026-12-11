@@ -1,0 +1,3 @@
+1440px: 53 matchup cards; score misalignment: 0; names clipped/ellipsised: 0; VS shield between the scores: 53/53; card height min/max 169/189px; longest pair: "Get ARich or Die Trying vs Amused2death"
+768px: 53 matchup cards; score misalignment: 0; names clipped/ellipsised: 0; VS shield between the scores: 53/53; card height min/max 250/331px; longest pair: "Get ARich or Die Trying vs Amused2death"
+390px: 53 matchup cards; score misalignment: 0; names clipped/ellipsised: 0; VS shield between the scores: 53/53; card height min/max 190/275px; longest pair: "Get ARich or Die Trying vs Amused2death"

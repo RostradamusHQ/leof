@@ -1,0 +1,110 @@
+[
+  {
+    "transaction_id": "1311324594010873856",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 17,
+    "roster_ids": [
+      6
+    ],
+    "adds": {
+      "12585": 6
+    },
+    "drops": null,
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1767006655746,
+    "status_updated": 1767024283800
+  },
+  {
+    "transaction_id": "1311009609405702144",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 17,
+    "roster_ids": [
+      9
+    ],
+    "adds": {
+      "10916": 9
+    },
+    "drops": null,
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1766931557564,
+    "status_updated": 1766937934964
+  },
+  {
+    "transaction_id": "1309921214759702528",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 17,
+    "roster_ids": [
+      6
+    ],
+    "adds": {
+      "260": 6
+    },
+    "drops": null,
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1766672064060,
+    "status_updated": 1766678710690
+  },
+  {
+    "transaction_id": "1309640091517353984",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 17,
+    "roster_ids": [
+      2
+    ],
+    "adds": {
+      "12658": 2
+    },
+    "drops": {
+      "9220": 2
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1766605039055,
+    "status_updated": 1766678710690
+  },
+  {
+    "transaction_id": "1309567216198389760",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 17,
+    "roster_ids": [
+      7
+    ],
+    "adds": {
+      "1689": 7
+    },
+    "drops": {
+      "2359": 7
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1766587664226,
+    "status_updated": 1766592301634
+  },
+  {
+    "transaction_id": "1309566896638550016",
+    "type": "waiver",
+    "status": "complete",
+    "leg": 17,
+    "roster_ids": [
+      7
+    ],
+    "adds": {
+      "12775": 7
+    },
+    "drops": {
+      "829": 7
+    },
+    "draft_picks": [],
+    "waiver_budget": [],
+    "created": 1766587588037,
+    "status_updated": 1766592301634
+  }
+]

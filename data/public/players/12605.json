@@ -1,0 +1,233 @@
+{
+  "player_id": "12605",
+  "full_name": "Jacob Parrish",
+  "position": "DB",
+  "nfl_team": "TB",
+  "fantasy_positions": [
+    "DB"
+  ],
+  "catalog_snapshot": true,
+  "path": "players/12605.html",
+  "appearances": [
+    {
+      "season": "2026",
+      "week": 10,
+      "roster_id": 8,
+      "team_name": "Forgot About Trey",
+      "display_name": "KalCraig",
+      "points": 0.0,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2026/week-10/roster-8-vs-roster-9.html",
+      "opponent_roster_id": 9,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 11,
+      "roster_id": 8,
+      "team_name": "Forgot About Trey",
+      "display_name": "KalCraig",
+      "points": 0.5,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2026/week-11/roster-8-vs-roster-11.html",
+      "opponent_roster_id": 11,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
+    }
+  ],
+  "drafts": [],
+  "trades": [],
+  "completeness": {
+    "status": "incomplete",
+    "notes": [
+      "Career timeline and ownership rows are built only from completed Sleeper drafts and completed transactions (trades, waiver claims, free-agent adds and drops, commissioner moves). Failed waiver bids are not in the public archive.",
+      "A listed matchup week proves only that the player was on that week’s Sleeper matchup roster. Weeks without a listing, including most of the offseason, are not proof of being unowned or owned.",
+      "First-round bye weeks have official points but no paired opponent; those weeks are included in point totals and labeled unpaired. Week 18 unpaired points are excluded, consistent with official PF.",
+      "Playoff splits count winners-bracket games only as playoffs. Losers-bracket games are labeled consolation. They are not league title games.",
+      "The 2026 franchise is taken from the current Sleeper roster file, which is a snapshot, not a week-by-week history.",
+      "NFL name, position and team are from the player catalog snapshot at build time, not a historical NFL record.",
+      "Point totals add official players_points only for listed weeks 1–17. Scoring rules changed by season (see the season table). They are not a Sleeper-published career stat line.",
+      "Ownership and statistics below are limited to what the public Sleeper files prove.",
+      "A week is listed only when this player appears in that week's matchup `players` list. Gaps do not prove the player was unowned, and a listing does not reconstruct taxi, IR, or waiver timing.",
+      "Name, position and NFL team come from the NFL player catalog snapshot used at build time (and draft metadata when present). They are not a weekly historical record and may not match the player's team or status in that season.",
+      "Sleeper matchup files do not include weekly taxi or IR lists, so those assignments cannot be verified here.",
+      "Where a figure cannot be proven, it is omitted rather than estimated."
+    ]
+  },
+  "proven_start_count": 0,
+  "proven_appearance_count": 2,
+  "proven_points_in_listed_weeks": 0.5,
+  "proven_points_as_starter": 0.0,
+  "stats_are_partial": true,
+  "current_franchise": null,
+  "original_draft": null,
+  "timeline": [
+    {
+      "kind": "waiver_add",
+      "txn_type": "waiver",
+      "role": "add",
+      "season": "2026",
+      "week": 10,
+      "created_local": "2026-11-15 15:45:54 EST",
+      "roster_id": 8,
+      "from_roster_id": null,
+      "to_roster_id": 8,
+      "transaction_id": "1427795797772083200",
+      "trade_path": null,
+      "draft_path": null,
+      "pick_no": null,
+      "round": null,
+      "waiver_budget": null,
+      "trade": null,
+      "franchise": {
+        "roster_id": 8,
+        "display_name": "KalCraig",
+        "team_name": "Forgot About Trey",
+        "label": "Forgot About Trey"
+      },
+      "to_franchise": {
+        "roster_id": 8,
+        "display_name": "KalCraig",
+        "team_name": "Forgot About Trey",
+        "label": "Forgot About Trey"
+      },
+      "label": "Added on waivers by Forgot About Trey in 2026 week 10 (2026-11-15 15:45:54 EST)."
+    },
+    {
+      "kind": "waiver_drop",
+      "txn_type": "waiver",
+      "role": "drop",
+      "season": "2026",
+      "week": 11,
+      "created_local": "2026-11-24 01:54:08 EST",
+      "roster_id": 8,
+      "from_roster_id": 8,
+      "to_roster_id": null,
+      "transaction_id": "1430847969069912064",
+      "trade_path": null,
+      "draft_path": null,
+      "pick_no": null,
+      "round": null,
+      "waiver_budget": null,
+      "trade": null,
+      "franchise": {
+        "roster_id": 8,
+        "display_name": "KalCraig",
+        "team_name": "Forgot About Trey",
+        "label": "Forgot About Trey"
+      },
+      "from_franchise": {
+        "roster_id": 8,
+        "display_name": "KalCraig",
+        "team_name": "Forgot About Trey",
+        "label": "Forgot About Trey"
+      },
+      "label": "Dropped as part of a waiver claim by Forgot About Trey in 2026 week 11 (2026-11-24 01:54:08 EST)."
+    }
+  ],
+  "ownership": [
+    {
+      "roster_id": 8,
+      "display_name": "KalCraig",
+      "team_name": "Forgot About Trey",
+      "label": "Forgot About Trey",
+      "from_season": "2026",
+      "from_week": 10,
+      "from_local": "2026-11-15 15:45:54 EST",
+      "to_season": "2026",
+      "to_week": 11,
+      "to_local": "2026-11-24 01:54:08 EST",
+      "how_acquired": "Waiver claim",
+      "how_departed": "Dropped as part of a waiver claim",
+      "acquired_unproven": false,
+      "departed_unproven": false,
+      "is_current": null,
+      "notes": [],
+      "team_names_seen": [
+        {
+          "season": "2026",
+          "name": "Forgot About Trey"
+        }
+      ],
+      "unproven": false
+    }
+  ],
+  "points_by_season_franchise": [
+    {
+      "season": "2026",
+      "roster_id": 8,
+      "team_name": "Forgot About Trey",
+      "display_name": "KalCraig",
+      "points": 0.5,
+      "starter_points": 0.0,
+      "games_listed": 2,
+      "starts": 0,
+      "regular_points": 0.5,
+      "winners_bracket_points": 0.0,
+      "consolation_points": 0.0,
+      "unpaired_playoff_points": 0.0,
+      "other_playoff_points": 0.0,
+      "has_any_points": true,
+      "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
+    }
+  ],
+  "career_points_listed_weeks": 0.5,
+  "career_starter_points": 0.0,
+  "top_performances": [
+    {
+      "season": "2026",
+      "week": 11,
+      "points": 0.5,
+      "started": false,
+      "slot": null,
+      "roster_id": 8,
+      "team_name": "Forgot About Trey",
+      "display_name": "KalCraig",
+      "matchup_path": "seasons/2026/week-11/roster-8-vs-roster-11.html",
+      "kind": "regular",
+      "kind_label": "Regular season",
+      "is_championship": false,
+      "unpaired": null
+    },
+    {
+      "season": "2026",
+      "week": 10,
+      "points": 0.0,
+      "started": false,
+      "slot": null,
+      "roster_id": 8,
+      "team_name": "Forgot About Trey",
+      "display_name": "KalCraig",
+      "matchup_path": "seasons/2026/week-10/roster-8-vs-roster-9.html",
+      "kind": "regular",
+      "kind_label": "Regular season",
+      "is_championship": false,
+      "unpaired": null
+    }
+  ],
+  "splits": [
+    {
+      "kind": "regular",
+      "label": "Regular season",
+      "points": 0.5,
+      "starter_points": 0.0,
+      "games_listed": 2,
+      "starts": 0,
+      "has_points": true
+    }
+  ],
+  "championship_appearances": [],
+  "scoring_notes": {
+    "2023": "2023 scoring did not include kickoff or punt return yards. Bench was 16 spots.",
+    "2024": "2024 scoring: kickoff and punt return yards were worth 0.1 points each. Bench was 20 spots.",
+    "2025": "2025 scoring: kickoff and punt return yards were worth 0.1 points each. Bench was 20 spots.",
+    "2026": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
+  }
+}

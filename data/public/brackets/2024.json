@@ -1,0 +1,2309 @@
+{
+  "season": "2024",
+  "league_id": "1048688520887455744",
+  "status": "complete",
+  "champion_roster_id": 1,
+  "runner_up_roster_id": 12,
+  "third_place_roster_id": 8,
+  "champion": {
+    "roster_id": 1,
+    "display_name": "Rostradamus",
+    "team_name": "Rostradamus"
+  },
+  "runner_up": {
+    "roster_id": 12,
+    "display_name": "hillzi420",
+    "team_name": "WatsOn Whacks Off"
+  },
+  "third_place": {
+    "roster_id": 8,
+    "display_name": "KalCraig",
+    "team_name": "O-Bijan Kenobi"
+  },
+  "consolation_winner": {
+    "roster_id": 7,
+    "display_name": "Karnak",
+    "team_name": "Joe Buck Yourself"
+  },
+  "metadata_latest_league_winner_roster_id": "1",
+  "winners_bracket": [
+    {
+      "m": 1,
+      "r": 1,
+      "l": 9,
+      "w": 12,
+      "t1": 12,
+      "t2": 9,
+      "week": 15,
+      "played": true,
+      "matchup_id": 1,
+      "matchup_path": "seasons/2024/week-15/roster-9-vs-roster-12.html",
+      "margin": 101.9,
+      "t1_points": 215.34,
+      "t2_points": 113.44,
+      "t1_seed": 4,
+      "t2_seed": 5,
+      "t1_is_bye": false,
+      "t2_is_bye": false
+    },
+    {
+      "m": 2,
+      "r": 1,
+      "l": 11,
+      "w": 1,
+      "t1": 11,
+      "t2": 1,
+      "week": 15,
+      "played": true,
+      "matchup_id": 2,
+      "matchup_path": "seasons/2024/week-15/roster-1-vs-roster-11.html",
+      "margin": 27.78,
+      "t1_points": 157.6,
+      "t2_points": 185.38,
+      "t1_seed": 6,
+      "t2_seed": 3,
+      "t1_is_bye": false,
+      "t2_is_bye": false
+    },
+    {
+      "m": 3,
+      "r": 2,
+      "l": 3,
+      "w": 12,
+      "t1": 3,
+      "t2": 12,
+      "t2_from": {
+        "w": 1
+      },
+      "week": 16,
+      "played": true,
+      "matchup_id": 1,
+      "matchup_path": "seasons/2024/week-16/roster-3-vs-roster-12.html",
+      "margin": 42.28,
+      "t1_points": 161.96,
+      "t2_points": 204.24,
+      "t1_seed": 1,
+      "t2_seed": 4,
+      "t1_is_bye": true,
+      "t2_is_bye": false
+    },
+    {
+      "m": 4,
+      "r": 2,
+      "l": 8,
+      "w": 1,
+      "t1": 8,
+      "t2": 1,
+      "t2_from": {
+        "w": 2
+      },
+      "week": 16,
+      "played": true,
+      "matchup_id": 2,
+      "matchup_path": "seasons/2024/week-16/roster-1-vs-roster-8.html",
+      "margin": 80.12,
+      "t1_points": 144.78,
+      "t2_points": 224.9,
+      "t1_seed": 2,
+      "t2_seed": 3,
+      "t1_is_bye": true,
+      "t2_is_bye": false
+    },
+    {
+      "p": 5,
+      "m": 5,
+      "r": 2,
+      "l": 9,
+      "w": 11,
+      "t1": 9,
+      "t2": 11,
+      "t2_from": {
+        "l": 2
+      },
+      "t1_from": {
+        "l": 1
+      },
+      "week": 16,
+      "played": true,
+      "matchup_id": 3,
+      "matchup_path": "seasons/2024/week-16/roster-9-vs-roster-11.html",
+      "margin": 65.02,
+      "t1_points": 122.62,
+      "t2_points": 187.64,
+      "t1_seed": 5,
+      "t2_seed": 6,
+      "t1_is_bye": false,
+      "t2_is_bye": false
+    },
+    {
+      "p": 1,
+      "m": 6,
+      "r": 3,
+      "l": 12,
+      "w": 1,
+      "t1": 12,
+      "t2": 1,
+      "t2_from": {
+        "w": 4
+      },
+      "t1_from": {
+        "w": 3
+      },
+      "week": 17,
+      "played": true,
+      "matchup_id": 1,
+      "matchup_path": "seasons/2024/week-17/roster-1-vs-roster-12.html",
+      "margin": 58.64,
+      "t1_points": 145.42,
+      "t2_points": 204.06,
+      "t1_seed": 4,
+      "t2_seed": 3,
+      "t1_is_bye": false,
+      "t2_is_bye": false
+    },
+    {
+      "p": 3,
+      "m": 7,
+      "r": 3,
+      "l": 3,
+      "w": 8,
+      "t1": 3,
+      "t2": 8,
+      "t2_from": {
+        "l": 4
+      },
+      "t1_from": {
+        "l": 3
+      },
+      "week": 17,
+      "played": true,
+      "matchup_id": 2,
+      "matchup_path": "seasons/2024/week-17/roster-3-vs-roster-8.html",
+      "margin": 26.36,
+      "t1_points": 176.7,
+      "t2_points": 203.06,
+      "t1_seed": 1,
+      "t2_seed": 2,
+      "t1_is_bye": false,
+      "t2_is_bye": false
+    }
+  ],
+  "losers_bracket": [
+    {
+      "m": 1,
+      "r": 1,
+      "l": 2,
+      "w": 7,
+      "t1": 2,
+      "t2": 7,
+      "t1_display_name": "Odog689",
+      "t1_team_name": "One last breath",
+      "t2_display_name": "Karnak",
+      "t2_team_name": "Joe Buck Yourself",
+      "w_display_name": "Karnak",
+      "w_team_name": "Joe Buck Yourself",
+      "l_display_name": "Odog689",
+      "l_team_name": "One last breath"
+    },
+    {
+      "m": 2,
+      "r": 1,
+      "l": 5,
+      "w": 6,
+      "t1": 6,
+      "t2": 5,
+      "t1_display_name": "KcBlaze7",
+      "t1_team_name": "Blaze World",
+      "t2_display_name": "OwenK15",
+      "t2_team_name": "The Good Guys",
+      "w_display_name": "KcBlaze7",
+      "w_team_name": "Blaze World",
+      "l_display_name": "OwenK15",
+      "l_team_name": "The Good Guys"
+    },
+    {
+      "m": 3,
+      "r": 2,
+      "l": 10,
+      "w": 7,
+      "t1": 10,
+      "t2": 7,
+      "t2_from": {
+        "w": 1
+      },
+      "t1_display_name": "Amused2death",
+      "t1_team_name": null,
+      "t2_display_name": "Karnak",
+      "t2_team_name": "Joe Buck Yourself",
+      "w_display_name": "Karnak",
+      "w_team_name": "Joe Buck Yourself",
+      "l_display_name": "Amused2death",
+      "l_team_name": null
+    },
+    {
+      "m": 4,
+      "r": 2,
+      "l": 4,
+      "w": 6,
+      "t1": 4,
+      "t2": 6,
+      "t2_from": {
+        "w": 2
+      },
+      "t1_display_name": "amygedden",
+      "t1_team_name": null,
+      "t2_display_name": "KcBlaze7",
+      "t2_team_name": "Blaze World",
+      "w_display_name": "KcBlaze7",
+      "w_team_name": "Blaze World",
+      "l_display_name": "amygedden",
+      "l_team_name": null
+    },
+    {
+      "p": 5,
+      "m": 5,
+      "r": 2,
+      "l": 2,
+      "w": 5,
+      "t1": 2,
+      "t2": 5,
+      "t2_from": {
+        "l": 2
+      },
+      "t1_from": {
+        "l": 1
+      },
+      "t1_display_name": "Odog689",
+      "t1_team_name": "One last breath",
+      "t2_display_name": "OwenK15",
+      "t2_team_name": "The Good Guys",
+      "w_display_name": "OwenK15",
+      "w_team_name": "The Good Guys",
+      "l_display_name": "Odog689",
+      "l_team_name": "One last breath"
+    },
+    {
+      "p": 1,
+      "m": 6,
+      "r": 3,
+      "l": 6,
+      "w": 7,
+      "t1": 7,
+      "t2": 6,
+      "t2_from": {
+        "w": 4
+      },
+      "t1_from": {
+        "w": 3
+      },
+      "t1_display_name": "Karnak",
+      "t1_team_name": "Joe Buck Yourself",
+      "t2_display_name": "KcBlaze7",
+      "t2_team_name": "Blaze World",
+      "w_display_name": "Karnak",
+      "w_team_name": "Joe Buck Yourself",
+      "l_display_name": "KcBlaze7",
+      "l_team_name": "Blaze World"
+    },
+    {
+      "p": 3,
+      "m": 7,
+      "r": 3,
+      "l": 10,
+      "w": 4,
+      "t1": 10,
+      "t2": 4,
+      "t2_from": {
+        "l": 4
+      },
+      "t1_from": {
+        "l": 3
+      },
+      "t1_display_name": "Amused2death",
+      "t1_team_name": null,
+      "t2_display_name": "amygedden",
+      "t2_team_name": null,
+      "w_display_name": "amygedden",
+      "w_team_name": null,
+      "l_display_name": "Amused2death",
+      "l_team_name": null
+    }
+  ],
+  "tree": {
+    "season": "2024",
+    "provisional": false,
+    "layout": "six_team_byes",
+    "settings": {
+      "playoff_teams": 6,
+      "playoff_week_start": 15,
+      "playoff_type": 1,
+      "playoff_round_type": 0,
+      "playoff_seed_type": 0,
+      "last_scored_leg": 17
+    },
+    "derivation": {
+      "source": "Sleeper winners_bracket plus league settings and scored week 15–17 pairings.",
+      "playoff_teams": 6,
+      "playoff_week_start": 15,
+      "playoff_type": 1,
+      "playoff_round_type": 0,
+      "playoff_seed_type": 0,
+      "layout": "six_team_byes",
+      "seeds": "Seeds are regular-season standing ranks 1 through playoff_teams (sort: wins, ties, official PF). playoff_seed_type is 0 in every Sleeper season on file; no other seed key is present.",
+      "byes": "A side is a bye when it has no t1_from/t2_from and that roster does not appear in an earlier title-path winners_bracket game.",
+      "feeders": "Semifinal and final pairings follow t1_from/t2_from (w = winner of match m, l = loser of match m). They are not assumed from seed numbers, so a reseed would be reflected automatically.",
+      "scores": "Scores attach only when a scored paired matchup in a playoff week contains both rosters, and only for weeks at or before last_scored_leg. Unscored 0–0 placeholders are ignored.",
+      "provisional": false
+    },
+    "seeds": [
+      {
+        "seed": 1,
+        "roster_id": 3,
+        "display_name": "JofaGarv77",
+        "team_name": "Starvin Marvin",
+        "record": "10-4-0",
+        "fpts": 2353.12,
+        "bye": true
+      },
+      {
+        "seed": 2,
+        "roster_id": 8,
+        "display_name": "KalCraig",
+        "team_name": "O-Bijan Kenobi",
+        "record": "9-5-0",
+        "fpts": 2334.18,
+        "bye": true
+      },
+      {
+        "seed": 3,
+        "roster_id": 1,
+        "display_name": "Rostradamus",
+        "team_name": "Rostradamus",
+        "record": "8-6-0",
+        "fpts": 2374.14,
+        "bye": false
+      },
+      {
+        "seed": 4,
+        "roster_id": 12,
+        "display_name": "hillzi420",
+        "team_name": "WatsOn Whacks Off",
+        "record": "8-6-0",
+        "fpts": 2348.08,
+        "bye": false
+      },
+      {
+        "seed": 5,
+        "roster_id": 9,
+        "display_name": "BallzDeepnTDs",
+        "team_name": "Mixon up a Swift Chubb",
+        "record": "8-6-0",
+        "fpts": 2135.44,
+        "bye": false
+      },
+      {
+        "seed": 6,
+        "roster_id": 11,
+        "display_name": "jasonsmith6",
+        "team_name": "In it tua win it",
+        "record": "7-7-0",
+        "fpts": 2258.54,
+        "bye": false
+      }
+    ],
+    "columns": [
+      {
+        "key": "quarterfinals",
+        "label": "Quarterfinals",
+        "week": 15,
+        "games": [
+          {
+            "m": 1,
+            "r": 1,
+            "p": null,
+            "label": "Quarterfinals",
+            "week": 15,
+            "played": true,
+            "matchup_id": 1,
+            "matchup_path": "seasons/2024/week-15/roster-9-vs-roster-12.html",
+            "top": {
+              "roster_id": 12,
+              "seed": 4,
+              "display_name": "hillzi420",
+              "team_name": "WatsOn Whacks Off",
+              "points": 215.34,
+              "is_winner": true,
+              "is_loser": false,
+              "is_bye": false,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "bottom": {
+              "roster_id": 9,
+              "seed": 5,
+              "display_name": "BallzDeepnTDs",
+              "team_name": "Mixon up a Swift Chubb",
+              "points": 113.44,
+              "is_winner": false,
+              "is_loser": true,
+              "is_bye": false,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "t1": {
+              "roster_id": 12,
+              "seed": 4,
+              "display_name": "hillzi420",
+              "team_name": "WatsOn Whacks Off",
+              "points": 215.34,
+              "is_winner": true,
+              "is_loser": false,
+              "is_bye": false,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "t2": {
+              "roster_id": 9,
+              "seed": 5,
+              "display_name": "BallzDeepnTDs",
+              "team_name": "Mixon up a Swift Chubb",
+              "points": 113.44,
+              "is_winner": false,
+              "is_loser": true,
+              "is_bye": false,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "winner_roster_id": 12,
+            "loser_roster_id": 9,
+            "margin": 101.9,
+            "caption": "No. 4 WatsOn Whacks Off defeated No. 5 Mixon up a Swift Chubb 215.34–113.44 in the quarterfinals (week 15), by 101.90 points.",
+            "t1_from": null,
+            "t2_from": null,
+            "is_championship": false,
+            "is_third_place": false,
+            "preview_starters": {
+              "top": [
+                {
+                  "slot": "QB",
+                  "player_name": "Kyler Murray",
+                  "player_id": "5849",
+                  "points": 10.06,
+                  "empty": false,
+                  "path": "players/5849.html"
+                },
+                {
+                  "slot": "RB",
+                  "player_name": "Saquon Barkley",
+                  "player_id": "4866",
+                  "points": 9.4,
+                  "empty": false,
+                  "path": "players/4866.html"
+                },
+                {
+                  "slot": "RB",
+                  "player_name": "James Cook III",
+                  "player_id": "8138",
+                  "points": 27.3,
+                  "empty": false,
+                  "path": "players/8138.html"
+                },
+                {
+                  "slot": "WR",
+                  "player_name": "Terry McLaurin",
+                  "player_id": "5927",
+                  "points": 26.3,
+                  "empty": false,
+                  "path": "players/5927.html"
+                },
+                {
+                  "slot": "WR",
+                  "player_name": "Davante Adams",
+                  "player_id": "2133",
+                  "points": 45.8,
+                  "empty": false,
+                  "path": "players/2133.html"
+                },
+                {
+                  "slot": "TE",
+                  "player_name": "Hunter Henry",
+                  "player_id": "3214",
+                  "points": 6.5,
+                  "empty": false,
+                  "path": "players/3214.html"
+                },
+                {
+                  "slot": "FLEX",
+                  "player_name": "DK Metcalf",
+                  "player_id": "5846",
+                  "points": 5.8,
+                  "empty": false,
+                  "path": "players/5846.html"
+                },
+                {
+                  "slot": "FLEX",
+                  "player_name": "Calvin Ridley",
+                  "player_id": "4981",
+                  "points": 9.0,
+                  "empty": false,
+                  "path": "players/4981.html"
+                },
+                {
+                  "slot": "SUPER_FLEX",
+                  "player_name": "Josh Allen",
+                  "player_id": "4984",
+                  "points": 42.28,
+                  "empty": false,
+                  "path": "players/4984.html"
+                },
+                {
+                  "slot": "IDP_FLEX",
+                  "player_name": "Zaire Franklin",
+                  "player_id": "5346",
+                  "points": 11.5,
+                  "empty": false,
+                  "path": "players/5346.html"
+                },
+                {
+                  "slot": "DL",
+                  "player_name": "Harold Landry III",
+                  "player_id": "5030",
+                  "points": 5.0,
+                  "empty": false,
+                  "path": "players/5030.html"
+                },
+                {
+                  "slot": "LB",
+                  "player_name": "Daiyan Henley",
+                  "player_id": "10914",
+                  "points": 7.5,
+                  "empty": false,
+                  "path": "players/10914.html"
+                },
+                {
+                  "slot": "DB",
+                  "player_name": "Marcus Jones",
+                  "player_id": "8359",
+                  "points": 8.9,
+                  "empty": false,
+                  "path": "players/8359.html"
+                }
+              ],
+              "bottom": [
+                {
+                  "slot": "QB",
+                  "player_name": "Jalen Hurts",
+                  "player_id": "6904",
+                  "points": 28.1,
+                  "empty": false,
+                  "path": "players/6904.html"
+                },
+                {
+                  "slot": "RB",
+                  "player_name": "Joe Mixon",
+                  "player_id": "4018",
+                  "points": 10.6,
+                  "empty": false,
+                  "path": "players/4018.html"
+                },
+                {
+                  "slot": "RB",
+                  "player_name": "Gus Edwards",
+                  "player_id": "5248",
+                  "points": 2.3,
+                  "empty": false,
+                  "path": "players/5248.html"
+                },
+                {
+                  "slot": "WR",
+                  "player_name": "Courtland Sutton",
+                  "player_id": "5045",
+                  "points": 13.2,
+                  "empty": false,
+                  "path": "players/5045.html"
+                },
+                {
+                  "slot": "WR",
+                  "player_name": "Zay Flowers",
+                  "player_id": "9997",
+                  "points": 11.3,
+                  "empty": false,
+                  "path": "players/9997.html"
+                },
+                {
+                  "slot": "TE",
+                  "player_name": "Zach Ertz",
+                  "player_id": "1339",
+                  "points": 4.5,
+                  "empty": false,
+                  "path": "players/1339.html"
+                },
+                {
+                  "slot": "FLEX",
+                  "player_name": "Jameson Williams",
+                  "player_id": "8148",
+                  "points": 12.7,
+                  "empty": false,
+                  "path": "players/8148.html"
+                },
+                {
+                  "slot": "FLEX",
+                  "player_name": "Tyreek Hill",
+                  "player_id": "3321",
+                  "points": 7.6,
+                  "empty": false,
+                  "path": "players/3321.html"
+                },
+                {
+                  "slot": "SUPER_FLEX",
+                  "player_name": "Jameis Winston",
+                  "player_id": "2306",
+                  "points": 2.64,
+                  "empty": false,
+                  "path": "players/2306.html"
+                },
+                {
+                  "slot": "IDP_FLEX",
+                  "player_name": "Foyesade Oluokun",
+                  "player_id": "5332",
+                  "points": 4.5,
+                  "empty": false,
+                  "path": "players/5332.html"
+                },
+                {
+                  "slot": "DL",
+                  "player_name": "Will Anderson Jr.",
+                  "player_id": "10892",
+                  "points": 5.0,
+                  "empty": false,
+                  "path": "players/10892.html"
+                },
+                {
+                  "slot": "LB",
+                  "player_name": "Zack Baun",
+                  "player_id": "6815",
+                  "points": 5.0,
+                  "empty": false,
+                  "path": "players/6815.html"
+                },
+                {
+                  "slot": "DB",
+                  "player_name": "Derwin James Jr.",
+                  "player_id": "4971",
+                  "points": 6.0,
+                  "empty": false,
+                  "path": "players/4971.html"
+                }
+              ]
+            }
+          },
+          {
+            "m": 2,
+            "r": 1,
+            "p": null,
+            "label": "Quarterfinals",
+            "week": 15,
+            "played": true,
+            "matchup_id": 2,
+            "matchup_path": "seasons/2024/week-15/roster-1-vs-roster-11.html",
+            "top": {
+              "roster_id": 1,
+              "seed": 3,
+              "display_name": "Rostradamus",
+              "team_name": "Rostradamus",
+              "points": 185.38,
+              "is_winner": true,
+              "is_loser": false,
+              "is_bye": false,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "bottom": {
+              "roster_id": 11,
+              "seed": 6,
+              "display_name": "jasonsmith6",
+              "team_name": "In it tua win it",
+              "points": 157.6,
+              "is_winner": false,
+              "is_loser": true,
+              "is_bye": false,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "t1": {
+              "roster_id": 11,
+              "seed": 6,
+              "display_name": "jasonsmith6",
+              "team_name": "In it tua win it",
+              "points": 157.6,
+              "is_winner": false,
+              "is_loser": true,
+              "is_bye": false,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "t2": {
+              "roster_id": 1,
+              "seed": 3,
+              "display_name": "Rostradamus",
+              "team_name": "Rostradamus",
+              "points": 185.38,
+              "is_winner": true,
+              "is_loser": false,
+              "is_bye": false,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "winner_roster_id": 1,
+            "loser_roster_id": 11,
+            "margin": 27.78,
+            "caption": "No. 3 Rostradamus defeated No. 6 In it tua win it 185.38–157.60 in the quarterfinals (week 15), by 27.78 points.",
+            "t1_from": null,
+            "t2_from": null,
+            "is_championship": false,
+            "is_third_place": false,
+            "preview_starters": {
+              "top": [
+                {
+                  "slot": "QB",
+                  "player_name": "Jayden Daniels",
+                  "player_id": "11566",
+                  "points": 23.64,
+                  "empty": false,
+                  "path": "players/11566.html"
+                },
+                {
+                  "slot": "RB",
+                  "player_name": "Jonathan Taylor",
+                  "player_id": "6813",
+                  "points": 11.1,
+                  "empty": false,
+                  "path": "players/6813.html"
+                },
+                {
+                  "slot": "RB",
+                  "player_name": "De'Von Achane",
+                  "player_id": "9226",
+                  "points": 15.6,
+                  "empty": false,
+                  "path": "players/9226.html"
+                },
+                {
+                  "slot": "WR",
+                  "player_name": "Ja'Marr Chase",
+                  "player_id": "7564",
+                  "points": 19.4,
+                  "empty": false,
+                  "path": "players/7564.html"
+                },
+                {
+                  "slot": "WR",
+                  "player_name": "Jerry Jeudy",
+                  "player_id": "6783",
+                  "points": 21.8,
+                  "empty": false,
+                  "path": "players/6783.html"
+                },
+                {
+                  "slot": "TE",
+                  "player_name": "Sam LaPorta",
+                  "player_id": "10859",
+                  "points": 18.1,
+                  "empty": false,
+                  "path": "players/10859.html"
+                },
+                {
+                  "slot": "FLEX",
+                  "player_name": "Jordan Addison",
+                  "player_id": "9756",
+                  "points": 13.3,
+                  "empty": false,
+                  "path": "players/9756.html"
+                },
+                {
+                  "slot": "FLEX",
+                  "player_name": "Rachaad White",
+                  "player_id": "8136",
+                  "points": 14.1,
+                  "empty": false,
+                  "path": "players/8136.html"
+                },
+                {
+                  "slot": "SUPER_FLEX",
+                  "player_name": "Joe Burrow",
+                  "player_id": "6770",
+                  "points": 18.84,
+                  "empty": false,
+                  "path": "players/6770.html"
+                },
+                {
+                  "slot": "IDP_FLEX",
+                  "player_name": "Eric Kendricks",
+                  "player_id": "2350",
+                  "points": 6.5,
+                  "empty": false,
+                  "path": "players/2350.html"
+                },
+                {
+                  "slot": "DL",
+                  "player_name": "Trey Hendrickson",
+                  "player_id": "4135",
+                  "points": 2.5,
+                  "empty": false,
+                  "path": "players/4135.html"
+                },
+                {
+                  "slot": "LB",
+                  "player_name": "Terrel Bernard",
+                  "player_id": "8311",
+                  "points": 7.5,
+                  "empty": false,
+                  "path": "players/8311.html"
+                },
+                {
+                  "slot": "DB",
+                  "player_name": "Brian Branch",
+                  "player_id": "10905",
+                  "points": 13.0,
+                  "empty": false,
+                  "path": "players/10905.html"
+                }
+              ],
+              "bottom": [
+                {
+                  "slot": "QB",
+                  "player_name": "Jared Goff",
+                  "player_id": "3163",
+                  "points": 42.06,
+                  "empty": false,
+                  "path": "players/3163.html"
+                },
+                {
+                  "slot": "RB",
+                  "player_name": "James Conner",
+                  "player_id": "4137",
+                  "points": 31.8,
+                  "empty": false,
+                  "path": "players/4137.html"
+                },
+                {
+                  "slot": "RB",
+                  "player_name": "Jaylen Warren",
+                  "player_id": "8228",
+                  "points": 2.5,
+                  "empty": false,
+                  "path": "players/8228.html"
+                },
+                {
+                  "slot": "WR",
+                  "player_name": "Deebo Samuel Sr.",
+                  "player_id": "5872",
+                  "points": 12.1,
+                  "empty": false,
+                  "path": "players/5872.html"
+                },
+                {
+                  "slot": "WR",
+                  "player_name": "Cooper Kupp",
+                  "player_id": "4039",
+                  "points": 0.0,
+                  "empty": false,
+                  "path": "players/4039.html"
+                },
+                {
+                  "slot": "TE",
+                  "player_name": "George Kittle",
+                  "player_id": "4217",
+                  "points": 10.1,
+                  "empty": false,
+                  "path": "players/4217.html"
+                },
+                {
+                  "slot": "FLEX",
+                  "player_name": "Justin Jefferson",
+                  "player_id": "6794",
+                  "points": 21.3,
+                  "empty": false,
+                  "path": "players/6794.html"
+                },
+                {
+                  "slot": "FLEX",
+                  "player_name": "Jakobi Meyers",
+                  "player_id": "5947",
+                  "points": 11.9,
+                  "empty": false,
+                  "path": "players/5947.html"
+                },
+                {
+                  "slot": "SUPER_FLEX",
+                  "player_name": "Tua Tagovailoa",
+                  "player_id": "6768",
+                  "points": 6.84,
+                  "empty": false,
+                  "path": "players/6768.html"
+                },
+                {
+                  "slot": "IDP_FLEX",
+                  "player_name": "Tyrel Dodson",
+                  "player_id": "6315",
+                  "points": 0.0,
+                  "empty": false,
+                  "path": "players/6315.html"
+                },
+                {
+                  "slot": "DL",
+                  "player_name": "Micah Parsons",
+                  "player_id": "7640",
+                  "points": 8.5,
+                  "empty": false,
+                  "path": "players/7640.html"
+                },
+                {
+                  "slot": "LB",
+                  "player_name": "Byron Young",
+                  "player_id": "10917",
+                  "points": 3.5,
+                  "empty": false,
+                  "path": "players/10917.html"
+                },
+                {
+                  "slot": "DB",
+                  "player_name": "Kerby Joseph",
+                  "player_id": "8348",
+                  "points": 7.0,
+                  "empty": false,
+                  "path": "players/8348.html"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "key": "semifinals",
+        "label": "Semifinals",
+        "week": 16,
+        "games": [
+          {
+            "m": 3,
+            "r": 2,
+            "p": null,
+            "label": "Semifinals",
+            "week": 16,
+            "played": true,
+            "matchup_id": 1,
+            "matchup_path": "seasons/2024/week-16/roster-3-vs-roster-12.html",
+            "top": {
+              "roster_id": 3,
+              "seed": 1,
+              "display_name": "JofaGarv77",
+              "team_name": "Starvin Marvin",
+              "points": 161.96,
+              "is_winner": false,
+              "is_loser": true,
+              "is_bye": true,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "bottom": {
+              "roster_id": 12,
+              "seed": 4,
+              "display_name": "hillzi420",
+              "team_name": "WatsOn Whacks Off",
+              "points": 204.24,
+              "is_winner": true,
+              "is_loser": false,
+              "is_bye": false,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "t1": {
+              "roster_id": 3,
+              "seed": 1,
+              "display_name": "JofaGarv77",
+              "team_name": "Starvin Marvin",
+              "points": 161.96,
+              "is_winner": false,
+              "is_loser": true,
+              "is_bye": true,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "t2": {
+              "roster_id": 12,
+              "seed": 4,
+              "display_name": "hillzi420",
+              "team_name": "WatsOn Whacks Off",
+              "points": 204.24,
+              "is_winner": true,
+              "is_loser": false,
+              "is_bye": false,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "winner_roster_id": 12,
+            "loser_roster_id": 3,
+            "margin": 42.28,
+            "caption": "No. 4 WatsOn Whacks Off defeated No. 1 Starvin Marvin 204.24–161.96 in the semifinals (week 16), by 42.28 points.",
+            "t1_from": null,
+            "t2_from": {
+              "w": 1
+            },
+            "is_championship": false,
+            "is_third_place": false,
+            "preview_starters": {
+              "top": [
+                {
+                  "slot": "QB",
+                  "player_name": "Lamar Jackson",
+                  "player_id": "4881",
+                  "points": 22.48,
+                  "empty": false,
+                  "path": "players/4881.html"
+                },
+                {
+                  "slot": "RB",
+                  "player_name": "Jahmyr Gibbs",
+                  "player_id": "9221",
+                  "points": 25.4,
+                  "empty": false,
+                  "path": "players/9221.html"
+                },
+                {
+                  "slot": "RB",
+                  "player_name": "Derrick Henry",
+                  "player_id": "3198",
+                  "points": 21.9,
+                  "empty": false,
+                  "path": "players/3198.html"
+                },
+                {
+                  "slot": "WR",
+                  "player_name": "Amon-Ra St. Brown",
+                  "player_id": "7547",
+                  "points": 19.0,
+                  "empty": false,
+                  "path": "players/7547.html"
+                },
+                {
+                  "slot": "WR",
+                  "player_name": "Marvin Harrison Jr.",
+                  "player_id": "11628",
+                  "points": 7.9,
+                  "empty": false,
+                  "path": "players/11628.html"
+                },
+                {
+                  "slot": "TE",
+                  "player_name": "Jonnu Smith",
+                  "player_id": "4144",
+                  "points": 12.2,
+                  "empty": false,
+                  "path": "players/4144.html"
+                },
+                {
+                  "slot": "FLEX",
+                  "player_name": "Khalil Shakir",
+                  "player_id": "8134",
+                  "points": 4.2,
+                  "empty": false,
+                  "path": "players/8134.html"
+                },
+                {
+                  "slot": "FLEX",
+                  "player_name": "Jauan Jennings",
+                  "player_id": "7049",
+                  "points": 10.1,
+                  "empty": false,
+                  "path": "players/7049.html"
+                },
+                {
+                  "slot": "SUPER_FLEX",
+                  "player_name": "Cooper Rush",
+                  "player_id": "4574",
+                  "points": 16.28,
+                  "empty": false,
+                  "path": "players/4574.html"
+                },
+                {
+                  "slot": "IDP_FLEX",
+                  "player_name": "Jack Campbell",
+                  "player_id": "10880",
+                  "points": 6.5,
+                  "empty": false,
+                  "path": "players/10880.html"
+                },
+                {
+                  "slot": "DL",
+                  "player_name": "Greg Rousseau",
+                  "player_id": "7627",
+                  "points": 3.5,
+                  "empty": false,
+                  "path": "players/7627.html"
+                },
+                {
+                  "slot": "LB",
+                  "player_name": "Patrick Queen",
+                  "player_id": "6807",
+                  "points": 7.0,
+                  "empty": false,
+                  "path": "players/6807.html"
+                },
+                {
+                  "slot": "DB",
+                  "player_name": "Cam Bynum",
+                  "player_id": "7715",
+                  "points": 5.5,
+                  "empty": false,
+                  "path": "players/7715.html"
+                }
+              ],
+              "bottom": [
+                {
+                  "slot": "QB",
+                  "player_name": "Kyler Murray",
+                  "player_id": "5849",
+                  "points": 21.38,
+                  "empty": false,
+                  "path": "players/5849.html"
+                },
+                {
+                  "slot": "RB",
+                  "player_name": "Saquon Barkley",
+                  "player_id": "4866",
+                  "points": 28.0,
+                  "empty": false,
+                  "path": "players/4866.html"
+                },
+                {
+                  "slot": "RB",
+                  "player_name": "James Cook III",
+                  "player_id": "8138",
+                  "points": 28.6,
+                  "empty": false,
+                  "path": "players/8138.html"
+                },
+                {
+                  "slot": "WR",
+                  "player_name": "Terry McLaurin",
+                  "player_id": "5927",
+                  "points": 17.0,
+                  "empty": false,
+                  "path": "players/5927.html"
+                },
+                {
+                  "slot": "WR",
+                  "player_name": "Davante Adams",
+                  "player_id": "2133",
+                  "points": 19.8,
+                  "empty": false,
+                  "path": "players/2133.html"
+                },
+                {
+                  "slot": "TE",
+                  "player_name": "Travis Kelce",
+                  "player_id": "1466",
+                  "points": 8.0,
+                  "empty": false,
+                  "path": "players/1466.html"
+                },
+                {
+                  "slot": "FLEX",
+                  "player_name": "Keenan Allen",
+                  "player_id": "1479",
+                  "points": 30.1,
+                  "empty": false,
+                  "path": "players/1479.html"
+                },
+                {
+                  "slot": "FLEX",
+                  "player_name": "DK Metcalf",
+                  "player_id": "5846",
+                  "points": 14.7,
+                  "empty": false,
+                  "path": "players/5846.html"
+                },
+                {
+                  "slot": "SUPER_FLEX",
+                  "player_name": "Josh Allen",
+                  "player_id": "4984",
+                  "points": 12.16,
+                  "empty": false,
+                  "path": "players/4984.html"
+                },
+                {
+                  "slot": "IDP_FLEX",
+                  "player_name": "Zaire Franklin",
+                  "player_id": "5346",
+                  "points": 5.0,
+                  "empty": false,
+                  "path": "players/5346.html"
+                },
+                {
+                  "slot": "DL",
+                  "player_name": "Harold Landry III",
+                  "player_id": "5030",
+                  "points": 6.0,
+                  "empty": false,
+                  "path": "players/5030.html"
+                },
+                {
+                  "slot": "LB",
+                  "player_name": "Daiyan Henley",
+                  "player_id": "10914",
+                  "points": 9.0,
+                  "empty": false,
+                  "path": "players/10914.html"
+                },
+                {
+                  "slot": "DB",
+                  "player_name": "Tyrique Stevenson Sr.",
+                  "player_id": "10897",
+                  "points": 4.5,
+                  "empty": false,
+                  "path": "players/10897.html"
+                }
+              ]
+            }
+          },
+          {
+            "m": 4,
+            "r": 2,
+            "p": null,
+            "label": "Semifinals",
+            "week": 16,
+            "played": true,
+            "matchup_id": 2,
+            "matchup_path": "seasons/2024/week-16/roster-1-vs-roster-8.html",
+            "top": {
+              "roster_id": 8,
+              "seed": 2,
+              "display_name": "KalCraig",
+              "team_name": "O-Bijan Kenobi",
+              "points": 144.78,
+              "is_winner": false,
+              "is_loser": true,
+              "is_bye": true,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "bottom": {
+              "roster_id": 1,
+              "seed": 3,
+              "display_name": "Rostradamus",
+              "team_name": "Rostradamus",
+              "points": 224.9,
+              "is_winner": true,
+              "is_loser": false,
+              "is_bye": false,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "t1": {
+              "roster_id": 8,
+              "seed": 2,
+              "display_name": "KalCraig",
+              "team_name": "O-Bijan Kenobi",
+              "points": 144.78,
+              "is_winner": false,
+              "is_loser": true,
+              "is_bye": true,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "t2": {
+              "roster_id": 1,
+              "seed": 3,
+              "display_name": "Rostradamus",
+              "team_name": "Rostradamus",
+              "points": 224.9,
+              "is_winner": true,
+              "is_loser": false,
+              "is_bye": false,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "winner_roster_id": 1,
+            "loser_roster_id": 8,
+            "margin": 80.12,
+            "caption": "No. 3 Rostradamus defeated No. 2 O-Bijan Kenobi 224.90–144.78 in the semifinals (week 16), by 80.12 points.",
+            "t1_from": null,
+            "t2_from": {
+              "w": 2
+            },
+            "is_championship": false,
+            "is_third_place": false,
+            "preview_starters": {
+              "top": [
+                {
+                  "slot": "QB",
+                  "player_name": "Matthew Stafford",
+                  "player_id": "421",
+                  "points": 7.0,
+                  "empty": false,
+                  "path": "players/421.html"
+                },
+                {
+                  "slot": "RB",
+                  "player_name": "Bijan Robinson",
+                  "player_id": "9509",
+                  "points": 24.3,
+                  "empty": false,
+                  "path": "players/9509.html"
+                },
+                {
+                  "slot": "RB",
+                  "player_name": "Kyren Williams",
+                  "player_id": "8150",
+                  "points": 19.9,
+                  "empty": false,
+                  "path": "players/8150.html"
+                },
+                {
+                  "slot": "WR",
+                  "player_name": "Ladd McConkey",
+                  "player_id": "11635",
+                  "points": 15.7,
+                  "empty": false,
+                  "path": "players/11635.html"
+                },
+                {
+                  "slot": "WR",
+                  "player_name": "Malik Nabers",
+                  "player_id": "11632",
+                  "points": 13.8,
+                  "empty": false,
+                  "path": "players/11632.html"
+                },
+                {
+                  "slot": "TE",
+                  "player_name": "Trey McBride",
+                  "player_id": "8130",
+                  "points": 5.0,
+                  "empty": false,
+                  "path": "players/8130.html"
+                },
+                {
+                  "slot": "FLEX",
+                  "player_name": "Chase Brown",
+                  "player_id": "9224",
+                  "points": 13.9,
+                  "empty": false,
+                  "path": "players/9224.html"
+                },
+                {
+                  "slot": "FLEX",
+                  "player_name": "Aaron Jones Sr.",
+                  "player_id": "4199",
+                  "points": 12.3,
+                  "empty": false,
+                  "path": "players/4199.html"
+                },
+                {
+                  "slot": "SUPER_FLEX",
+                  "player_name": "Mac Jones",
+                  "player_id": "7527",
+                  "points": 14.88,
+                  "empty": false,
+                  "path": "players/7527.html"
+                },
+                {
+                  "slot": "IDP_FLEX",
+                  "player_name": "Nick Bolton",
+                  "player_id": "7648",
+                  "points": 5.0,
+                  "empty": false,
+                  "path": "players/7648.html"
+                },
+                {
+                  "slot": "DL",
+                  "player_name": "Nik Bonitto",
+                  "player_id": "8280",
+                  "points": 1.5,
+                  "empty": false,
+                  "path": "players/8280.html"
+                },
+                {
+                  "slot": "LB",
+                  "player_name": "Fred Warner",
+                  "player_id": "5041",
+                  "points": 8.5,
+                  "empty": false,
+                  "path": "players/5041.html"
+                },
+                {
+                  "slot": "DB",
+                  "player_name": "Xavier McKinney",
+                  "player_id": "6788",
+                  "points": 3.0,
+                  "empty": false,
+                  "path": "players/6788.html"
+                }
+              ],
+              "bottom": [
+                {
+                  "slot": "QB",
+                  "player_name": "Jayden Daniels",
+                  "player_id": "11566",
+                  "points": 38.42,
+                  "empty": false,
+                  "path": "players/11566.html"
+                },
+                {
+                  "slot": "RB",
+                  "player_name": "Jonathan Taylor",
+                  "player_id": "6813",
+                  "points": 41.8,
+                  "empty": false,
+                  "path": "players/6813.html"
+                },
+                {
+                  "slot": "RB",
+                  "player_name": "De'Von Achane",
+                  "player_id": "9226",
+                  "points": 32.0,
+                  "empty": false,
+                  "path": "players/9226.html"
+                },
+                {
+                  "slot": "WR",
+                  "player_name": "Ja'Marr Chase",
+                  "player_id": "7564",
+                  "points": 22.4,
+                  "empty": false,
+                  "path": "players/7564.html"
+                },
+                {
+                  "slot": "WR",
+                  "player_name": "Jerry Jeudy",
+                  "player_id": "6783",
+                  "points": 4.0,
+                  "empty": false,
+                  "path": "players/6783.html"
+                },
+                {
+                  "slot": "TE",
+                  "player_name": "Sam LaPorta",
+                  "player_id": "10859",
+                  "points": 14.3,
+                  "empty": false,
+                  "path": "players/10859.html"
+                },
+                {
+                  "slot": "FLEX",
+                  "player_name": "Jordan Addison",
+                  "player_id": "9756",
+                  "points": 14.5,
+                  "empty": false,
+                  "path": "players/9756.html"
+                },
+                {
+                  "slot": "FLEX",
+                  "player_name": "Rachaad White",
+                  "player_id": "8136",
+                  "points": 11.0,
+                  "empty": false,
+                  "path": "players/8136.html"
+                },
+                {
+                  "slot": "SUPER_FLEX",
+                  "player_name": "Joe Burrow",
+                  "player_id": "6770",
+                  "points": 21.98,
+                  "empty": false,
+                  "path": "players/6770.html"
+                },
+                {
+                  "slot": "IDP_FLEX",
+                  "player_name": "Eric Kendricks",
+                  "player_id": "2350",
+                  "points": 0.0,
+                  "empty": false,
+                  "path": "players/2350.html"
+                },
+                {
+                  "slot": "DL",
+                  "player_name": "Danielle Hunter",
+                  "player_id": "2393",
+                  "points": 2.0,
+                  "empty": false,
+                  "path": "players/2393.html"
+                },
+                {
+                  "slot": "LB",
+                  "player_name": "Terrel Bernard",
+                  "player_id": "8311",
+                  "points": 10.0,
+                  "empty": false,
+                  "path": "players/8311.html"
+                },
+                {
+                  "slot": "DB",
+                  "player_name": "Brian Branch",
+                  "player_id": "10905",
+                  "points": 12.5,
+                  "empty": false,
+                  "path": "players/10905.html"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "championship": {
+      "m": 6,
+      "r": 3,
+      "p": 1,
+      "label": "Championship",
+      "week": 17,
+      "played": true,
+      "matchup_id": 1,
+      "matchup_path": "seasons/2024/week-17/roster-1-vs-roster-12.html",
+      "top": {
+        "roster_id": 1,
+        "seed": 3,
+        "display_name": "Rostradamus",
+        "team_name": "Rostradamus",
+        "points": 204.06,
+        "is_winner": true,
+        "is_loser": false,
+        "is_bye": false,
+        "is_tbd": false,
+        "from_label": null
+      },
+      "bottom": {
+        "roster_id": 12,
+        "seed": 4,
+        "display_name": "hillzi420",
+        "team_name": "WatsOn Whacks Off",
+        "points": 145.42,
+        "is_winner": false,
+        "is_loser": true,
+        "is_bye": false,
+        "is_tbd": false,
+        "from_label": null
+      },
+      "t1": {
+        "roster_id": 12,
+        "seed": 4,
+        "display_name": "hillzi420",
+        "team_name": "WatsOn Whacks Off",
+        "points": 145.42,
+        "is_winner": false,
+        "is_loser": true,
+        "is_bye": false,
+        "is_tbd": false,
+        "from_label": null
+      },
+      "t2": {
+        "roster_id": 1,
+        "seed": 3,
+        "display_name": "Rostradamus",
+        "team_name": "Rostradamus",
+        "points": 204.06,
+        "is_winner": true,
+        "is_loser": false,
+        "is_bye": false,
+        "is_tbd": false,
+        "from_label": null
+      },
+      "winner_roster_id": 1,
+      "loser_roster_id": 12,
+      "margin": 58.64,
+      "caption": "No. 3 Rostradamus defeated No. 4 WatsOn Whacks Off 204.06–145.42 in the championship (week 17), by 58.64 points.",
+      "t1_from": {
+        "w": 3
+      },
+      "t2_from": {
+        "w": 4
+      },
+      "is_championship": true,
+      "is_third_place": false,
+      "preview_starters": {
+        "top": [
+          {
+            "slot": "QB",
+            "player_name": "Joe Burrow",
+            "player_id": "6770",
+            "points": 36.98,
+            "empty": false,
+            "path": "players/6770.html"
+          },
+          {
+            "slot": "RB",
+            "player_name": "Jonathan Taylor",
+            "player_id": "6813",
+            "points": 27.6,
+            "empty": false,
+            "path": "players/6813.html"
+          },
+          {
+            "slot": "RB",
+            "player_name": "Rachaad White",
+            "player_id": "8136",
+            "points": 4.4,
+            "empty": false,
+            "path": "players/8136.html"
+          },
+          {
+            "slot": "WR",
+            "player_name": "Jordan Addison",
+            "player_id": "9756",
+            "points": 18.9,
+            "empty": false,
+            "path": "players/9756.html"
+          },
+          {
+            "slot": "WR",
+            "player_name": "Jalen McMillan",
+            "player_id": "11618",
+            "points": 23.0,
+            "empty": false,
+            "path": "players/11618.html"
+          },
+          {
+            "slot": "TE",
+            "player_name": "Sam LaPorta",
+            "player_id": "10859",
+            "points": 18.4,
+            "empty": false,
+            "path": "players/10859.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_name": "Ja'Marr Chase",
+            "player_id": "7564",
+            "points": 19.2,
+            "empty": false,
+            "path": "players/7564.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_name": "De'Von Achane",
+            "player_id": "9226",
+            "points": 5.8,
+            "empty": false,
+            "path": "players/9226.html"
+          },
+          {
+            "slot": "SUPER_FLEX",
+            "player_name": "Jayden Daniels",
+            "player_id": "11566",
+            "points": 32.78,
+            "empty": false,
+            "path": "players/11566.html"
+          },
+          {
+            "slot": "IDP_FLEX",
+            "player_name": "Brian Branch",
+            "player_id": "10905",
+            "points": 8.0,
+            "empty": false,
+            "path": "players/10905.html"
+          },
+          {
+            "slot": "DL",
+            "player_name": "Danielle Hunter",
+            "player_id": "2393",
+            "points": 1.5,
+            "empty": false,
+            "path": "players/2393.html"
+          },
+          {
+            "slot": "LB",
+            "player_name": "Terrel Bernard",
+            "player_id": "8311",
+            "points": 3.0,
+            "empty": false,
+            "path": "players/8311.html"
+          },
+          {
+            "slot": "DB",
+            "player_name": "Kyle Hamilton",
+            "player_id": "8339",
+            "points": 4.5,
+            "empty": false,
+            "path": "players/8339.html"
+          }
+        ],
+        "bottom": [
+          {
+            "slot": "QB",
+            "player_name": "Kyler Murray",
+            "player_id": "5849",
+            "points": 18.04,
+            "empty": false,
+            "path": "players/5849.html"
+          },
+          {
+            "slot": "RB",
+            "player_name": "Saquon Barkley",
+            "player_id": "4866",
+            "points": 18.9,
+            "empty": false,
+            "path": "players/4866.html"
+          },
+          {
+            "slot": "RB",
+            "player_name": "James Cook III",
+            "player_id": "8138",
+            "points": 11.3,
+            "empty": false,
+            "path": "players/8138.html"
+          },
+          {
+            "slot": "WR",
+            "player_name": "Keenan Allen",
+            "player_id": "1479",
+            "points": 7.5,
+            "empty": false,
+            "path": "players/1479.html"
+          },
+          {
+            "slot": "WR",
+            "player_name": "Davante Adams",
+            "player_id": "2133",
+            "points": 9.7,
+            "empty": false,
+            "path": "players/2133.html"
+          },
+          {
+            "slot": "TE",
+            "player_name": "Travis Kelce",
+            "player_id": "1466",
+            "points": 22.4,
+            "empty": false,
+            "path": "players/1466.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_name": "Terry McLaurin",
+            "player_id": "5927",
+            "points": 1.5,
+            "empty": false,
+            "path": "players/5927.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_name": "Calvin Ridley",
+            "player_id": "4981",
+            "points": 14.1,
+            "empty": false,
+            "path": "players/4981.html"
+          },
+          {
+            "slot": "SUPER_FLEX",
+            "player_name": "Josh Allen",
+            "player_id": "4984",
+            "points": 22.98,
+            "empty": false,
+            "path": "players/4984.html"
+          },
+          {
+            "slot": "IDP_FLEX",
+            "player_name": "Zaire Franklin",
+            "player_id": "5346",
+            "points": 13.0,
+            "empty": false,
+            "path": "players/5346.html"
+          },
+          {
+            "slot": "DL",
+            "player_name": "Harold Landry III",
+            "player_id": "5030",
+            "points": 3.0,
+            "empty": false,
+            "path": "players/5030.html"
+          },
+          {
+            "slot": "LB",
+            "player_name": "Daiyan Henley",
+            "player_id": "10914",
+            "points": 0.0,
+            "empty": false,
+            "path": "players/10914.html"
+          },
+          {
+            "slot": "DB",
+            "player_name": "Joshua Metellus",
+            "player_id": "6901",
+            "points": 3.0,
+            "empty": false,
+            "path": "players/6901.html"
+          }
+        ]
+      }
+    },
+    "third_place": {
+      "m": 7,
+      "r": 3,
+      "p": 3,
+      "label": "Third-place game",
+      "week": 17,
+      "played": true,
+      "matchup_id": 2,
+      "matchup_path": "seasons/2024/week-17/roster-3-vs-roster-8.html",
+      "top": {
+        "roster_id": 3,
+        "seed": 1,
+        "display_name": "JofaGarv77",
+        "team_name": "Starvin Marvin",
+        "points": 176.7,
+        "is_winner": false,
+        "is_loser": true,
+        "is_bye": false,
+        "is_tbd": false,
+        "from_label": null
+      },
+      "bottom": {
+        "roster_id": 8,
+        "seed": 2,
+        "display_name": "KalCraig",
+        "team_name": "O-Bijan Kenobi",
+        "points": 203.06,
+        "is_winner": true,
+        "is_loser": false,
+        "is_bye": false,
+        "is_tbd": false,
+        "from_label": null
+      },
+      "t1": {
+        "roster_id": 3,
+        "seed": 1,
+        "display_name": "JofaGarv77",
+        "team_name": "Starvin Marvin",
+        "points": 176.7,
+        "is_winner": false,
+        "is_loser": true,
+        "is_bye": false,
+        "is_tbd": false,
+        "from_label": null
+      },
+      "t2": {
+        "roster_id": 8,
+        "seed": 2,
+        "display_name": "KalCraig",
+        "team_name": "O-Bijan Kenobi",
+        "points": 203.06,
+        "is_winner": true,
+        "is_loser": false,
+        "is_bye": false,
+        "is_tbd": false,
+        "from_label": null
+      },
+      "winner_roster_id": 8,
+      "loser_roster_id": 3,
+      "margin": 26.36,
+      "caption": "No. 2 O-Bijan Kenobi defeated No. 1 Starvin Marvin 203.06–176.70 in the third-place game (week 17), by 26.36 points.",
+      "t1_from": {
+        "l": 3
+      },
+      "t2_from": {
+        "l": 4
+      },
+      "is_championship": false,
+      "is_third_place": true,
+      "preview_starters": {
+        "top": [
+          {
+            "slot": "QB",
+            "player_name": "Lamar Jackson",
+            "player_id": "4881",
+            "points": 31.42,
+            "empty": false,
+            "path": "players/4881.html"
+          },
+          {
+            "slot": "RB",
+            "player_name": "Jahmyr Gibbs",
+            "player_id": "9221",
+            "points": 26.3,
+            "empty": false,
+            "path": "players/9221.html"
+          },
+          {
+            "slot": "RB",
+            "player_name": "Derrick Henry",
+            "player_id": "3198",
+            "points": 24.5,
+            "empty": false,
+            "path": "players/3198.html"
+          },
+          {
+            "slot": "WR",
+            "player_name": "Amon-Ra St. Brown",
+            "player_id": "7547",
+            "points": 20.0,
+            "empty": false,
+            "path": "players/7547.html"
+          },
+          {
+            "slot": "WR",
+            "player_name": "Marvin Harrison Jr.",
+            "player_id": "11628",
+            "points": 15.6,
+            "empty": false,
+            "path": "players/11628.html"
+          },
+          {
+            "slot": "TE",
+            "player_name": "Jonnu Smith",
+            "player_id": "4144",
+            "points": 11.6,
+            "empty": false,
+            "path": "players/4144.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_name": "Khalil Shakir",
+            "player_id": "8134",
+            "points": 5.5,
+            "empty": false,
+            "path": "players/8134.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_name": "Jauan Jennings",
+            "player_id": "7049",
+            "points": 13.7,
+            "empty": false,
+            "path": "players/7049.html"
+          },
+          {
+            "slot": "SUPER_FLEX",
+            "player_name": "Cooper Rush",
+            "player_id": "4574",
+            "points": 8.08,
+            "empty": false,
+            "path": "players/4574.html"
+          },
+          {
+            "slot": "IDP_FLEX",
+            "player_name": "Jack Campbell",
+            "player_id": "10880",
+            "points": 6.5,
+            "empty": false,
+            "path": "players/10880.html"
+          },
+          {
+            "slot": "DL",
+            "player_name": "Greg Rousseau",
+            "player_id": "7627",
+            "points": 4.0,
+            "empty": false,
+            "path": "players/7627.html"
+          },
+          {
+            "slot": "LB",
+            "player_name": "Patrick Queen",
+            "player_id": "6807",
+            "points": 6.0,
+            "empty": false,
+            "path": "players/6807.html"
+          },
+          {
+            "slot": "DB",
+            "player_name": "Cam Bynum",
+            "player_id": "7715",
+            "points": 3.5,
+            "empty": false,
+            "path": "players/7715.html"
+          }
+        ],
+        "bottom": [
+          {
+            "slot": "QB",
+            "player_name": "Matthew Stafford",
+            "player_id": "421",
+            "points": 9.16,
+            "empty": false,
+            "path": "players/421.html"
+          },
+          {
+            "slot": "RB",
+            "player_name": "Bijan Robinson",
+            "player_id": "9509",
+            "points": 24.8,
+            "empty": false,
+            "path": "players/9509.html"
+          },
+          {
+            "slot": "RB",
+            "player_name": "Kyren Williams",
+            "player_id": "8150",
+            "points": 16.2,
+            "empty": false,
+            "path": "players/8150.html"
+          },
+          {
+            "slot": "WR",
+            "player_name": "Ladd McConkey",
+            "player_id": "11635",
+            "points": 30.4,
+            "empty": false,
+            "path": "players/11635.html"
+          },
+          {
+            "slot": "WR",
+            "player_name": "Malik Nabers",
+            "player_id": "11632",
+            "points": 37.1,
+            "empty": false,
+            "path": "players/11632.html"
+          },
+          {
+            "slot": "TE",
+            "player_name": "Trey McBride",
+            "player_id": "8130",
+            "points": 30.3,
+            "empty": false,
+            "path": "players/8130.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_name": "Chase Brown",
+            "player_id": "9224",
+            "points": 13.1,
+            "empty": false,
+            "path": "players/9224.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_name": "Aaron Jones Sr.",
+            "player_id": "4199",
+            "points": 11.7,
+            "empty": false,
+            "path": "players/4199.html"
+          },
+          {
+            "slot": "SUPER_FLEX",
+            "player_name": "Geno Smith",
+            "player_id": "1373",
+            "points": 8.3,
+            "empty": false,
+            "path": "players/1373.html"
+          },
+          {
+            "slot": "IDP_FLEX",
+            "player_name": "Nick Bolton",
+            "player_id": "7648",
+            "points": 8.5,
+            "empty": false,
+            "path": "players/7648.html"
+          },
+          {
+            "slot": "DL",
+            "player_name": "Nik Bonitto",
+            "player_id": "8280",
+            "points": 2.5,
+            "empty": false,
+            "path": "players/8280.html"
+          },
+          {
+            "slot": "LB",
+            "player_name": "Fred Warner",
+            "player_id": "5041",
+            "points": 5.0,
+            "empty": false,
+            "path": "players/5041.html"
+          },
+          {
+            "slot": "DB",
+            "player_name": "Xavier McKinney",
+            "player_id": "6788",
+            "points": 6.0,
+            "empty": false,
+            "path": "players/6788.html"
+          }
+        ]
+      }
+    },
+    "champion": {
+      "roster_id": 1,
+      "seed": 3,
+      "display_name": "Rostradamus",
+      "team_name": "Rostradamus",
+      "points": 204.06,
+      "is_winner": true,
+      "is_loser": false,
+      "is_bye": false,
+      "is_tbd": false,
+      "from_label": null
+    },
+    "captions": [
+      "No. 1 Starvin Marvin received a first-round bye.",
+      "No. 2 O-Bijan Kenobi received a first-round bye.",
+      "No. 4 WatsOn Whacks Off defeated No. 5 Mixon up a Swift Chubb 215.34–113.44 in the quarterfinals (week 15), by 101.90 points.",
+      "No. 3 Rostradamus defeated No. 6 In it tua win it 185.38–157.60 in the quarterfinals (week 15), by 27.78 points.",
+      "No. 4 WatsOn Whacks Off defeated No. 1 Starvin Marvin 204.24–161.96 in the semifinals (week 16), by 42.28 points.",
+      "No. 3 Rostradamus defeated No. 2 O-Bijan Kenobi 224.90–144.78 in the semifinals (week 16), by 80.12 points.",
+      "No. 2 O-Bijan Kenobi defeated No. 1 Starvin Marvin 203.06–176.70 in the third-place game (week 17), by 26.36 points.",
+      "No. 3 Rostradamus defeated No. 4 WatsOn Whacks Off 204.06–145.42 in the championship (week 17), by 58.64 points."
+    ],
+    "scored_winners_bracket": [
+      {
+        "m": 1,
+        "r": 1,
+        "l": 9,
+        "w": 12,
+        "t1": 12,
+        "t2": 9,
+        "week": 15,
+        "played": true,
+        "matchup_id": 1,
+        "matchup_path": "seasons/2024/week-15/roster-9-vs-roster-12.html",
+        "margin": 101.9,
+        "t1_points": 215.34,
+        "t2_points": 113.44,
+        "t1_seed": 4,
+        "t2_seed": 5,
+        "t1_is_bye": false,
+        "t2_is_bye": false
+      },
+      {
+        "m": 2,
+        "r": 1,
+        "l": 11,
+        "w": 1,
+        "t1": 11,
+        "t2": 1,
+        "week": 15,
+        "played": true,
+        "matchup_id": 2,
+        "matchup_path": "seasons/2024/week-15/roster-1-vs-roster-11.html",
+        "margin": 27.78,
+        "t1_points": 157.6,
+        "t2_points": 185.38,
+        "t1_seed": 6,
+        "t2_seed": 3,
+        "t1_is_bye": false,
+        "t2_is_bye": false
+      },
+      {
+        "m": 3,
+        "r": 2,
+        "l": 3,
+        "w": 12,
+        "t1": 3,
+        "t2": 12,
+        "t2_from": {
+          "w": 1
+        },
+        "week": 16,
+        "played": true,
+        "matchup_id": 1,
+        "matchup_path": "seasons/2024/week-16/roster-3-vs-roster-12.html",
+        "margin": 42.28,
+        "t1_points": 161.96,
+        "t2_points": 204.24,
+        "t1_seed": 1,
+        "t2_seed": 4,
+        "t1_is_bye": true,
+        "t2_is_bye": false
+      },
+      {
+        "m": 4,
+        "r": 2,
+        "l": 8,
+        "w": 1,
+        "t1": 8,
+        "t2": 1,
+        "t2_from": {
+          "w": 2
+        },
+        "week": 16,
+        "played": true,
+        "matchup_id": 2,
+        "matchup_path": "seasons/2024/week-16/roster-1-vs-roster-8.html",
+        "margin": 80.12,
+        "t1_points": 144.78,
+        "t2_points": 224.9,
+        "t1_seed": 2,
+        "t2_seed": 3,
+        "t1_is_bye": true,
+        "t2_is_bye": false
+      },
+      {
+        "p": 5,
+        "m": 5,
+        "r": 2,
+        "l": 9,
+        "w": 11,
+        "t1": 9,
+        "t2": 11,
+        "t2_from": {
+          "l": 2
+        },
+        "t1_from": {
+          "l": 1
+        },
+        "week": 16,
+        "played": true,
+        "matchup_id": 3,
+        "matchup_path": "seasons/2024/week-16/roster-9-vs-roster-11.html",
+        "margin": 65.02,
+        "t1_points": 122.62,
+        "t2_points": 187.64,
+        "t1_seed": 5,
+        "t2_seed": 6,
+        "t1_is_bye": false,
+        "t2_is_bye": false
+      },
+      {
+        "p": 1,
+        "m": 6,
+        "r": 3,
+        "l": 12,
+        "w": 1,
+        "t1": 12,
+        "t2": 1,
+        "t2_from": {
+          "w": 4
+        },
+        "t1_from": {
+          "w": 3
+        },
+        "week": 17,
+        "played": true,
+        "matchup_id": 1,
+        "matchup_path": "seasons/2024/week-17/roster-1-vs-roster-12.html",
+        "margin": 58.64,
+        "t1_points": 145.42,
+        "t2_points": 204.06,
+        "t1_seed": 4,
+        "t2_seed": 3,
+        "t1_is_bye": false,
+        "t2_is_bye": false
+      },
+      {
+        "p": 3,
+        "m": 7,
+        "r": 3,
+        "l": 3,
+        "w": 8,
+        "t1": 3,
+        "t2": 8,
+        "t2_from": {
+          "l": 4
+        },
+        "t1_from": {
+          "l": 3
+        },
+        "week": 17,
+        "played": true,
+        "matchup_id": 2,
+        "matchup_path": "seasons/2024/week-17/roster-3-vs-roster-8.html",
+        "margin": 26.36,
+        "t1_points": 176.7,
+        "t2_points": 203.06,
+        "t1_seed": 1,
+        "t2_seed": 2,
+        "t1_is_bye": false,
+        "t2_is_bye": false
+      }
+    ]
+  },
+  "provisional": false,
+  "championship_matchup_path": "seasons/2024/week-17/roster-1-vs-roster-12.html"
+}

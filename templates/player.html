@@ -1,0 +1,298 @@
+{% extends "page.html" %}
+{% from "macros.html" import logo %}
+{% from "components.html" import player_marker, stat_card, chip, bar_chart, method_note, crumbs %}
+{% block body_class %}tier-analytical{% endblock %}
+{% block crumbs %}{{ crumbs([('Home', base ~ 'index.html'), ('Players', base ~ 'players/index.html'), (player.full_name, None)]) }}{% endblock %}
+{% block page_header %}{% endblock %}
+{% block page %}
+<div class="player-hero-card">
+  {{ player_marker(player.full_name, player.position, 'lg') }}
+  <div>
+    <p class="kicker">{{ player.position or 'Player' }}{% if player.nfl_team %} · NFL catalog team {{ player.nfl_team }}{% endif %}</p>
+    <h1 class="page-title">{{ player.full_name }}</h1>
+    <div class="hero-meta">
+      <span>Sleeper ID <strong>{{ player.player_id }}</strong></span>
+      {% if player.current_franchise %}
+      <span>Current franchise (2026 roster)
+        <strong>{{ logo(franchises[player.current_franchise.roster_id], 28, base) }}
+        <a href="{{ base }}franchises/{{ player.current_franchise.roster_id }}.html">{{ player.current_franchise.label }}</a></strong>
+        {% if player.current_franchise.on_taxi %}{{ chip('muted', 'Taxi') }}{% endif %}
+        {% if player.current_franchise.on_reserve %}{{ chip('muted', 'Reserve / IR') }}{% endif %}</span>
+      {% else %}
+      <span>Current franchise: <strong>not on a 2026 roster</strong></span>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+<div class="warn" role="note"><div><strong>Incomplete / unverified.</strong> This profile uses only what Sleeper’s public draft, transaction and weekly matchup files prove. Gaps are not filled in.
+  <details class="method" style="margin-top:0.6rem"><summary>Full data notes</summary>
+    <ul>{% for n in player.completeness.notes | public_notes %}<li>{{ n }}</li>{% endfor %}</ul>
+  </details></div></div>
+
+<div class="stat-grid" style="margin-top:1.2rem">
+  {{ stat_card('Career points', '%.1f'|format(player.career_points_listed_weeks or 0), 'Official, listed weeks 1–17', '') }}
+  {{ stat_card('Starter points', '%.1f'|format(player.career_starter_points or 0), player.proven_start_count ~ ' starts', 'win') }}
+  {{ stat_card('Weeks listed', player.proven_appearance_count, 'Matchup roster appearances', '') }}
+  {% if player.top_performances %}{{ stat_card('Best game', '%.2f'|format(player.top_performances[0].points), player.top_performances[0].season ~ ' week ' ~ player.top_performances[0].week, 'playoff', base ~ player.top_performances[0].matchup_path if player.top_performances[0].matchup_path else '') }}{% endif %}
+  {{ stat_card('Title-game rosters', player.championship_appearances|length, ('Started in ' ~ (player.championship_appearances|selectattr('started')|list|length)) if player.championship_appearances else 'No title-game listing', 'gold' if player.championship_appearances else '') }}
+</div>
+
+<section class="section">
+  <h2>Original LOEF draft</h2>
+  {% if player.original_draft %}
+  <p>
+    <a href="{{ base }}{{ player.original_draft.draft_path }}">{{ player.original_draft.season }} draft</a>,
+    round {{ player.original_draft.round }}, pick {{ player.original_draft.pick_no }},
+    by <a href="{{ base }}franchises/{{ player.original_draft.roster_id }}.html">{{ player.original_draft.team_name or player.original_draft.display_name }}</a>
+    {% if player.original_draft.start_local %} · draft started {{ player.original_draft.start_local }}{% endif %}.
+  </p>
+  {% else %}
+  <p class="caveat">No LOEF draft pick for this player is on file. The player may have entered as a free agent, waiver claim, trade, or in a season whose draft is missing.</p>
+  {% endif %}
+</section>
+
+<section class="section">
+  <h2>Career timeline</h2>
+  <p class="caveat">Completed drafts and transactions only, oldest first.</p>
+  <ol class="timeline">
+    {% for ev in player.timeline %}
+    <li class="t-{{ 'draft' if ev.kind == 'drafted' else ('drop' if ev.role == 'drop' else ('add' if ev.role == 'add' else 'trade')) }}">
+      <span class="when">{{ ev.season }}{% if ev.week %} · week {{ ev.week }}{% endif %}{% if ev.created_local %} · {{ ev.created_local }}{% endif %}</span>
+      {{ ev.label }}<span class="links">
+      {% if ev.draft_path %}<a href="{{ base }}{{ ev.draft_path }}">Draft board</a>{% endif %}
+      {% if ev.trade_path %}<a href="{{ base }}{{ ev.trade_path }}">Trade record</a>{% endif %}</span>
+      {% if ev.trade and ev.trade.other_assets %}
+        <ul>
+          {% for a in ev.trade.other_assets %}
+            <li>
+              {% if a.kind == 'player' %}
+                {% if a.path %}<a href="{{ base }}{{ a.path }}">{{ a.player_name or a.player_id }}</a>{% else %}{{ a.player_name }}{% endif %}
+                to <a href="{{ base }}franchises/{{ a.to_roster_id }}.html">franchise {{ a.to_roster_id }}</a>
+              {% elif a.kind == 'draft_pick' %}
+                {{ a.season }} round {{ a.round }} pick
+                {% if a.original_roster_id %}(originally franchise {{ a.original_roster_id }}){% endif %}
+                to <a href="{{ base }}franchises/{{ a.to_roster_id }}.html">franchise {{ a.to_roster_id }}</a>
+              {% elif a.kind == 'faab' %}
+                FAAB{% if a.amount is not none %} {{ a.amount }}{% endif %}
+              {% else %}{{ a }}{% endif %}
+            </li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+    </li>
+    {% endfor %}
+    {% if player.current_franchise %}
+    <li class="t-current"><span class="when">2026 roster file</span>Currently listed on <a href="{{ base }}franchises/{{ player.current_franchise.roster_id }}.html">{{ player.current_franchise.label }}</a> in the 2026 roster file.</li>
+    {% elif player.timeline %}
+    <li class="t-drop"><span class="when">2026 roster file</span>Not listed on the 2026 Sleeper roster file.</li>
+    {% endif %}
+  </ol>
+  {% if not player.timeline and not player.current_franchise %}
+  <p class="caveat">No completed draft or transaction is on file, and the player is not on the current roster file. Weekly appearances, if any, are listed below.</p>
+  {% endif %}
+</section>
+
+<section class="section">
+  <h2>Ownership history</h2>
+  {% if player.ownership %}
+  <table class="data">
+    <thead>
+      <tr>
+        <th>Franchise</th>
+        <th>From</th>
+        <th>To</th>
+        <th>How acquired</th>
+        <th>How departed</th>
+      </tr>
+    </thead>
+    <tbody>
+    {% for s in player.ownership %}
+      <tr{% if s.unproven %} class="unproven-row"{% endif %}>
+        <td>
+          <a href="{{ base }}franchises/{{ s.roster_id }}.html">{{ s.label or s.team_name or s.display_name }}</a>
+          {% if s.unproven %}<span class="temp-tag">Unproven gap</span>{% endif %}
+          {% if s.team_names_seen and s.team_names_seen|length > 1 %}
+            <br><span style="color:var(--ivory-dim);font-size:0.85em">
+              Names on file:
+              {% for n in s.team_names_seen %}{{ n.season }} {{ n.name }}{% if not loop.last %}; {% endif %}{% endfor %}
+            </span>
+          {% endif %}
+        </td>
+        <td>
+          {% if s.from_season %}{{ s.from_season }}{% if s.from_week is not none %} week {{ s.from_week }}{% endif %}
+          {% if s.from_local %}<br><span style="color:var(--ivory-dim);font-size:0.85em">{{ s.from_local }}</span>{% endif %}
+          {% else %}Unproven{% endif %}
+        </td>
+        <td>
+          {% if s.is_current %}Present (2026 roster file)
+          {% elif s.to_season %}{{ s.to_season }}{% if s.to_week is not none %} week {{ s.to_week }}{% endif %}
+          {% if s.to_local %}<br><span style="color:var(--ivory-dim);font-size:0.85em">{{ s.to_local }}</span>{% endif %}
+          {% else %}Unproven{% endif %}
+        </td>
+        <td>{{ s.how_acquired }}{% if s.acquired_unproven %} <span class="temp-tag">Unproven</span>{% endif %}</td>
+        <td>{{ s.how_departed }}{% if s.departed_unproven %} <span class="temp-tag">Unproven</span>{% endif %}</td>
+      </tr>
+      {% if s.notes %}
+      <tr class="note-row"><td colspan="5" class="caveat">{% for n in s.notes %}{{ n }}{% if not loop.last %} {% endif %}{% endfor %}</td></tr>
+      {% endif %}
+    {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p class="caveat">Ownership stints could not be reconstructed from completed drafts and transactions.</p>
+  {% endif %}
+</section>
+
+<section class="section">
+  <h2>Fantasy points</h2>
+  <p><span class="label-official">Official Sleeper result</span> players_points, weeks 1–17 · <span class="label-calc">Season totals by LOEF</span></p>
+  {% set by = {} %}
+  {% for r in player.points_by_season_franchise %}{% if by.update({r.season: (by.get(r.season, 0) + r.points)}) %}{% endif %}{% endfor %}
+  {% set items = [] %}
+  {% for s, v in by.items() %}{% if items.append({'label': s, 'value': v, 'tone': 'champ' if player.championship_appearances|selectattr('season','equalto',s)|list else 'default', 'note': ('%.0f'|format(0)) if False else ''}) %}{% endif %}{% endfor %}
+  {% if items %}{{ bar_chart(items, 'Fantasy points by season', 'pts', '%.1f') }}
+  <ul class="legend"><li><i style="background:var(--gold)"></i>Season with a title-game roster appearance</li><li><i style="background:#8f74d6"></i>Other seasons</li></ul>{% endif %}
+  {% call method_note('Scoring settings and totals') %}
+    <ul>
+      <li>Totals add official <code>players_points</code> for listed weeks 1–17, including unpaired first-round bye weeks. Week 18 is excluded.</li>
+      <li>Scoring changed by season: 2023 had no return yards and a 16-slot bench; 2024–25 scored kick and punt return yards at 0.1 each (20-slot bench); 2026 scores kick returns at 0.04 and punt returns at 0.05 (20-slot bench).</li>
+    </ul>
+  {% endcall %}
+  {% if player.points_by_season_franchise %}
+  <table class="data">
+    <thead>
+      <tr>
+        <th>Season</th>
+        <th>Franchise</th>
+        <th>Scoring</th>
+        <th class="num">Pts</th>
+        <th class="num">Starter pts</th>
+        <th class="num">Weeks</th>
+        <th class="num">Starts</th>
+      </tr>
+    </thead>
+    <tbody>
+    {% for r in player.points_by_season_franchise %}
+      <tr>
+        <td><a href="{{ base }}seasons/{{ r.season }}.html">{{ r.season }}</a></td>
+        <td><a href="{{ base }}franchises/{{ r.roster_id }}.html">{{ r.team_name or r.display_name }}</a></td>
+        <td style="font-size:0.85em;color:var(--ivory-dim)">{{ r.scoring_note }}</td>
+        <td class="num">{{ '%.2f'|format(r.points) }}</td>
+        <td class="num">{{ '%.2f'|format(r.starter_points) }}</td>
+        <td class="num">{{ r.games_listed }}</td>
+        <td class="num">{{ r.starts }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% endif %}
+</section>
+
+<section class="section">
+  <h2>Top performances</h2>
+  {% if player.top_performances %}
+  <p class="caveat">Highest official players_points in a listed week. Linked to the box score when a paired matchup exists.</p>
+  <table class="data">
+    <thead><tr><th>Season</th><th>Week</th><th class="num">Pts</th><th>Role</th><th>Competition</th><th>Box score</th></tr></thead>
+    <tbody>
+    {% for a in player.top_performances %}
+      <tr>
+        <td>{{ a.season }}</td>
+        <td>{{ a.week }}</td>
+        <td class="num">{{ '%.2f'|format(a.points) }}</td>
+        <td>{% if a.started %}Starter{% if a.slot %} ({{ a.slot }}){% endif %}{% else %}Bench / listed{% endif %}</td>
+        <td>{{ a.kind_label }}{% if a.is_championship %} · Championship{% endif %}</td>
+        <td>
+          {% if a.matchup_path %}<a href="{{ base }}{{ a.matchup_path }}">Box score</a>
+          {% elif a.unpaired %}No paired box score
+          {% else %}—{% endif %}
+        </td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p class="caveat">No official weekly players_points are on file.</p>
+  {% endif %}
+</section>
+
+<section class="section">
+  <h2>Regular season vs playoffs</h2>
+  <p class="caveat">Playoffs = winners-bracket games only. Consolation and bye weeks are listed separately and not added to the playoff total.</p>
+  {% if player.splits %}
+  <table class="data">
+    <thead><tr><th>Split</th><th class="num">Pts</th><th class="num">Starter pts</th><th class="num">Weeks listed</th><th class="num">Starts</th></tr></thead>
+    <tbody>
+    {% for s in player.splits %}
+      <tr>
+        <td>{{ s.label }}</td>
+        <td class="num">{{ '%.2f'|format(s.points) }}</td>
+        <td class="num">{{ '%.2f'|format(s.starter_points) }}</td>
+        <td class="num">{{ s.games_listed }}</td>
+        <td class="num">{{ s.starts }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% endif %}
+</section>
+
+<section class="section">
+  <h2>Championship roster appearances</h2>
+  <p class="caveat">Rosters that played the winners-bracket championship game, and whether the player started.</p>
+  {% if player.championship_appearances %}
+  <table class="data">
+    <thead><tr><th>Year</th><th>Franchise</th><th>Role</th><th class="num">Pts</th><th>Box score</th></tr></thead>
+    <tbody>
+    {% for a in player.championship_appearances %}
+      <tr>
+        <td><a href="{{ base }}championships.html#season-{{ a.season }}">{{ a.season }}</a></td>
+        <td><a href="{{ base }}franchises/{{ a.roster_id }}.html">{{ a.team_name or a.display_name }}</a></td>
+        <td>{{ a.role }}{% if a.slot %} ({{ a.slot }}){% endif %}</td>
+        <td class="num">{% if a.points is not none %}{{ '%.2f'|format(a.points) }}{% else %}—{% endif %}</td>
+        <td>{% if a.matchup_path %}<a href="{{ base }}{{ a.matchup_path }}">Championship box score</a>{% else %}—{% endif %}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p class="caveat">No championship-game roster listings are on file for this player.</p>
+  {% endif %}
+</section>
+
+<section class="section">
+  <h2>Weekly log</h2>
+  <p class="caveat">Every week this player appeared on a Sleeper matchup roster. Ownership between weeks is unverified except as shown in the timeline.</p>
+  {% if player.appearances %}
+    {% set ns = namespace(season=None) %}
+    {% for a in player.appearances %}
+      {% if a.season != ns.season %}
+        {% if not loop.first %}</tbody></table></details>{% endif %}
+        {% set ns.season = a.season %}
+        <details class="season-log"{% if loop.last or a.season == '2026' %} open{% endif %}>
+          <summary>{{ a.season }} season<span class="count">{{ player.appearances|selectattr('season','equalto',a.season)|list|length }} weeks listed</span></summary>
+          <table class="data week-list">
+            <thead><tr><th>Week</th><th>Franchise</th><th>Competition</th><th>Started</th><th class="num">Pts</th><th>Matchup</th></tr></thead>
+            <tbody>
+      {% endif %}
+            <tr>
+              <td>{{ a.week }}</td>
+              <td><a href="{{ base }}franchises/{{ a.roster_id }}.html">{{ a.team_name or a.display_name }}</a></td>
+              <td>{% if a.is_championship %}{{ chip('champ', 'Championship') }}{% elif a.kind == 'regular' %}{{ chip('muted', 'Regular season') }}{% elif 'onsolation' in a.kind_label %}{{ chip('muted', a.kind_label) }}{% else %}{{ chip('playoff', a.kind_label) }}{% endif %}{% if a.unpaired %} {{ chip('muted', 'Bye week') }}{% endif %}</td>
+              <td>{% if a.started %}{{ chip('win', 'Started' ~ (' · ' ~ a.slot if a.slot else '')) }}{% else %}{{ chip('muted', 'Bench') }}{% endif %}</td>
+              <td class="num">{% if a.points is not none %}{{ '%.2f'|format(a.points) }}{% else %}—{% endif %}</td>
+              <td>
+                {% if a.matchup_path %}<a href="{{ base }}{{ a.matchup_path }}">Box score</a>
+                {% elif a.unpaired %}{{ a.unpaired_reason }}
+                {% else %}—{% endif %}
+              </td>
+            </tr>
+      {% if loop.last %}</tbody></table></details>{% endif %}
+    {% endfor %}
+  {% else %}
+  <p class="caveat">No weekly matchup appearances are on file.</p>
+  {% endif %}
+</section>
+<p><a href="{{ base }}players/index.html">All players on file</a> · <a href="{{ base }}players/leaders.html">Points leaders</a></p>
+{% endblock %}

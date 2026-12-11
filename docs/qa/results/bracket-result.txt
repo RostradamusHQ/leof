@@ -1,0 +1,25 @@
+390	/championships.html	tree#0	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1120	OK
+390	/championships.html	tree#1	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1120	OK
+390	/championships.html	tree#2	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1120	OK
+390	/championships.html	tree#3	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1120	OK
+390	/seasons/2023.html	tree#0	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1120	OK
+390	/seasons/2024.html	tree#0	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1120	OK
+390	/seasons/2025.html	tree#0	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1120	OK
+390	/seasons/2026.html	tree#0	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1120	OK
+768	/championships.html	tree#0	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1120	OK
+768	/championships.html	tree#1	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1120	OK
+768	/championships.html	tree#2	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1120	OK
+768	/championships.html	tree#3	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1120	OK
+768	/seasons/2023.html	tree#0	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1120	OK
+768	/seasons/2024.html	tree#0	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1120	OK
+768	/seasons/2025.html	tree#0	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1120	OK
+768	/seasons/2026.html	tree#0	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1120	OK
+1440	/championships.html	tree#0	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1300	OK
+1440	/championships.html	tree#1	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1300	OK
+1440	/championships.html	tree#2	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1300	OK
+1440	/championships.html	tree#3	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1300	OK
+1440	/seasons/2023.html	tree#0	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1300	OK
+1440	/seasons/2024.html	tree#0	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1300	OK
+1440	/seasons/2025.html	tree#0	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1300	OK
+1440	/seasons/2026.html	tree#0	cards=7	labels=13	overlaps=0	truncated=[]	outside=0	width=1300	OK
+CHECKED 24 bracket trees, 312 name labels; problems: 0

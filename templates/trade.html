@@ -1,0 +1,12 @@
+{% extends "page.html" %}
+{% from "components.html" import trade_card, crumbs, prev_next %}
+{% block body_class %}tier-competitive{% endblock %}
+{% block crumbs %}{{ crumbs([('Home', base ~ 'index.html'), ('Trades', base ~ 'trades.html'), (trade.season ~ ' week ' ~ trade.week, None)]) }}{% endblock %}
+{% block page %}
+<section class="section">
+<p class="lede">Completed trade · {{ trade.season }} week {{ trade.week }}{% if trade.created_local %} · {{ trade.created_local }}{% endif %}.</p>
+<div class="trade-detail">{{ trade_card(trade, franchises, base, True) }}</div>
+{{ prev_next(('Week ' ~ prev_trade.week ~ ', ' ~ prev_trade.season ~ ' trade', base ~ 'trades/' ~ prev_trade.transaction_id ~ '.html') if prev_trade else None, ('Week ' ~ next_trade.week ~ ', ' ~ next_trade.season ~ ' trade', base ~ 'trades/' ~ next_trade.transaction_id ~ '.html') if next_trade else None, 'trade') }}
+<p class="sec-link-row"><a href="{{ base }}trades.html">All completed trades</a> · <a href="{{ base }}seasons/{{ trade.season }}.html">{{ trade.season }} season</a> · <a href="{{ base }}drafts/{{ trade.season }}.html">{{ trade.season }} draft</a></p>
+</section>
+{% endblock %}

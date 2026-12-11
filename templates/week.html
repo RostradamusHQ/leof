@@ -1,0 +1,30 @@
+{% extends "page.html" %}
+{% from "components.html" import crumbs, scoreboard, achievement_cards, playoff_watch, prev_next %}
+{% block title %}{{ season.season }} Week {{ week }} results — LOEF{% endblock %}
+{% block body_class %}tier-competitive{% endblock %}
+{% block crumbs %}{{ crumbs([('Home', base ~ 'index.html'), ('Seasons', base ~ 'seasons/index.html'), (season.season ~ ' season', base ~ 'seasons/' ~ season.season ~ '.html'), ('Week ' ~ week, None)]) }}{% endblock %}
+{% block page_header %}
+<h1 class="page-title">{{ season.season }} · Week {{ week }}{% if is_playoff %} · Playoffs{% endif %}</h1>
+<p class="lede">{{ games|length }} scored game{{ 's' if games|length != 1 }}{% if has_title %} including the championship{% endif %}. Every card links to its full box score.</p>
+{% endblock %}
+{% block page %}
+{{ prev_next(('Week ' ~ prev_week, base ~ 'seasons/' ~ season.season ~ '/week-' ~ prev_week ~ '.html') if prev_week else None, ('Week ' ~ next_week, base ~ 'seasons/' ~ season.season ~ '/week-' ~ next_week ~ '.html') if next_week else None, 'week') }}
+<section class="section" aria-labelledby="sb-h">
+  <h2 id="sb-h">Scoreboard</h2>
+  {{ scoreboard(games, franchises, base, 'Playoff week' if is_playoff else '') }}
+</section>
+{% if story_week %}
+<section class="section" aria-labelledby="hl-h">
+  <div class="sec-head"><h2 id="hl-h">Week {{ week }} highlights</h2><span class="label-calc">Calculated by LOEF</span></div>
+  {{ achievement_cards(story_week, franchises, base) }}
+  {% if is_current and story_week.watch %}{{ playoff_watch(story_week, story_method, 'week ' ~ week, base, franchises) }}{% endif %}
+</section>
+{% elif is_playoff %}
+<p class="caveat">Highlights are calculated for regular-season weeks only. Playoff-week results are shown above and in the <a href="{{ base }}championships.html#season-{{ season.season }}">{{ season.season }} bracket</a>.</p>
+{% endif %}
+<section class="section" aria-labelledby="wk-h">
+  <h2 id="wk-h">All weeks in {{ season.season }}</h2>
+  <ul class="week-chips">{% for w in all_weeks %}<li><a href="{{ base }}seasons/{{ season.season }}/week-{{ w }}.html"{% if w == week %} aria-current="page"{% endif %}>{{ w }}</a></li>{% endfor %}</ul>
+  <p><a href="{{ base }}seasons/{{ season.season }}.html">{{ season.season }} standings and bracket</a></p>
+</section>
+{% endblock %}

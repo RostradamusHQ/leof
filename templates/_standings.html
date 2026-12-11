@@ -1,0 +1,24 @@
+{# standings_table(rows, franchises, base, playoff_n, outcome) #}
+{% from "components.html" import chip %}
+{% from "macros.html" import team %}
+{% macro standings_table(rows, franchises, base, playoff_n=6, outcomes=None, in_season=False) -%}
+<p class="scroll-hint">Swipe the table sideways for W, L, T, PF, PA and status.</p>
+<div class="table-wrap" tabindex="0"><table class="data sticky-2 sortable">
+  <thead><tr><th class="num">Rk</th><th>Franchise</th><th class="num">W</th><th class="num">L</th><th class="num">T</th><th class="num">PF</th><th class="num">PA</th><th>Status</th></tr></thead>
+  <tbody>
+  {% for row in rows %}
+    {% set oc = (outcomes or {}).get(row.roster_id) %}
+    <tr class="{% if oc == 'champ' %}row-champ{% elif row.rank <= playoff_n %}row-playoff{% endif %}{% if row.rank == playoff_n + 1 %} is-cut{% endif %}">
+      <td class="num"><strong>{{ row.rank }}</strong></td>
+      <td>{{ team(franchises[row.roster_id], row, base) }}</td>
+      <td class="num">{{ row.wins }}</td>
+      <td class="num">{{ row.losses }}</td>
+      <td class="num">{{ row.ties }}</td>
+      <td class="num">{{ '%.2f'|format(row.fpts) }}</td>
+      <td class="num">{{ '%.2f'|format(row.fpts_against) }}</td>
+      <td>{% if oc == 'champ' %}{{ chip('champ') }}{% elif oc == 'runner' %}{{ chip('runner') }}{% elif oc == 'third' %}{{ chip('third') }}{% elif row.rank <= playoff_n %}{{ chip('playoff', 'In playoff position' if in_season else 'Playoffs') }}{% else %}{{ chip('miss', 'Outside playoff line' if in_season else 'Missed playoffs') }}{% endif %}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table></div>
+{%- endmacro %}

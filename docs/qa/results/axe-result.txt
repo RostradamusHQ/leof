@@ -1,0 +1,39 @@
+1440 /: violations=0 () rulesPassed=52
+1440 /franchises/8.html: violations=0 () rulesPassed=52
+1440 /players/6770.html: violations=0 () rulesPassed=53
+1440 /seasons/2025.html: violations=0 () rulesPassed=51
+1440 /championships.html: violations=0 () rulesPassed=47
+1440 /seasons/2025/week-17/roster-1-vs-roster-8.html: violations=0 () rulesPassed=51
+1440 /records.html: violations=0 () rulesPassed=50
+1440 /search.html?q=burrow: violations=0 () rulesPassed=44
+1440 /players/leaders.html: violations=0 () rulesPassed=48
+1440 /rules.html: violations=0 () rulesPassed=45
+1440 /seasons/2026/week-12.html: violations=0 () rulesPassed=48
+1440 /seasons/2025/week-17.html: violations=0 () rulesPassed=47
+1440 /rivalries/1-vs-2.html: violations=0 () rulesPassed=46
+1440 /trades.html: violations=0 () rulesPassed=46
+1440 /trades/1385044664188407808.html: violations=0 () rulesPassed=45
+1440 /drafts/2025.html: violations=0 () rulesPassed=49
+1440 /franchises/index.html: violations=0 () rulesPassed=46
+1440 /seasons/index.html: violations=0 () rulesPassed=44
+390 /: violations=0 () rulesPassed=54
+390 /franchises/8.html: violations=0 () rulesPassed=54
+390 /players/6770.html: violations=0 () rulesPassed=55
+390 /seasons/2025.html: violations=0 () rulesPassed=53
+390 /championships.html: violations=0 () rulesPassed=49
+390 /seasons/2025/week-17/roster-1-vs-roster-8.html: violations=0 () rulesPassed=52
+390 /records.html: violations=0 () rulesPassed=52
+390 /search.html?q=burrow: violations=0 () rulesPassed=45
+390 /players/leaders.html: violations=0 () rulesPassed=50
+390 /rules.html: violations=0 () rulesPassed=46
+390 /seasons/2026/week-12.html: violations=0 () rulesPassed=49
+390 /seasons/2025/week-17.html: violations=0 () rulesPassed=48
+390 /rivalries/1-vs-2.html: violations=0 () rulesPassed=47
+390 /trades.html: violations=0 () rulesPassed=47
+390 /trades/1385044664188407808.html: violations=0 () rulesPassed=46
+390 /drafts/2025.html: violations=0 () rulesPassed=51
+390 /franchises/index.html: violations=0 () rulesPassed=47
+390 /seasons/index.html: violations=0 () rulesPassed=45
+
+AGGREGATE 36 page runs
+No violations.

@@ -1,0 +1,397 @@
+pick_no,round,roster_id,display_name,team_name,player_name,position,nfl_team,player_id
+1,1,4,amygedden,,Patrick Mahomes,QB,KC,4046
+2,1,11,jasonsmith6,,Justin Jefferson,WR,MIN,6794
+3,1,3,JofaGarv77,Breecetie Boys,Josh Allen,QB,BUF,4984
+4,1,9,BallzDeepnTDs,No Chubb Intended,Jalen Hurts,QB,PHI,6904
+5,1,1,Rostradamus,,Joe Burrow,QB,CIN,6770
+6,1,12,hillzi420,WatsOn Whacks Off,Lamar Jackson,QB,BAL,4881
+7,1,6,KcBlaze7,Blaze World,Trevor Lawrence,QB,JAX,7523
+8,1,7,Karnak,Joe Buck Yourself,Justin Herbert,QB,LAC,6797
+9,1,2,Odog689,First Take,Justin Fields,QB,KC,7591
+10,1,10,Amused2death,,Ja'Marr Chase,WR,CIN,7564
+11,1,8,KalCraig,O-Bijan Kenobi,Bijan Robinson,RB,ATL,9509
+12,1,5,OwenK15,Cinderella,Christian McCaffrey,RB,SF,4034
+13,2,5,OwenK15,Cinderella,CeeDee Lamb,WR,DAL,6786
+14,2,8,KalCraig,O-Bijan Kenobi,Anthony Richardson Sr.,QB,IND,9229
+15,2,10,Amused2death,,Travis Kelce,TE,KC,1466
+16,2,2,Odog689,First Take,Garrett Wilson,WR,NYJ,8146
+17,2,7,Karnak,Joe Buck Yourself,A.J. Brown,WR,NE,5859
+18,2,6,KcBlaze7,Blaze World,Jaylen Waddle,WR,DEN,7526
+19,2,12,hillzi420,WatsOn Whacks Off,Saquon Barkley,RB,PHI,4866
+20,2,1,Rostradamus,,Jonathan Taylor,RB,IND,6813
+21,2,9,BallzDeepnTDs,No Chubb Intended,Tyreek Hill,WR,MIA,3321
+22,2,3,JofaGarv77,Breecetie Boys,Amon-Ra St. Brown,WR,DET,7547
+23,2,11,jasonsmith6,,Austin Ekeler,RB,WAS,4663
+24,2,4,amygedden,,Stefon Diggs,WR,WAS,2449
+25,3,4,amygedden,,Josh Jacobs,RB,GB,5850
+26,3,11,jasonsmith6,,Cooper Kupp,WR,SEA,4039
+27,3,3,JofaGarv77,Breecetie Boys,Breece Hall,RB,NYJ,8155
+28,3,9,BallzDeepnTDs,No Chubb Intended,Nick Chubb,RB,CLE,4988
+29,3,1,Rostradamus,,Chris Olave,WR,NO,8144
+30,3,12,hillzi420,WatsOn Whacks Off,Davante Adams,WR,LAR,2133
+31,3,6,KcBlaze7,Blaze World,DeVonta Smith,WR,PHI,7525
+32,3,7,Karnak,Joe Buck Yourself,Kenneth Walker III,RB,KC,8151
+33,3,2,Odog689,First Take,Jahmyr Gibbs,RB,DET,9221
+34,3,10,Amused2death,,Tony Pollard,RB,TEN,5967
+35,3,8,KalCraig,O-Bijan Kenobi,Travis Etienne Jr.,RB,NO,7543
+36,3,5,OwenK15,Cinderella,Rhamondre Stevenson,RB,NE,7611
+37,4,5,OwenK15,Cinderella,Drake London,WR,ATL,8112
+38,4,8,KalCraig,O-Bijan Kenobi,Derrick Henry,RB,BAL,3198
+39,4,10,Amused2death,,DK Metcalf,WR,PIT,5846
+40,4,2,Odog689,First Take,Tee Higgins,WR,CIN,6801
+41,4,7,Karnak,Joe Buck Yourself,Mark Andrews,TE,BAL,5012
+42,4,6,KcBlaze7,Blaze World,Najee Harris,RB,PIT,7528
+43,4,12,hillzi420,WatsOn Whacks Off,Deshaun Watson,QB,CLE,4017
+44,4,1,Rostradamus,,Jaxon Smith-Njigba,WR,SEA,9488
+45,4,9,BallzDeepnTDs,No Chubb Intended,Dameon Pierce,RB,CHI,8129
+46,4,3,JofaGarv77,Breecetie Boys,Christian Watson,WR,GB,8167
+47,4,11,jasonsmith6,,Deebo Samuel Sr.,WR,SF,5872
+48,4,4,amygedden,,T.J. Hockenson,TE,MIN,5844
+49,5,4,amygedden,,Dak Prescott,QB,DAL,3294
+50,5,11,jasonsmith6,,Tua Tagovailoa,QB,MIA,6768
+51,5,3,JofaGarv77,Breecetie Boys,J.K. Dobbins,RB,JAX,6806
+52,5,9,BallzDeepnTDs,No Chubb Intended,D'Andre Swift,RB,CHI,6790
+53,5,1,Rostradamus,,Bryce Young,QB,CAR,9228
+54,5,12,hillzi420,WatsOn Whacks Off,Joe Mixon,RB,SEA,4018
+55,5,6,KcBlaze7,Blaze World,Kyle Pitts Sr.,TE,ATL,7553
+56,5,7,Karnak,Joe Buck Yourself,Javonte Williams,RB,DAL,7588
+57,5,2,Odog689,First Take,Alexander Mattison,RB,MIN,5987
+58,5,10,Amused2death,,Aaron Rodgers,QB,NYJ,96
+59,5,8,KalCraig,O-Bijan Kenobi,Calvin Ridley,WR,TEN,4981
+60,5,5,OwenK15,Cinderella,Alvin Kamara,RB,NO,4035
+61,6,5,OwenK15,Cinderella,Desmond Ridder,QB,ATL,8159
+62,6,8,KalCraig,O-Bijan Kenobi,Kenny Pickett,QB,CAR,8160
+63,6,10,Amused2death,,Miles Sanders,RB,CAR,6151
+64,6,2,Odog689,First Take,Jerry Jeudy,WR,CLE,6783
+65,6,7,Karnak,Joe Buck Yourself,DJ Moore,WR,BUF,4983
+66,6,6,KcBlaze7,Blaze World,Aaron Jones Sr.,RB,MIN,4199
+67,6,12,hillzi420,WatsOn Whacks Off,Terry McLaurin,WR,WAS,5927
+68,6,1,Rostradamus,,Jordan Addison,WR,MIN,9756
+69,6,9,BallzDeepnTDs,No Chubb Intended,Pat Freiermuth,TE,PIT,7600
+70,6,3,JofaGarv77,Breecetie Boys,Dallas Goedert,TE,PHI,5022
+71,6,11,jasonsmith6,,George Kittle,TE,SF,4217
+72,6,4,amygedden,,Isiah Pacheco,RB,DET,8205
+73,7,4,amygedden,,Cam Akers,RB,LAR,6938
+74,7,11,jasonsmith6,,Micah Parsons,LB,GB,7640
+75,7,3,JofaGarv77,Breecetie Boys,Daniel Jones,QB,ATL,5870
+76,7,9,BallzDeepnTDs,No Chubb Intended,Kirk Cousins,QB,MIN,1166
+77,7,1,Rostradamus,,Rachaad White,RB,WAS,8136
+78,7,12,hillzi420,WatsOn Whacks Off,James Cook III,RB,BUF,8138
+79,7,6,KcBlaze7,Blaze World,Roquan Smith,LB,BAL,4960
+80,7,7,Karnak,Joe Buck Yourself,Brandon Aiyuk,WR,WAS,6803
+81,7,2,Odog689,First Take,Kyler Murray,QB,MIN,5849
+82,7,10,Amused2death,,Amari Cooper,WR,CLE,2309
+83,7,8,KalCraig,O-Bijan Kenobi,Michael Pittman Jr.,WR,PIT,6819
+84,7,5,OwenK15,Cinderella,Russell Wilson,QB,DEN,1234
+85,8,5,OwenK15,Cinderella,Darren Waller,TE,CAR,2505
+86,8,8,KalCraig,O-Bijan Kenobi,George Pickens,WR,DAL,8137
+87,8,10,Amused2death,,Kadarius Toney,WR,KC,7606
+88,8,2,Odog689,First Take,Dalton Kincaid,TE,BUF,10236
+89,8,7,Karnak,Joe Buck Yourself,C.J. Stroud,QB,HOU,9758
+90,8,6,KcBlaze7,Blaze World,Geno Smith,QB,NYJ,1373
+91,8,12,hillzi420,WatsOn Whacks Off,Evan Engram,TE,DEN,4066
+92,8,1,Rostradamus,,Jared Goff,QB,DET,3163
+93,8,9,BallzDeepnTDs,No Chubb Intended,Derek Carr,QB,NO,2028
+94,8,3,JofaGarv77,Breecetie Boys,Quentin Johnston,WR,LAC,9754
+95,8,11,jasonsmith6,,James Conner,RB,ARI,4137
+96,8,4,amygedden,,Christian Kirk,WR,SF,4950
+97,9,4,amygedden,,T.J. Watt,LB,PIT,4070
+98,9,11,jasonsmith6,,Jordan Love,QB,GB,6804
+99,9,3,JofaGarv77,Breecetie Boys,David Montgomery,RB,HOU,5892
+100,9,9,BallzDeepnTDs,No Chubb Intended,Foyesade Oluokun,LB,JAX,5332
+101,9,1,Rostradamus,,Chris Godwin Jr.,WR,TB,4037
+102,9,12,hillzi420,WatsOn Whacks Off,Keenan Allen,WR,SF,1479
+103,9,6,KcBlaze7,Blaze World,Jahan Dotson,WR,ATL,8119
+104,9,7,Karnak,Joe Buck Yourself,Zach Charbonnet,RB,SEA,9753
+105,9,2,Odog689,First Take,Matthew Stafford,QB,LAR,421
+106,9,10,Amused2death,,Jimmy Garoppolo,QB,LV,1837
+107,9,8,KalCraig,O-Bijan Kenobi,Treylon Burks,WR,WAS,8135
+108,9,5,OwenK15,Cinderella,Trey Lance,QB,LAC,7610
+109,10,5,OwenK15,Cinderella,Nick Bolton,LB,KC,7648
+110,10,8,KalCraig,O-Bijan Kenobi,Brian Robinson Jr.,RB,ATL,8154
+111,10,10,Amused2death,,Samaje Perine,RB,CIN,4147
+112,10,2,Odog689,First Take,Jameson Williams,WR,DET,8148
+113,10,7,Karnak,Joe Buck Yourself,Antonio Gibson,RB,WAS,6945
+114,10,6,KcBlaze7,Blaze World,A.J. Dillon,RB,PHI,6828
+115,10,12,hillzi420,WatsOn Whacks Off,Sam Howell,QB,DAL,8162
+116,10,1,Rostradamus,,De'Von Achane,RB,MIA,9226
+117,10,9,BallzDeepnTDs,No Chubb Intended,Marquise Brown,WR,ARI,5848
+118,10,3,JofaGarv77,Breecetie Boys,DeAndre Hopkins,WR,TEN,1426
+119,10,11,jasonsmith6,,Brock Purdy,QB,SF,8183
+120,10,4,amygedden,,Baker Mayfield,QB,TB,4892
+121,11,4,amygedden,,David Njoku,TE,LAC,4033
+122,11,11,jasonsmith6,,Dalvin Cook,RB,,4029
+123,11,3,JofaGarv77,Breecetie Boys,Nick Bosa,DE,SF,5816
+124,11,9,BallzDeepnTDs,No Chubb Intended,Zay Flowers,WR,BAL,9997
+125,11,1,Rostradamus,,Sam LaPorta,TE,DET,10859
+126,11,12,hillzi420,WatsOn Whacks Off,Khalil Herbert,RB,ATL,7608
+127,11,6,KcBlaze7,Blaze World,Mike Williams,WR,LAC,4068
+128,11,7,Karnak,Joe Buck Yourself,Will Levis,QB,NYJ,9999
+129,11,2,Odog689,First Take,Rashaad Penny,RB,PHI,4985
+130,11,10,Amused2death,,Kendre Miller,RB,DAL,9757
+131,11,8,KalCraig,O-Bijan Kenobi,Cole Kmet,TE,CHI,6826
+132,11,5,OwenK15,Cinderella,Rashee Rice,WR,KC,10229
+133,12,5,OwenK15,Cinderella,Elijah Mitchell,RB,SF,7561
+134,12,8,KalCraig,O-Bijan Kenobi,Mac Jones,QB,SF,7527
+135,12,10,Amused2death,,Diontae Johnson,WR,PIT,5937
+136,12,2,Odog689,First Take,Chig Okonkwo,TE,WAS,8210
+137,12,7,Karnak,Joe Buck Yourself,Mike Evans,WR,SF,2216
+138,12,6,KcBlaze7,Blaze World,Tank Bigsby,RB,PHI,9225
+139,12,12,hillzi420,WatsOn Whacks Off,Jamaal Williams,RB,NO,4149
+140,12,1,Rostradamus,,Roschon Johnson,RB,CHI,10235
+141,12,9,BallzDeepnTDs,No Chubb Intended,Gabe Davis,WR,BUF,6943
+142,12,3,JofaGarv77,Breecetie Boys,Tyler Allgeier,RB,ARI,8132
+143,12,11,jasonsmith6,,Damien Harris,RB,BUF,5890
+144,12,4,amygedden,,JuJu Smith-Schuster,WR,NE,4040
+145,13,4,amygedden,,Jalin Hyatt,WR,NYG,9497
+146,13,11,jasonsmith6,,Tyler Lockett,WR,SEA,2374
+147,13,3,JofaGarv77,Breecetie Boys,Ryan Tannehill,QB,TEN,1049
+148,13,9,BallzDeepnTDs,No Chubb Intended,Derwin James Jr.,DB,LAC,4971
+149,13,1,Rostradamus,,Michael Mayer,TE,LV,9482
+150,13,12,hillzi420,WatsOn Whacks Off,Dalton Schultz,TE,HOU,5001
+151,13,6,KcBlaze7,Blaze World,Elijah Moore,WR,PHI,7596
+152,13,7,Karnak,Joe Buck Yourself,Isaiah Likely,TE,NYG,8131
+153,13,2,Odog689,First Take,Kayvon Thibodeaux,DL,NYG,8355
+154,13,10,Amused2death,,Azeez Al-Shaair,LB,HOU,6485
+155,13,8,KalCraig,O-Bijan Kenobi,Jonathan Mingo,WR,DAL,10225
+156,13,5,OwenK15,Cinderella,Darnell Mooney,WR,NYG,7090
+157,14,5,OwenK15,Cinderella,Sauce Gardner,DB,IND,8290
+158,14,8,KalCraig,O-Bijan Kenobi,Chase Brown,RB,CIN,9224
+159,14,10,Amused2death,,Marvin Mims Jr.,WR,DEN,9494
+160,14,2,Odog689,First Take,Jeff Wilson,RB,MIA,5284
+161,14,7,Karnak,Joe Buck Yourself,Romeo Doubs,WR,NE,8121
+162,14,6,KcBlaze7,Blaze World,Skyy Moore,WR,GB,8168
+163,14,12,hillzi420,WatsOn Whacks Off,Zaire Franklin,LB,GB,5346
+164,14,1,Rostradamus,,Rashod Bateman,WR,BAL,7571
+165,14,9,BallzDeepnTDs,No Chubb Intended,Maxx Crosby,DE,LV,5991
+166,14,3,JofaGarv77,Breecetie Boys,Devin White,LB,DET,6119
+167,14,11,jasonsmith6,,C.J. Mosley,LB,NYJ,1875
+168,14,4,amygedden,,Brandin Cooks,WR,SF,2197
+169,15,4,amygedden,,Tyjae Spears,RB,TEN,9508
+170,15,11,jasonsmith6,,Jakobi Meyers,WR,JAX,5947
+171,15,3,JofaGarv77,Breecetie Boys,Allen Lazard,WR,NYJ,5185
+172,15,9,BallzDeepnTDs,No Chubb Intended,Talanoa Hufanga,DB,DEN,7811
+173,15,1,Rostradamus,,Jayden Reed,WR,GB,10222
+174,15,12,hillzi420,WatsOn Whacks Off,Zach Evans,RB,LAR,9222
+175,15,6,KcBlaze7,Blaze World,Jalen Pitre,DB,HOU,8314
+176,15,7,Karnak,Joe Buck Yourself,D'Onta Foreman,RB,CHI,4111
+177,15,2,Odog689,First Take,Kyle Trask,QB,DAL,7605
+178,15,10,Amused2death,,Greg Dulcich,TE,MIA,8172
+179,15,8,KalCraig,O-Bijan Kenobi,Fred Warner,LB,SF,5041
+180,15,5,OwenK15,Cinderella,Rashid Shaheed,WR,SEA,8676
+181,16,5,OwenK15,Cinderella,Malik Davis,RB,DAL,8800
+182,16,8,KalCraig,O-Bijan Kenobi,Brian Burns,DE,NYG,5862
+183,16,10,Amused2death,,Myles Garrett,DE,LAR,3973
+184,16,2,Odog689,First Take,Devin Singletary,RB,NYG,6130
+185,16,7,Karnak,Joe Buck Yourself,Bobby Okereke,LB,CAR,5944
+186,16,6,KcBlaze7,Blaze World,Raheem Mostert,RB,MIA,2749
+187,16,12,hillzi420,WatsOn Whacks Off,Michael Thomas,WR,NO,3199
+188,16,1,Rostradamus,,Kenny Gainwell,RB,TB,7567
+189,16,9,BallzDeepnTDs,No Chubb Intended,Jerick McKinnon,RB,KC,2161
+190,16,3,JofaGarv77,Breecetie Boys,Jaquan Brisker,DB,PIT,8323
+191,16,11,jasonsmith6,,Gerald Everett,TE,LAC,4089
+192,16,4,amygedden,,Israel Abanikanda,RB,DAL,9227
+193,17,4,amygedden,,Budda Baker,DB,ARI,4081
+194,17,11,jasonsmith6,,Josh Downs,WR,KC,9500
+195,17,3,JofaGarv77,Breecetie Boys,Jerome Ford,RB,ARI,8143
+196,17,9,BallzDeepnTDs,No Chubb Intended,Luke Musgrave,TE,GB,9481
+197,17,1,Rostradamus,,Jaylen Warren,RB,PIT,8228
+198,17,12,hillzi420,WatsOn Whacks Off,John Metchie III,WR,CAR,8147
+199,17,6,KcBlaze7,Blaze World,Christian Wilkins,DT,MIA,6120
+200,17,7,Karnak,Joe Buck Yourself,Kyle Hamilton,DB,BAL,8339
+201,17,2,Odog689,First Take,Nico Collins,WR,HOU,7569
+202,17,10,Amused2death,,DeVante Parker,WR,NE,2319
+203,17,8,KalCraig,O-Bijan Kenobi,Minkah Fitzpatrick,DB,NYJ,4963
+204,17,5,OwenK15,Cinderella,Antoine Winfield Jr.,DB,TB,6888
+205,18,5,OwenK15,Cinderella,Ezekiel Elliott,RB,,3164
+206,18,8,KalCraig,O-Bijan Kenobi,Quay Walker,LB,LV,8266
+207,18,10,Amused2death,,Logan Wilson,LB,CIN,6880
+208,18,2,Odog689,First Take,Evan Hull,RB,ARI,9220
+209,18,7,Karnak,Joe Buck Yourself,Hendon Hooker,QB,TEN,9998
+210,18,6,KcBlaze7,Blaze World,Irv Smith,TE,CIN,6126
+211,18,12,hillzi420,WatsOn Whacks Off,Zack Moss,RB,IND,6845
+212,18,1,Rostradamus,,Dre Greenlaw,LB,SF,6056
+213,18,9,BallzDeepnTDs,No Chubb Intended,Courtland Sutton,WR,DEN,5045
+214,18,3,JofaGarv77,Breecetie Boys,DeWayne McBride,RB,MIN,9512
+215,18,11,jasonsmith6,,Eric Gray,RB,IND,10223
+216,18,4,amygedden,,Aidan Hutchinson,DL,DET,8289
+217,19,4,amygedden,,Chuba Hubbard,RB,CAR,7594
+218,19,11,jasonsmith6,,Isaiah Simmons,DB,CAR,6781
+219,19,3,JofaGarv77,Breecetie Boys,Cedric Tillman,WR,NO,10444
+220,19,9,BallzDeepnTDs,No Chubb Intended,Will Anderson Jr.,DL,HOU,10892
+221,19,1,Rostradamus,,Jeremy Chinn,DB,LV,7016
+222,19,12,hillzi420,WatsOn Whacks Off,Ty Chandler,RB,NO,8230
+223,19,6,KcBlaze7,Blaze World,Tank Dell,WR,HOU,9502
+224,19,7,Karnak,Joe Buck Yourself,Jack Campbell,LB,DET,10880
+225,19,2,Odog689,First Take,T.J. Edwards,LB,CHI,5960
+226,19,10,Amused2death,,Kenny McIntosh,RB,SEA,10216
+227,19,8,KalCraig,O-Bijan Kenobi,Trey McBride,TE,ARI,8130
+228,19,5,OwenK15,Cinderella,Mike White,QB,MIA,5089
+229,20,5,OwenK15,Cinderella,Xavier Hutchinson,WR,HOU,10218
+230,20,8,KalCraig,O-Bijan Kenobi,Pat Surtain II,CB,DEN,7641
+231,20,10,Amused2death,,A.T. Perry,WR,NO,10863
+232,20,2,Odog689,First Take,L'Jarius Sneed,CB,KC,7117
+233,20,7,Karnak,Joe Buck Yourself,Sean Tucker,RB,TB,9506
+234,20,6,KcBlaze7,Blaze World,Cordarrelle Patterson,RB,ATL,1535
+235,20,12,hillzi420,WatsOn Whacks Off,Chase Claypool,WR,CHI,6886
+236,20,1,Rostradamus,,C.J. Gardner-Johnson,DB,DET,5893
+237,20,9,BallzDeepnTDs,No Chubb Intended,Jalen Carter,DL,PHI,10888
+238,20,3,JofaGarv77,Breecetie Boys,Stetson Bennett IV,QB,LAR,10857
+239,20,11,jasonsmith6,,Rondale Moore,WR,ARI,7601
+240,20,4,amygedden,,Tyler Boyd,WR,CIN,3225
+241,21,4,amygedden,,Tremaine Edmunds,LB,NYG,4968
+242,21,11,jasonsmith6,,Joshua Kelley,RB,LAC,7045
+243,21,3,JofaGarv77,Breecetie Boys,Patrick Queen,LB,PIT,6807
+244,21,9,BallzDeepnTDs,No Chubb Intended,Quinnen Williams,DT,DAL,6118
+245,21,1,Rostradamus,,Pete Werner,LB,NO,7647
+246,21,12,hillzi420,WatsOn Whacks Off,Aaron Donald,DT,LAR,2227
+247,21,6,KcBlaze7,Blaze World,Gardner Minshew II,QB,ARI,6011
+248,21,7,Karnak,Joe Buck Yourself,Haason Reddick,LB,PHI,4063
+249,21,2,Odog689,First Take,DJ Chark,WR,CAR,4951
+250,21,10,Amused2death,,Jacoby Brissett,QB,BAL,3257
+251,21,8,KalCraig,O-Bijan Kenobi,Clyde Edwards-Helaire,RB,KC,6820
+252,21,5,OwenK15,Cinderella,Alex Highsmith,LB,PIT,7113
+253,22,5,OwenK15,Cinderella,Bailey Zappe,QB,NE,8157
+254,22,8,KalCraig,O-Bijan Kenobi,Zach Wilson,QB,NO,7538
+255,22,10,Amused2death,,Grant Delpit,DB,CLE,6799
+256,22,2,Odog689,First Take,Josey Jewell,LB,DEN,5334
+257,22,7,Karnak,Joe Buck Yourself,Davis Mills,QB,HOU,7585
+258,22,6,KcBlaze7,Blaze World,Jaelan Phillips,LB,CAR,7635
+259,22,12,hillzi420,WatsOn Whacks Off,Kevin Byard III,DB,NE,3233
+260,22,1,Rostradamus,,Zaven Collins,LB,ARI,7637
+261,22,9,BallzDeepnTDs,No Chubb Intended,Michael Carter,RB,TEN,7607
+262,22,3,JofaGarv77,Breecetie Boys,Gus Edwards,RB,BAL,5248
+263,22,11,jasonsmith6,,Keaontay Ingram,RB,ARI,8221
+264,22,4,amygedden,,Trevon Diggs,CB,SEA,6809
+265,23,4,amygedden,,Dorian Thompson-Robinson,QB,CLE,10862
+266,23,11,jasonsmith6,,Deuce Vaughn,RB,DAL,9505
+267,23,3,JofaGarv77,Breecetie Boys,Puka Nacua,WR,LAR,9493
+268,23,9,BallzDeepnTDs,No Chubb Intended,Pierre Strong Jr.,RB,GB,8116
+269,23,1,Rostradamus,,Riq Woolen,DB,PHI,8374
+270,23,12,hillzi420,WatsOn Whacks Off,Bobby Wagner,LB,DET,1233
+271,23,6,KcBlaze7,Blaze World,Deneric Prince,RB,KC,10870
+272,23,7,Karnak,Joe Buck Yourself,Alec Pierce,WR,IND,8142
+273,23,2,Odog689,First Take,Michael Wilson,WR,ARI,10232
+274,23,10,Amused2death,,Kayshon Boutte,WR,HOU,9504
+275,23,8,KalCraig,O-Bijan Kenobi,Devin Lloyd,LB,CAR,8329
+276,23,5,OwenK15,Cinderella,Dawson Knox,TE,BUF,5906
+277,24,5,OwenK15,Cinderella,Ronald Jones,RB,DAL,5052
+278,24,8,KalCraig,O-Bijan Kenobi,Kyren Williams,RB,LAR,8150
+279,24,10,Amused2death,,Donovan Wilson,DB,DAL,6291
+280,24,2,Odog689,First Take,Tyler Higbee,TE,LAR,3271
+281,24,7,Karnak,Joe Buck Yourself,Luke Schoonmaker,TE,DAL,10871
+282,24,6,KcBlaze7,Blaze World,Hayden Hurst,TE,CAR,4973
+283,24,12,hillzi420,WatsOn Whacks Off,Kareem Hunt,RB,,4098
+284,24,1,Rostradamus,,Sam Darnold,QB,SEA,4943
+285,24,9,BallzDeepnTDs,No Chubb Intended,Leonard Fournette,RB,,3969
+286,24,3,JofaGarv77,Breecetie Boys,Darnell Washington,TE,PIT,9479
+287,24,11,jasonsmith6,,Richie Grant,DB,ATL,7662
+288,24,4,amygedden,,Tucker Kraft,TE,GB,9484
+289,25,4,amygedden,,Montez Sweat,DE,CHI,6124
+290,25,11,jasonsmith6,,Robert Woods,WR,HOU,1352
+291,25,3,JofaGarv77,Breecetie Boys,Devon Witherspoon,DB,SEA,10891
+292,25,9,BallzDeepnTDs,No Chubb Intended,Chase Young,DE,NO,6782
+293,25,1,Rostradamus,,Brian Branch,DB,DET,10905
+294,25,12,hillzi420,WatsOn Whacks Off,Tyler Huntley,QB,BAL,7083
+295,25,6,KcBlaze7,Blaze World,Jevón Holland,DB,NYG,7666
+296,25,7,Karnak,Joe Buck Yourself,Joey Bosa,LB,LAC,3156
+297,25,2,Odog689,First Take,Clayton Tune,QB,BUF,10217
+298,25,10,Amused2death,,Juwan Johnson,TE,NO,7002
+299,25,8,KalCraig,O-Bijan Kenobi,Isaiah Hodgins,WR,PIT,6920
+300,25,5,OwenK15,Cinderella,Zay Jones,WR,ARI,4080
+301,26,5,OwenK15,Cinderella,Zack Kuntz,TE,NYJ,9483
+302,26,8,KalCraig,O-Bijan Kenobi,Joshua Palmer,WR,BUF,7670
+303,26,10,Amused2death,,Wan'Dale Robinson,WR,TEN,8126
+304,26,2,Odog689,First Take,Tyree Wilson,LB,NO,10889
+305,26,7,Karnak,Joe Buck Yourself,DeeJay Dallas,RB,MIN,6931
+306,26,6,KcBlaze7,Blaze World,Hunter Renfrow,WR,LV,5955
+307,26,12,hillzi420,WatsOn Whacks Off,K.J. Osborn,WR,TEN,7066
+308,26,1,Rostradamus,,Marcus Mariota,QB,WAS,2307
+309,26,9,BallzDeepnTDs,No Chubb Intended,Justin Shorter,WR,BUF,9489
+310,26,3,JofaGarv77,Breecetie Boys,Odell Beckham Jr.,WR,MIN,2078
+311,26,11,jasonsmith6,,Charlie Jones,WR,NYG,10228
+312,26,4,amygedden,,Devin Duvernay,WR,BAL,6847
+313,27,4,amygedden,,Chase Edmonds,RB,TB,5000
+314,27,11,jasonsmith6,,Zamir White,RB,NO,8139
+315,27,3,JofaGarv77,Breecetie Boys,Brenton Strange,TE,JAX,9480
+316,27,9,BallzDeepnTDs,No Chubb Intended,Justyn Ross,WR,KC,8140
+317,27,1,Rostradamus,,Deon Jackson,RB,IND,7551
+318,27,12,hillzi420,WatsOn Whacks Off,Kam Curl,DB,LAR,7136
+319,27,6,KcBlaze7,Blaze World,Aidan O'Connell,QB,LV,10866
+320,27,7,Karnak,Joe Buck Yourself,Adam Thielen,WR,CAR,1689
+321,27,2,Odog689,First Take,Chris Rodriguez Jr.,RB,JAX,10219
+322,27,10,Amused2death,,Frankie Luvu,LB,WAS,5580
+323,27,8,KalCraig,O-Bijan Kenobi,Christian Gonzalez,DB,NE,10881
+324,27,5,OwenK15,Cinderella,Keaton Mitchell,RB,LAC,9511
+325,28,5,OwenK15,Cinderella,Will McDonald IV,DE,NYJ,10883
+326,28,8,KalCraig,O-Bijan Kenobi,Drew Sanders,LB,DEN,10929
+327,28,10,Amused2death,,Greg Rousseau,DE,BUF,7627
+328,28,2,Odog689,First Take,Jordan Battle,DB,CIN,10927
+329,28,7,Karnak,Joe Buck Yourself,Jordyn Brooks,LB,MIA,6949
+330,28,6,KcBlaze7,Blaze World,Jarrett Stidham,QB,DEN,6136
+331,28,12,hillzi420,WatsOn Whacks Off,Trey Sermon,RB,ATL,7593
+332,28,1,Rostradamus,,Nolan Smith Jr.,LB,PHI,10873
+333,28,9,BallzDeepnTDs,No Chubb Intended,Nyheim Miller-Hines,RB,BUF,5347
+334,28,3,JofaGarv77,Breecetie Boys,Mohamed Ibrahim,RB,DET,10651
+335,28,11,jasonsmith6,,Taylor Heinicke,QB,ATL,2711
+336,28,4,amygedden,,Josh Hines-Allen,DE,JAX,5840
+337,29,4,amygedden,,Jake Haener,QB,NYG,10215
+338,29,11,jasonsmith6,,Lukas Van Ness,DL,GB,10885
+339,29,3,JofaGarv77,Breecetie Boys,Allen Robinson,WR,PIT,1992
+340,29,9,BallzDeepnTDs,No Chubb Intended,James Robinson,RB,NYG,6955
+341,29,1,Rostradamus,,Trenton Simpson,LB,BAL,10935
+342,29,12,hillzi420,WatsOn Whacks Off,Colt McCoy,QB,ARI,533
+343,29,6,KcBlaze7,Blaze World,Matthew Judon,LB,NE,3303
+344,29,7,Karnak,Joe Buck Yourself,Isaiah Spiller,RB,LAC,8153
+345,29,2,Odog689,First Take,Jaren Hall,QB,MIN,9231
+346,29,10,Amused2death,,Cameron Latu,TE,NE,10210
+347,29,8,KalCraig,O-Bijan Kenobi,Travon Walker,DL,JAX,8265
+348,29,5,OwenK15,Cinderella,Malik Willis,QB,MIA,8161
+349,30,5,OwenK15,Cinderella,Zonovan Knight,RB,ARI,8122
+350,30,8,KalCraig,O-Bijan Kenobi,Joey Porter Jr.,DB,DAL,10913
+351,30,10,Amused2death,,Dontayvion Wicks,WR,PHI,9486
+352,30,2,Odog689,First Take,Tyquan Thornton,WR,KC,8188
+353,30,7,Karnak,Joe Buck Yourself,Trayveon Williams,RB,CIN,6144
+354,30,6,KcBlaze7,Blaze World,Marquez Valdes-Scantling,WR,DAL,5086
+355,30,12,hillzi420,WatsOn Whacks Off,Michael Gallup,WR,DAL,5038
+356,30,1,Rostradamus,,Max Duggan,QB,LAC,10233
+357,30,9,BallzDeepnTDs,No Chubb Intended,Andy Dalton,QB,ATL,829
+358,30,3,JofaGarv77,Breecetie Boys,Toriano Clinton,RB,IND,11538
+359,30,11,jasonsmith6,,Noah Fant,TE,NO,5857
+360,30,4,amygedden,,Jaleel McLaughlin,RB,LAC,11439
+361,31,4,amygedden,,Jason Brownlee,WR,NYJ,11311
+362,31,11,jasonsmith6,,Chris Jones,DT,KC,3558
+363,31,3,JofaGarv77,Breecetie Boys,Kwity Paye,DE,LV,7633
+364,31,9,BallzDeepnTDs,No Chubb Intended,Tyler Conklin,TE,DET,5133
+365,31,1,Rostradamus,,Khalil Shakir,WR,BUF,8134
+366,31,12,hillzi420,WatsOn Whacks Off,Jordan Mason,RB,MIN,8408
+367,31,6,KcBlaze7,Blaze World,Mike Gesicki,TE,CIN,4993
+368,31,7,Karnak,Joe Buck Yourself,Easton Stick,QB,TB,6185
+369,31,2,Odog689,First Take,Hassan Haskins,RB,CLE,8123
+370,31,10,Amused2death,,Tre Tucker,WR,LV,10213
+371,31,8,KalCraig,O-Bijan Kenobi,Daiyan Henley,LB,LAC,10914
+372,31,5,OwenK15,Cinderella,Van Jefferson,WR,WAS,6853
+373,32,5,OwenK15,Cinderella,Kyle Dugger,DB,CIN,6872
+374,32,8,KalCraig,O-Bijan Kenobi,Shaquille Leonard,LB,IND,4990
+375,32,10,Amused2death,,Royce Freeman,RB,LAR,5046
+376,32,2,Odog689,First Take,Raheem Blackshear,RB,CAR,8255
+377,32,7,Karnak,Joe Buck Yourself,Ke'Shawn Vaughn,RB,TB,6885
+378,32,6,KcBlaze7,Blaze World,Terrace Marshall,WR,CAR,7565
+379,32,12,hillzi420,WatsOn Whacks Off,Blaine Gabbert,QB,KC,862
+380,32,1,Rostradamus,,Donovan Peoples-Jones,WR,CLE,6824
+381,32,9,BallzDeepnTDs,No Chubb Intended,Jameis Winston,QB,NYG,2306
+382,32,3,JofaGarv77,Breecetie Boys,Tyler Scott,WR,LAR,9490
+383,32,11,jasonsmith6,,Jalen Ramsey,CB,PIT,3160
+384,32,4,amygedden,,Matt Breida,RB,NYG,4455
+385,33,4,amygedden,,Taysom Hill,TE,NO,4381
+386,33,11,jasonsmith6,,Curtis Samuel,WR,WAS,4082
+387,33,3,JofaGarv77,Breecetie Boys,Parris Campbell,WR,NYG,5880
+388,33,9,BallzDeepnTDs,No Chubb Intended,Skylar Thompson,QB,BAL,8206
+389,33,1,Rostradamus,,Calijah Kancey,DL,TB,10879
+390,33,12,hillzi420,WatsOn Whacks Off,Jeremiah Owusu-Koramoah,LB,CLE,7651
+391,33,6,KcBlaze7,Blaze World,Mecole Hardman Jr.,WR,IND,5917
+392,33,7,Karnak,Joe Buck Yourself,Jessie Bates III,DB,JAX,5017
+393,33,2,Odog689,First Take,Kevin Harris,RB,NE,8174
+394,33,10,Amused2death,,Trey Palmer,WR,TB,9492
+395,33,8,KalCraig,O-Bijan Kenobi,Zach Ertz,TE,PHI,1339
+396,33,5,OwenK15,Cinderella,Tom Brady,QB,,167

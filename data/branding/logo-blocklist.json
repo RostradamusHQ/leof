@@ -1,0 +1,116 @@
+{
+  "version": 2,
+  "purpose": "Owner directive t23u section 4 (rc3): the photographic Sleeper team avatars of these rosters are permanently retired. build_data.py never downloads or uses a blocked avatar; every roster listed here is locked to its temporary original emblem (a new Sleeper avatar is only reported in data/branding/pending-logo-changes.json for owner review); branding_sync.py keeps the emblem; public_allowlist.py strips blocked avatar URLs from stored data; repo_guard.py fails if a blocked image (by sha256) or blocked avatar URL reappears in the repository or the built site.",
+  "rosters": {
+    "2": {
+      "roster_id": 2,
+      "team_name": "Get ARich or Die Trying",
+      "user_id": "986067194054262784",
+      "locked_logo": "assets/franchises/2/logo.png",
+      "emblem_source": "assets/franchises/2/emblem.svg",
+      "logo_label": "Temporary original emblem",
+      "blocked_avatar_id_sha256": [
+        "4ff3ccac14d7a76042e3d626a15e34bbc3c576ac13ae0d2128a7f13066b8f996",
+        "d81da3bc77296920b60d96149502679b2bee6d3984e5773e86638beb8db1ab1a",
+        "e990df9c2fc619e9f0608e1dfaa00cdb10723a9923e972664dad91b12ac13431"
+      ],
+      "blocked_avatar_url_sha256": [
+        "b6ce6e93aeecca62a767a4dfc5ab61da7b5fc3750a5706bbfd8fcbbc1baa18f5",
+        "d52a5e7d91738e0f9ef4cb13fbcfc7cc641afa21eaa453eb008e0f5798fcf3df",
+        "eb251220e7abab42d9ea2f257aeca9177d621622c97b1fd1c0381fbcc2d58e03"
+      ],
+      "blocked_image_sha256": [
+        "66219f6f2a4eac502879d9664ff3873e84d30b58eff335cc4f33c625d6503885",
+        "bc1f03200176e9eb60dc26b4ba882e51194fdf1f542269d6fbecf75bd217919f",
+        "f68b8b7b6f40a7f2c7488e0ef6508e9b207a0499b2eb82915ac6dc60fa4b5097"
+      ]
+    },
+    "3": {
+      "roster_id": 3,
+      "team_name": "Dike Dynasty",
+      "user_id": "986070388507533312",
+      "locked_logo": "assets/franchises/3/logo.png",
+      "emblem_source": "assets/franchises/3/emblem.svg",
+      "logo_label": "Temporary original emblem",
+      "blocked_avatar_id_sha256": [
+        "89693ed00604bc5422907a36f22dd223825d7c987b46695b260c43a0fdf6e55a",
+        "d7efeead6a86a4e31bd4e0251bdee25255e883a0943e6bb821565f2514fa4583",
+        "df2026fb97a6215f9a7d0cda7daab94e2151bcd55dac93d961e562ac1760b3ed"
+      ],
+      "blocked_avatar_url_sha256": [
+        "23e419742025b41ffaa4460be6f01f71d7b398f3860fde0a2f880cffe21484c8",
+        "4ecea5864278f8d97c82b6b8cd1fe10c68da609306b8f14494e00c03b592ac6b",
+        "dc22d859ff344bc7ceca90924788b9b3f2e017edd30416922dceb7cdbbe4b778"
+      ],
+      "blocked_image_sha256": [
+        "47894491ee0392ad7890d265c8e001316219cc98c690fc3ef21a2eb553d06c7b",
+        "6eee291d34c044b5d18e67bea7148ab73ecabeb7c6749ad7580566c246d2c90a",
+        "d31e643998a781a30fb036c496337e16efdfeac7ad76ef4bb4964ad8130fe3d7"
+      ]
+    },
+    "5": {
+      "roster_id": 5,
+      "team_name": "The Good Guys",
+      "user_id": "986072326364098560",
+      "locked_logo": "assets/franchises/5/logo.png",
+      "emblem_source": "assets/franchises/5/emblem.svg",
+      "logo_label": "Temporary original emblem",
+      "blocked_avatar_id_sha256": [
+        "23e53c4a2cc3e6acd8c2cbdd3e1818d37d52d35e3706dfbe406ffac5d30c6e68"
+      ],
+      "blocked_avatar_url_sha256": [
+        "29a67eefa1307a1786e39ba0f344f999a114136b902c800b2001994678310195"
+      ],
+      "blocked_image_sha256": [
+        "1f67715e27876872b49909ee6b9002ac09d5b5aa1c1071c2cc9574671ae78137",
+        "7d2dfc9ff4d1b9c5c5e9ac2cc00b0b09bc579275e39b2be03ecdf260469ea091",
+        "962ad9a4226e0003b0ba70821ecf9553e41583420863813fb0f0f94bf109db70"
+      ]
+    },
+    "6": {
+      "roster_id": 6,
+      "team_name": "Blaze World",
+      "user_id": "986080276721799168",
+      "locked_logo": "assets/franchises/6/logo.png",
+      "emblem_source": "assets/franchises/6/emblem.svg",
+      "logo_label": "Temporary original emblem",
+      "blocked_avatar_id_sha256": [
+        "2dd53702530d1e9cbc5cc10393a23ec2b9c7434b6171acb4606d4a290e850eff",
+        "a7c093f78022ad56a14e08616d73b3e8a89f06fe1c9b8219b94d89828dd7a19e",
+        "c70c1ccbaf3d5dd7c22e4c7979824d173c792bed3ce843747431f9b4a0d3d6b8"
+      ],
+      "blocked_avatar_url_sha256": [
+        "55dcef9a02894a8f96f8f043ab6ead8cdef20f5a7083b1eb98b13e375c8a9aa8",
+        "6c8f6de559876d3785bf6a99be0038c999b19e768ffc271bd545f8c3ab7cbcf6",
+        "8722ab3484d9ca34556a1adf26ffd61c693a19f6f4d6923d23ae7e3a52ec7671"
+      ],
+      "blocked_image_sha256": [
+        "a70072e77cb243ca93ab1b809f985bc58a25bfa7b1d9652f8b3b2ee7b1779793",
+        "c33b99f712633c4c00a78670339305327ebe23de216909be8b3a7e2b6d7e8276",
+        "f9f426f277d316c19d4f6a071ec908b6df1b767cc22bf153cbac406baa5b686e"
+      ]
+    },
+    "8": {
+      "roster_id": 8,
+      "team_name": "Forgot About Trey",
+      "user_id": "987429166616301568",
+      "locked_logo": "assets/franchises/8/logo.png",
+      "emblem_source": "assets/franchises/8/emblem.svg",
+      "logo_label": "Temporary original emblem",
+      "blocked_avatar_id_sha256": [
+        "942768f1a59d29e057afc2208722315c5c2569860eec6e21129aa9be5fcbee34",
+        "a9828186a64f2a053a7f083564141b8934e84ac55cfed333365cbc4b45b8fb6d"
+      ],
+      "blocked_avatar_url_sha256": [
+        "28d85a3e1894ad1acadde3afc80ecf6dfe63dbeef1c76ad42982c25af4777e0d",
+        "f07b5f4bcc40f65042528824e70538ee7f69b7efa50a38ceed51e4dadbb8a690"
+      ],
+      "blocked_image_sha256": [
+        "12f230cc8ba123f1a2c113b120bc66a8bf9394a650bff2dd40ed8fead9126d63",
+        "58c8df54c5bd873df34d12ad1901d2d89caca85213ff4fd81ffa35b496e62e96",
+        "707c607767f8e810d884e5ba5abf74df670327a2aab2771a3ad138f35870fbc1"
+      ]
+    }
+  },
+  "hashing": "rc5 (SEN-LOEF-005): retired photo locations are not stored. blocked_avatar_id_sha256 = sha256 of the Sleeper avatar id (32 hex, lower case); blocked_avatar_url_sha256 = sha256 of the exact avatar URL; blocked_image_sha256 = sha256 of the image bytes. Matching code: scripts/avatar_hash.py."
+}

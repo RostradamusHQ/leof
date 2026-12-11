@@ -1,0 +1,10 @@
+{% extends "page.html" %}
+{% block page %}
+<section class="section tier-analytical">
+<ul class="index-cards">
+{% for s in seasons %}
+  <li><a href="{{ base }}seasons/{{ s.season }}.html"><strong>{{ s.season }}</strong><span>{{ s.status | replace('_',' ') | capitalize }} · {{ s.total_rosters }} teams</span></a></li>
+{% endfor %}
+</ul>
+</section>
+{% endblock %}

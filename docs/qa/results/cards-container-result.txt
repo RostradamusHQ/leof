@@ -1,0 +1,32 @@
+ 360px  cards 65  horizontal 0 (min team col -px)  two-row 65 (min team col 174px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+ 400px  cards 65  horizontal 0 (min team col -px)  two-row 65 (min team col 214px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+ 440px  cards 65  horizontal 0 (min team col -px)  two-row 65 (min team col 254px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+ 480px  cards 65  horizontal 0 (min team col -px)  two-row 65 (min team col 294px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+ 520px  cards 65  horizontal 0 (min team col -px)  two-row 65 (min team col 334px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+ 560px  cards 65  horizontal 0 (min team col -px)  two-row 65 (min team col 374px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+ 600px  cards 65  horizontal 6 (min team col 148px)  two-row 59 (min team col 414px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+ 640px  cards 65  horizontal 65 (min team col 151px)  two-row 0 (min team col -px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+ 680px  cards 65  horizontal 65 (min team col 171px)  two-row 0 (min team col -px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+ 720px  cards 65  horizontal 0 (min team col -px)  two-row 65 (min team col 198px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+ 760px  cards 65  horizontal 0 (min team col -px)  two-row 65 (min team col 218px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+ 800px  cards 65  horizontal 0 (min team col -px)  two-row 65 (min team col 238px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+ 840px  cards 65  horizontal 0 (min team col -px)  two-row 65 (min team col 258px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+ 880px  cards 65  horizontal 0 (min team col -px)  two-row 65 (min team col 278px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+ 920px  cards 65  horizontal 0 (min team col -px)  two-row 65 (min team col 274px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+ 960px  cards 65  horizontal 0 (min team col -px)  two-row 65 (min team col 294px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+1000px  cards 65  horizontal 0 (min team col -px)  two-row 65 (min team col 314px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+1040px  cards 65  horizontal 0 (min team col -px)  two-row 65 (min team col 334px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+1080px  cards 65  horizontal 0 (min team col -px)  two-row 65 (min team col 354px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+1120px  cards 65  horizontal 0 (min team col -px)  two-row 65 (min team col 374px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+1160px  cards 65  horizontal 6 (min team col 136px)  two-row 59 (min team col 394px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+1200px  cards 65  horizontal 6 (min team col 146px)  two-row 59 (min team col 414px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+1240px  cards 65  horizontal 65 (min team col 141px)  two-row 0 (min team col -px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+1280px  cards 65  horizontal 65 (min team col 151px)  two-row 0 (min team col -px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+1320px  cards 65  horizontal 65 (min team col 161px)  two-row 0 (min team col -px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+1360px  cards 65  horizontal 65 (min team col 171px)  two-row 0 (min team col -px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+1400px  cards 65  horizontal 65 (min team col 181px)  two-row 0 (min team col -px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+1440px  cards 65  horizontal 65 (min team col 183px)  two-row 0 (min team col -px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+1480px  cards 65  horizontal 65 (min team col 183px)  two-row 0 (min team col -px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+1520px  cards 65  horizontal 65 (min team col 183px)  two-row 0 (min team col -px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+1560px  cards 65  horizontal 65 (min team col 183px)  two-row 0 (min team col -px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0
+1600px  cards 65  horizontal 65 (min team col 183px)  two-row 0 (min team col -px)  VS-between fails 0  score-align fails 0  centre offset max 0px  mid-word breaks 0  clipped 0  page overflow 0

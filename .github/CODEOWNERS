@@ -1,0 +1,11 @@
+# Repository owner and admin: RostradamusHQ (Chad Simpson). League governance: Chad Simpson and Orien Brady are co-commissioners.
+# Add further code owners (one @username per line) only with the owner's approval.
+* @RostradamusHQ
+# Branding is owner-controlled (docs/BRANDING-ADMIN.md): any change here needs the owner's review.
+/assets/franchises/ @RostradamusHQ
+/assets/brand/ @RostradamusHQ
+/assets/css/leof.css @RostradamusHQ
+/data/branding/ @RostradamusHQ
+/scripts/branding_lock.py @RostradamusHQ
+/scripts/approved-images.txt @RostradamusHQ
+/.github/workflows/ @RostradamusHQ

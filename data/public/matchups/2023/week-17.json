@@ -1,0 +1,4085 @@
+{
+  "season": "2023",
+  "week": 17,
+  "games": [
+    {
+      "season": "2023",
+      "week": 17,
+      "matchup_id": 5,
+      "kind": "playoff",
+      "scored": true,
+      "is_championship": false,
+      "path": "seasons/2023/week-17/roster-1-vs-roster-10.html",
+      "roster_a": 1,
+      "roster_b": 10,
+      "team_a": "Rostradamus",
+      "team_b": "Amused2death",
+      "display_a": "Rostradamus",
+      "display_b": "Amused2death",
+      "points_a": 176.42,
+      "points_b": 121.78,
+      "winner": 1,
+      "margin": 54.64,
+      "combined": 298.2,
+      "slots": [
+        "QB",
+        "RB",
+        "RB",
+        "WR",
+        "WR",
+        "TE",
+        "FLEX",
+        "FLEX",
+        "SUPER_FLEX",
+        "IDP_FLEX",
+        "DL",
+        "LB",
+        "DB"
+      ],
+      "lineup_a": [
+        {
+          "slot": "QB",
+          "player_id": "3163",
+          "player_name": "Jared Goff",
+          "position": "QB",
+          "nfl_team": "DET",
+          "points": 13.84,
+          "empty": false,
+          "path": "players/3163.html"
+        },
+        {
+          "slot": "RB",
+          "player_id": "6813",
+          "player_name": "Jonathan Taylor",
+          "position": "RB",
+          "nfl_team": "IND",
+          "points": 17.4,
+          "empty": false,
+          "path": "players/6813.html"
+        },
+        {
+          "slot": "RB",
+          "player_id": "7543",
+          "player_name": "Travis Etienne Jr.",
+          "position": "RB",
+          "nfl_team": "NO",
+          "points": 26.8,
+          "empty": false,
+          "path": "players/7543.html"
+        },
+        {
+          "slot": "WR",
+          "player_id": "4037",
+          "player_name": "Chris Godwin Jr.",
+          "position": "WR",
+          "nfl_team": "TB",
+          "points": 18.1,
+          "empty": false,
+          "path": "players/4037.html"
+        },
+        {
+          "slot": "WR",
+          "player_id": "10222",
+          "player_name": "Jayden Reed",
+          "position": "WR",
+          "nfl_team": "GB",
+          "points": 26.9,
+          "empty": false,
+          "path": "players/10222.html"
+        },
+        {
+          "slot": "TE",
+          "player_id": "10859",
+          "player_name": "Sam LaPorta",
+          "position": "TE",
+          "nfl_team": "DET",
+          "points": 16.4,
+          "empty": false,
+          "path": "players/10859.html"
+        },
+        {
+          "slot": "FLEX",
+          "player_id": "8136",
+          "player_name": "Rachaad White",
+          "position": "RB",
+          "nfl_team": "WAS",
+          "points": 8.6,
+          "empty": false,
+          "path": "players/8136.html"
+        },
+        {
+          "slot": "FLEX",
+          "player_id": "9226",
+          "player_name": "De'Von Achane",
+          "position": "RB",
+          "nfl_team": "MIA",
+          "points": 24.7,
+          "empty": false,
+          "path": "players/9226.html"
+        },
+        {
+          "slot": "SUPER_FLEX",
+          "player_id": "9228",
+          "player_name": "Bryce Young",
+          "position": "QB",
+          "nfl_team": "CAR",
+          "points": 3.68,
+          "empty": false,
+          "path": "players/9228.html"
+        },
+        {
+          "slot": "IDP_FLEX",
+          "player_id": "6485",
+          "player_name": "Azeez Al-Shaair",
+          "position": "LB",
+          "nfl_team": "HOU",
+          "points": 5.0,
+          "empty": false,
+          "path": "players/6485.html"
+        },
+        {
+          "slot": "DL",
+          "player_id": "2393",
+          "player_name": "Danielle Hunter",
+          "position": "DE",
+          "nfl_team": "HOU",
+          "points": 2.0,
+          "empty": false,
+          "path": "players/2393.html"
+        },
+        {
+          "slot": "LB",
+          "player_id": "6056",
+          "player_name": "Dre Greenlaw",
+          "position": "LB",
+          "nfl_team": "SF",
+          "points": 8.0,
+          "empty": false,
+          "path": "players/6056.html"
+        },
+        {
+          "slot": "DB",
+          "player_id": "8314",
+          "player_name": "Jalen Pitre",
+          "position": "DB",
+          "nfl_team": "HOU",
+          "points": 5.0,
+          "empty": false,
+          "path": "players/8314.html"
+        }
+      ],
+      "lineup_b": [
+        {
+          "slot": "QB",
+          "player_id": "7591",
+          "player_name": "Justin Fields",
+          "position": "QB",
+          "nfl_team": "KC",
+          "points": 25.22,
+          "empty": false,
+          "path": "players/7591.html"
+        },
+        {
+          "slot": "RB",
+          "player_id": "5967",
+          "player_name": "Tony Pollard",
+          "position": "RB",
+          "nfl_team": "TEN",
+          "points": 5.9,
+          "empty": false,
+          "path": "players/5967.html"
+        },
+        {
+          "slot": "RB",
+          "player_id": "4147",
+          "player_name": "Samaje Perine",
+          "position": "RB",
+          "nfl_team": "CIN",
+          "points": 4.6,
+          "empty": false,
+          "path": "players/4147.html"
+        },
+        {
+          "slot": "WR",
+          "player_id": "5937",
+          "player_name": "Diontae Johnson",
+          "position": "WR",
+          "nfl_team": null,
+          "points": 12.6,
+          "empty": false,
+          "path": "players/5937.html"
+        },
+        {
+          "slot": "WR",
+          "player_id": "2309",
+          "player_name": "Amari Cooper",
+          "position": "WR",
+          "nfl_team": null,
+          "points": 0.0,
+          "empty": false,
+          "path": "players/2309.html"
+        },
+        {
+          "slot": "TE",
+          "player_id": "1466",
+          "player_name": "Travis Kelce",
+          "position": "TE",
+          "nfl_team": "KC",
+          "points": 4.6,
+          "empty": false,
+          "path": "players/1466.html"
+        },
+        {
+          "slot": "FLEX",
+          "player_id": "4234",
+          "player_name": "Noah Brown",
+          "position": "WR",
+          "nfl_team": null,
+          "points": 1.8,
+          "empty": false,
+          "path": "players/4234.html"
+        },
+        {
+          "slot": "FLEX",
+          "player_id": "8126",
+          "player_name": "Wan'Dale Robinson",
+          "position": "WR",
+          "nfl_team": "TEN",
+          "points": 19.9,
+          "empty": false,
+          "path": "players/8126.html"
+        },
+        {
+          "slot": "SUPER_FLEX",
+          "player_id": "19",
+          "player_name": "Joe Flacco",
+          "position": "QB",
+          "nfl_team": "CIN",
+          "points": 25.66,
+          "empty": false,
+          "path": "players/19.html"
+        },
+        {
+          "slot": "IDP_FLEX",
+          "player_id": "5580",
+          "player_name": "Frankie Luvu",
+          "position": "LB",
+          "nfl_team": "WAS",
+          "points": 3.0,
+          "empty": false,
+          "path": "players/5580.html"
+        },
+        {
+          "slot": "DL",
+          "player_id": "3973",
+          "player_name": "Myles Garrett",
+          "position": "DE",
+          "nfl_team": "LAR",
+          "points": 5.5,
+          "empty": false,
+          "path": "players/3973.html"
+        },
+        {
+          "slot": "LB",
+          "player_id": "6880",
+          "player_name": "Logan Wilson",
+          "position": "LB",
+          "nfl_team": null,
+          "points": 3.5,
+          "empty": false,
+          "path": "players/6880.html"
+        },
+        {
+          "slot": "DB",
+          "player_id": "3233",
+          "player_name": "Kevin Byard III",
+          "position": "DB",
+          "nfl_team": "NE",
+          "points": 9.5,
+          "empty": false,
+          "path": "players/3233.html"
+        }
+      ],
+      "bench_a": [
+        {
+          "player_id": "3271",
+          "player_name": "Tyler Higbee",
+          "position": "TE",
+          "nfl_team": "LAR",
+          "points": 13.2,
+          "path": "players/3271.html"
+        },
+        {
+          "player_id": "4127",
+          "player_name": "C.J. Beathard",
+          "position": "QB",
+          "nfl_team": null,
+          "points": 10.52,
+          "path": "players/4127.html"
+        },
+        {
+          "player_id": "6783",
+          "player_name": "Jerry Jeudy",
+          "position": "WR",
+          "nfl_team": "CLE",
+          "points": 9.4,
+          "path": "players/6783.html"
+        },
+        {
+          "player_id": "7571",
+          "player_name": "Rashod Bateman",
+          "position": "WR",
+          "nfl_team": "BAL",
+          "points": 9.4,
+          "path": "players/7571.html"
+        },
+        {
+          "player_id": "7647",
+          "player_name": "Pete Werner",
+          "position": "LB",
+          "nfl_team": "NO",
+          "points": 9.0,
+          "path": "players/7647.html"
+        },
+        {
+          "player_id": "9501",
+          "player_name": "DeMario Douglas",
+          "position": "WR",
+          "nfl_team": "NE",
+          "points": 7.3,
+          "path": "players/9501.html"
+        },
+        {
+          "player_id": "7567",
+          "player_name": "Kenny Gainwell",
+          "position": "RB",
+          "nfl_team": "TB",
+          "points": 6.68,
+          "path": "players/7567.html"
+        },
+        {
+          "player_id": "9756",
+          "player_name": "Jordan Addison",
+          "position": "WR",
+          "nfl_team": "MIN",
+          "points": 5.8,
+          "path": "players/9756.html"
+        },
+        {
+          "player_id": "10905",
+          "player_name": "Brian Branch",
+          "position": "DB",
+          "nfl_team": "DET",
+          "points": 5.5,
+          "path": "players/10905.html"
+        },
+        {
+          "player_id": "4171",
+          "player_name": "Josh Reynolds",
+          "position": "WR",
+          "nfl_team": null,
+          "points": 2.3,
+          "path": "players/4171.html"
+        },
+        {
+          "player_id": "7553",
+          "player_name": "Kyle Pitts Sr.",
+          "position": "TE",
+          "nfl_team": "ATL",
+          "points": 1.5,
+          "path": "players/7553.html"
+        },
+        {
+          "player_id": "10873",
+          "player_name": "Nolan Smith Jr.",
+          "position": "LB",
+          "nfl_team": "PHI",
+          "points": 1.0,
+          "path": "players/10873.html"
+        },
+        {
+          "player_id": "7637",
+          "player_name": "Zaven Collins",
+          "position": "LB",
+          "nfl_team": "ARI",
+          "points": 0.5,
+          "path": "players/7637.html"
+        },
+        {
+          "player_id": "11053",
+          "player_name": "Antoine Green",
+          "position": "WR",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/11053.html"
+        },
+        {
+          "player_id": "5893",
+          "player_name": "C.J. Gardner-Johnson",
+          "position": "DB",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/5893.html"
+        },
+        {
+          "player_id": "8125",
+          "player_name": "Calvin Austin III",
+          "position": "WR",
+          "nfl_team": "NYG",
+          "points": 0.0,
+          "path": "players/8125.html"
+        },
+        {
+          "player_id": "6421",
+          "player_name": "Jalen Guyton",
+          "position": "WR",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/6421.html"
+        },
+        {
+          "player_id": "6770",
+          "player_name": "Joe Burrow",
+          "position": "QB",
+          "nfl_team": "CIN",
+          "points": 0.0,
+          "path": "players/6770.html"
+        },
+        {
+          "player_id": "8339",
+          "player_name": "Kyle Hamilton",
+          "position": "DB",
+          "nfl_team": "BAL",
+          "points": 0.0,
+          "path": "players/8339.html"
+        },
+        {
+          "player_id": "2749",
+          "player_name": "Raheem Mostert",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/2749.html"
+        },
+        {
+          "player_id": "9230",
+          "player_name": "Tanner McKee",
+          "position": "QB",
+          "nfl_team": "PHI",
+          "points": 0.0,
+          "path": "players/9230.html"
+        },
+        {
+          "player_id": "11256",
+          "player_name": "Tyson Bagent",
+          "position": "QB",
+          "nfl_team": "CHI",
+          "points": 0.0,
+          "path": "players/11256.html"
+        }
+      ],
+      "bench_b": [
+        {
+          "player_id": "827",
+          "player_name": "Tyrod Taylor",
+          "position": "QB",
+          "nfl_team": "GB",
+          "points": 20.76,
+          "path": "players/827.html"
+        },
+        {
+          "player_id": "9492",
+          "player_name": "Trey Palmer",
+          "position": "WR",
+          "nfl_team": null,
+          "points": 18.4,
+          "path": "players/9492.html"
+        },
+        {
+          "player_id": "7564",
+          "player_name": "Ja'Marr Chase",
+          "position": "WR",
+          "nfl_team": "CIN",
+          "points": 7.1,
+          "path": "players/7564.html"
+        },
+        {
+          "player_id": "10213",
+          "player_name": "Tre Tucker",
+          "position": "WR",
+          "nfl_team": "LV",
+          "points": 5.6,
+          "path": "players/10213.html"
+        },
+        {
+          "player_id": "6151",
+          "player_name": "Miles Sanders",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 4.2,
+          "path": "players/6151.html"
+        },
+        {
+          "player_id": "2325",
+          "player_name": "Nelson Agholor",
+          "position": "WR",
+          "nfl_team": null,
+          "points": 3.8,
+          "path": "players/2325.html"
+        },
+        {
+          "player_id": "2319",
+          "player_name": "DeVante Parker",
+          "position": "WR",
+          "nfl_team": null,
+          "points": 2.5,
+          "path": "players/2319.html"
+        },
+        {
+          "player_id": "7602",
+          "player_name": "Kylen Granson",
+          "position": "TE",
+          "nfl_team": "TEN",
+          "points": 2.3,
+          "path": "players/7602.html"
+        },
+        {
+          "player_id": "10863",
+          "player_name": "A.T. Perry",
+          "position": "WR",
+          "nfl_team": null,
+          "points": 1.5,
+          "path": "players/10863.html"
+        },
+        {
+          "player_id": "96",
+          "player_name": "Aaron Rodgers",
+          "position": "QB",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/96.html"
+        },
+        {
+          "player_id": "10210",
+          "player_name": "Cameron Latu",
+          "position": "TE",
+          "nfl_team": "NE",
+          "points": 0.0,
+          "path": "players/10210.html"
+        },
+        {
+          "player_id": "9486",
+          "player_name": "Dontayvion Wicks",
+          "position": "WR",
+          "nfl_team": "PHI",
+          "points": 0.0,
+          "path": "players/9486.html"
+        },
+        {
+          "player_id": "6799",
+          "player_name": "Grant Delpit",
+          "position": "DB",
+          "nfl_team": "CLE",
+          "points": 0.0,
+          "path": "players/6799.html"
+        },
+        {
+          "player_id": "3257",
+          "player_name": "Jacoby Brissett",
+          "position": "QB",
+          "nfl_team": "BAL",
+          "points": 0.0,
+          "path": "players/3257.html"
+        },
+        {
+          "player_id": "1837",
+          "player_name": "Jimmy Garoppolo",
+          "position": "QB",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/1837.html"
+        },
+        {
+          "player_id": "7606",
+          "player_name": "Kadarius Toney",
+          "position": "WR",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/7606.html"
+        },
+        {
+          "player_id": "9504",
+          "player_name": "Kayshon Boutte",
+          "position": "WR",
+          "nfl_team": "HOU",
+          "points": 0.0,
+          "path": "players/9504.html"
+        },
+        {
+          "player_id": "10216",
+          "player_name": "Kenny McIntosh",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/10216.html"
+        },
+        {
+          "player_id": "9494",
+          "player_name": "Marvin Mims Jr.",
+          "position": "WR",
+          "nfl_team": "DEN",
+          "points": 0.0,
+          "path": "players/9494.html"
+        },
+        {
+          "player_id": "5046",
+          "player_name": "Royce Freeman",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/5046.html"
+        },
+        {
+          "player_id": "11292",
+          "player_name": "Tommy DeVito",
+          "position": "QB",
+          "nfl_team": "NE",
+          "points": 0.0,
+          "path": "players/11292.html"
+        }
+      ],
+      "highest_a": [
+        {
+          "player_id": "10222",
+          "player_name": "Jayden Reed",
+          "position": "WR",
+          "nfl_team": "GB",
+          "points": 26.9,
+          "path": "players/10222.html"
+        }
+      ],
+      "highest_b": [
+        {
+          "player_id": "19",
+          "player_name": "Joe Flacco",
+          "position": "QB",
+          "nfl_team": "CIN",
+          "points": 25.66,
+          "path": "players/19.html"
+        }
+      ],
+      "split_a": {
+        "offense": 156.42,
+        "defense": 20.0,
+        "other": 0.0,
+        "method": "Sum of official starters_points grouped by official starter slot. QB/RB/WR/TE/FLEX/SUPER_FLEX count as offense; DL/LB/DB/IDP_FLEX as defensive (IDP)."
+      },
+      "split_b": {
+        "offense": 100.28,
+        "defense": 21.5,
+        "other": 0.0,
+        "method": "Sum of official starters_points grouped by official starter slot. QB/RB/WR/TE/FLEX/SUPER_FLEX count as offense; DL/LB/DB/IDP_FLEX as defensive (IDP)."
+      },
+      "starters_sum_a": 176.42,
+      "starters_sum_b": 121.78,
+      "starters_sum_mismatch_a": false,
+      "starters_sum_mismatch_b": false,
+      "optimal_a": {
+        "points": 192.36,
+        "missed_points": 15.94,
+        "lineup": [
+          {
+            "slot": "QB",
+            "player_id": "3163",
+            "player_name": "Jared Goff",
+            "position": "QB",
+            "points": 13.84,
+            "path": "players/3163.html"
+          },
+          {
+            "slot": "RB",
+            "player_id": "6813",
+            "player_name": "Jonathan Taylor",
+            "position": "RB",
+            "points": 17.4,
+            "path": "players/6813.html"
+          },
+          {
+            "slot": "RB",
+            "player_id": "7543",
+            "player_name": "Travis Etienne Jr.",
+            "position": "RB",
+            "points": 26.8,
+            "path": "players/7543.html"
+          },
+          {
+            "slot": "WR",
+            "player_id": "4037",
+            "player_name": "Chris Godwin Jr.",
+            "position": "WR",
+            "points": 18.1,
+            "path": "players/4037.html"
+          },
+          {
+            "slot": "WR",
+            "player_id": "10222",
+            "player_name": "Jayden Reed",
+            "position": "WR",
+            "points": 26.9,
+            "path": "players/10222.html"
+          },
+          {
+            "slot": "TE",
+            "player_id": "3271",
+            "player_name": "Tyler Higbee",
+            "position": "TE",
+            "points": 13.2,
+            "path": "players/3271.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_id": "9226",
+            "player_name": "De'Von Achane",
+            "position": "RB",
+            "points": 24.7,
+            "path": "players/9226.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_id": "10859",
+            "player_name": "Sam LaPorta",
+            "position": "TE",
+            "points": 16.4,
+            "path": "players/10859.html"
+          },
+          {
+            "slot": "SUPER_FLEX",
+            "player_id": "4127",
+            "player_name": "C.J. Beathard",
+            "position": "QB",
+            "points": 10.52,
+            "path": "players/4127.html"
+          },
+          {
+            "slot": "IDP_FLEX",
+            "player_id": "6056",
+            "player_name": "Dre Greenlaw",
+            "position": "LB",
+            "points": 8.0,
+            "path": "players/6056.html"
+          },
+          {
+            "slot": "DL",
+            "player_id": "2393",
+            "player_name": "Danielle Hunter",
+            "position": "DE",
+            "points": 2.0,
+            "path": "players/2393.html"
+          },
+          {
+            "slot": "LB",
+            "player_id": "7647",
+            "player_name": "Pete Werner",
+            "position": "LB",
+            "points": 9.0,
+            "path": "players/7647.html"
+          },
+          {
+            "slot": "DB",
+            "player_id": "10905",
+            "player_name": "Brian Branch",
+            "position": "DB",
+            "points": 5.5,
+            "path": "players/10905.html"
+          }
+        ],
+        "players_missing_eligibility": null,
+        "note": "Calculated by LOEF Lorekeeper. Highest-scoring assignment of this week's Sleeper matchup `players` list to official starter slots, using catalog fantasy_positions (and position as fallback). Weekly taxi and IR lists are not present on matchup files, so those players cannot be excluded week by week. Players with no position data are omitted from the pool."
+      },
+      "optimal_b": {
+        "points": 145.48,
+        "missed_points": 23.7,
+        "lineup": [
+          {
+            "slot": "QB",
+            "player_id": "7591",
+            "player_name": "Justin Fields",
+            "position": "QB",
+            "points": 25.22,
+            "path": "players/7591.html"
+          },
+          {
+            "slot": "RB",
+            "player_id": "4147",
+            "player_name": "Samaje Perine",
+            "position": "RB",
+            "points": 4.6,
+            "path": "players/4147.html"
+          },
+          {
+            "slot": "RB",
+            "player_id": "5967",
+            "player_name": "Tony Pollard",
+            "position": "RB",
+            "points": 5.9,
+            "path": "players/5967.html"
+          },
+          {
+            "slot": "WR",
+            "player_id": "9492",
+            "player_name": "Trey Palmer",
+            "position": "WR",
+            "points": 18.4,
+            "path": "players/9492.html"
+          },
+          {
+            "slot": "WR",
+            "player_id": "8126",
+            "player_name": "Wan'Dale Robinson",
+            "position": "WR",
+            "points": 19.9,
+            "path": "players/8126.html"
+          },
+          {
+            "slot": "TE",
+            "player_id": "1466",
+            "player_name": "Travis Kelce",
+            "position": "TE",
+            "points": 4.6,
+            "path": "players/1466.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_id": "5937",
+            "player_name": "Diontae Johnson",
+            "position": "WR",
+            "points": 12.6,
+            "path": "players/5937.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_id": "7564",
+            "player_name": "Ja'Marr Chase",
+            "position": "WR",
+            "points": 7.1,
+            "path": "players/7564.html"
+          },
+          {
+            "slot": "SUPER_FLEX",
+            "player_id": "19",
+            "player_name": "Joe Flacco",
+            "position": "QB",
+            "points": 25.66,
+            "path": "players/19.html"
+          },
+          {
+            "slot": "IDP_FLEX",
+            "player_id": "5580",
+            "player_name": "Frankie Luvu",
+            "position": "LB",
+            "points": 3.0,
+            "path": "players/5580.html"
+          },
+          {
+            "slot": "DL",
+            "player_id": "3973",
+            "player_name": "Myles Garrett",
+            "position": "DE",
+            "points": 5.5,
+            "path": "players/3973.html"
+          },
+          {
+            "slot": "LB",
+            "player_id": "6880",
+            "player_name": "Logan Wilson",
+            "position": "LB",
+            "points": 3.5,
+            "path": "players/6880.html"
+          },
+          {
+            "slot": "DB",
+            "player_id": "3233",
+            "player_name": "Kevin Byard III",
+            "position": "DB",
+            "points": 9.5,
+            "path": "players/3233.html"
+          }
+        ],
+        "players_missing_eligibility": null,
+        "note": "Calculated by LOEF Lorekeeper. Highest-scoring assignment of this week's Sleeper matchup `players` list to official starter slots, using catalog fantasy_positions (and position as fallback). Weekly taxi and IR lists are not present on matchup files, so those players cannot be excluded week by week. Players with no position data are omitted from the pool."
+      },
+      "h2h_entering": {
+        "season_regular": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0,
+          "games": 1,
+          "text": "1–0–0"
+        },
+        "season_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        },
+        "alltime_regular": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0,
+          "games": 1,
+          "text": "1–0–0"
+        },
+        "alltime_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        }
+      },
+      "nav": {
+        "season_prev": {
+          "path": "seasons/2023/week-16/roster-9-vs-roster-12.html",
+          "week": 16,
+          "label": "Week 16"
+        },
+        "season_next": {
+          "path": "seasons/2023/week-17/roster-2-vs-roster-6.html",
+          "week": 17,
+          "label": "Week 17"
+        },
+        "franchise": {
+          "1": {
+            "prev": {
+              "path": "seasons/2023/week-16/roster-1-vs-roster-6.html",
+              "week": 16
+            }
+          },
+          "10": {
+            "prev": {
+              "path": "seasons/2023/week-16/roster-2-vs-roster-10.html",
+              "week": 16
+            }
+          }
+        }
+      },
+      "h2h_entering_a": {
+        "season_regular": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0,
+          "games": 1,
+          "text": "1–0–0"
+        },
+        "season_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        },
+        "alltime_regular": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0,
+          "games": 1,
+          "text": "1–0–0"
+        },
+        "alltime_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        }
+      },
+      "h2h_entering_b": {
+        "season_regular": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 0,
+          "games": 1,
+          "text": "0–1–0"
+        },
+        "season_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        },
+        "alltime_regular": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 0,
+          "games": 1,
+          "text": "0–1–0"
+        },
+        "alltime_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        }
+      }
+    },
+    {
+      "season": "2023",
+      "week": 17,
+      "matchup_id": 4,
+      "kind": "playoff",
+      "scored": true,
+      "is_championship": false,
+      "path": "seasons/2023/week-17/roster-2-vs-roster-6.html",
+      "roster_a": 2,
+      "roster_b": 6,
+      "team_a": "First Take",
+      "team_b": "Blaze World",
+      "display_a": "Odog689",
+      "display_b": "KcBlaze7",
+      "points_a": 144.86,
+      "points_b": 173.12,
+      "winner": 6,
+      "margin": 28.26,
+      "combined": 317.98,
+      "slots": [
+        "QB",
+        "RB",
+        "RB",
+        "WR",
+        "WR",
+        "TE",
+        "FLEX",
+        "FLEX",
+        "SUPER_FLEX",
+        "IDP_FLEX",
+        "DL",
+        "LB",
+        "DB"
+      ],
+      "lineup_a": [
+        {
+          "slot": "QB",
+          "player_id": "421",
+          "player_name": "Matthew Stafford",
+          "position": "QB",
+          "nfl_team": "LAR",
+          "points": 15.58,
+          "empty": false,
+          "path": "players/421.html"
+        },
+        {
+          "slot": "RB",
+          "player_id": "8230",
+          "player_name": "Ty Chandler",
+          "position": "RB",
+          "nfl_team": "NO",
+          "points": 9.4,
+          "empty": false,
+          "path": "players/8230.html"
+        },
+        {
+          "slot": "RB",
+          "player_id": "8154",
+          "player_name": "Brian Robinson Jr.",
+          "position": "RB",
+          "nfl_team": "ATL",
+          "points": 11.6,
+          "empty": false,
+          "path": "players/8154.html"
+        },
+        {
+          "slot": "WR",
+          "player_id": "8146",
+          "player_name": "Garrett Wilson",
+          "position": "WR",
+          "nfl_team": "NYJ",
+          "points": 9.9,
+          "empty": false,
+          "path": "players/8146.html"
+        },
+        {
+          "slot": "WR",
+          "player_id": "7569",
+          "player_name": "Nico Collins",
+          "position": "WR",
+          "nfl_team": "HOU",
+          "points": 15.7,
+          "empty": false,
+          "path": "players/7569.html"
+        },
+        {
+          "slot": "TE",
+          "player_id": "8210",
+          "player_name": "Chig Okonkwo",
+          "position": "TE",
+          "nfl_team": "WAS",
+          "points": 6.4,
+          "empty": false,
+          "path": "players/8210.html"
+        },
+        {
+          "slot": "FLEX",
+          "player_id": "9493",
+          "player_name": "Puka Nacua",
+          "position": "WR",
+          "nfl_team": "LAR",
+          "points": 19.7,
+          "empty": false,
+          "path": "players/9493.html"
+        },
+        {
+          "slot": "FLEX",
+          "player_id": "6801",
+          "player_name": "Tee Higgins",
+          "position": "WR",
+          "nfl_team": "CIN",
+          "points": 2.9,
+          "empty": false,
+          "path": "players/6801.html"
+        },
+        {
+          "slot": "SUPER_FLEX",
+          "player_id": "5849",
+          "player_name": "Kyler Murray",
+          "position": "QB",
+          "nfl_team": "MIN",
+          "points": 24.68,
+          "empty": false,
+          "path": "players/5849.html"
+        },
+        {
+          "slot": "IDP_FLEX",
+          "player_id": "5960",
+          "player_name": "T.J. Edwards",
+          "position": "LB",
+          "nfl_team": "CHI",
+          "points": 5.5,
+          "empty": false,
+          "path": "players/5960.html"
+        },
+        {
+          "slot": "DL",
+          "player_id": "3172",
+          "player_name": "DeForest Buckner",
+          "position": "DT",
+          "nfl_team": "SF",
+          "points": 6.0,
+          "empty": false,
+          "path": "players/3172.html"
+        },
+        {
+          "slot": "LB",
+          "player_id": "4118",
+          "player_name": "Alex Anzalone",
+          "position": "LB",
+          "nfl_team": "TB",
+          "points": 7.0,
+          "empty": false,
+          "path": "players/4118.html"
+        },
+        {
+          "slot": "DB",
+          "player_id": "5017",
+          "player_name": "Jessie Bates III",
+          "position": "DB",
+          "nfl_team": "JAX",
+          "points": 10.5,
+          "empty": false,
+          "path": "players/5017.html"
+        }
+      ],
+      "lineup_b": [
+        {
+          "slot": "QB",
+          "player_id": "6136",
+          "player_name": "Jarrett Stidham",
+          "position": "QB",
+          "nfl_team": "DEN",
+          "points": 15.56,
+          "empty": false,
+          "path": "players/6136.html"
+        },
+        {
+          "slot": "RB",
+          "player_id": "8150",
+          "player_name": "Kyren Williams",
+          "position": "RB",
+          "nfl_team": "LAR",
+          "points": 30.1,
+          "empty": false,
+          "path": "players/8150.html"
+        },
+        {
+          "slot": "RB",
+          "player_id": "8228",
+          "player_name": "Jaylen Warren",
+          "position": "RB",
+          "nfl_team": "PIT",
+          "points": 19.8,
+          "empty": false,
+          "path": "players/8228.html"
+        },
+        {
+          "slot": "WR",
+          "player_id": "7525",
+          "player_name": "DeVonta Smith",
+          "position": "WR",
+          "nfl_team": "PHI",
+          "points": 6.0,
+          "empty": false,
+          "path": "players/7525.html"
+        },
+        {
+          "slot": "WR",
+          "player_id": "8137",
+          "player_name": "George Pickens",
+          "position": "WR",
+          "nfl_team": "DAL",
+          "points": 20.1,
+          "empty": false,
+          "path": "players/8137.html"
+        },
+        {
+          "slot": "TE",
+          "player_id": "5133",
+          "player_name": "Tyler Conklin",
+          "position": "TE",
+          "nfl_team": "DET",
+          "points": 9.5,
+          "empty": false,
+          "path": "players/5133.html"
+        },
+        {
+          "slot": "FLEX",
+          "player_id": "7528",
+          "player_name": "Najee Harris",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 24.2,
+          "empty": false,
+          "path": "players/7528.html"
+        },
+        {
+          "slot": "FLEX",
+          "player_id": "10235",
+          "player_name": "Roschon Johnson",
+          "position": "RB",
+          "nfl_team": "CHI",
+          "points": 14.9,
+          "empty": false,
+          "path": "players/10235.html"
+        },
+        {
+          "slot": "SUPER_FLEX",
+          "player_id": "4972",
+          "player_name": "Mason Rudolph",
+          "position": "QB",
+          "nfl_team": "PIT",
+          "points": 12.46,
+          "empty": false,
+          "path": "players/4972.html"
+        },
+        {
+          "slot": "IDP_FLEX",
+          "player_id": "2617",
+          "player_name": "Alex Singleton",
+          "position": "LB",
+          "nfl_team": "DEN",
+          "points": 9.0,
+          "empty": false,
+          "path": "players/2617.html"
+        },
+        {
+          "slot": "DL",
+          "player_id": "6120",
+          "player_name": "Christian Wilkins",
+          "position": "DT",
+          "nfl_team": null,
+          "points": 1.5,
+          "empty": false,
+          "path": "players/6120.html"
+        },
+        {
+          "slot": "LB",
+          "player_id": "4960",
+          "player_name": "Roquan Smith",
+          "position": "LB",
+          "nfl_team": "BAL",
+          "points": 9.0,
+          "empty": false,
+          "path": "players/4960.html"
+        },
+        {
+          "slot": "DB",
+          "player_id": "7816",
+          "player_name": "Jason Pinnock",
+          "position": "CB",
+          "nfl_team": "GB",
+          "points": 1.0,
+          "empty": false,
+          "path": "players/7816.html"
+        }
+      ],
+      "bench_a": [
+        {
+          "player_id": "8132",
+          "player_name": "Tyler Allgeier",
+          "position": "RB",
+          "nfl_team": "ARI",
+          "points": 16.8,
+          "path": "players/8132.html"
+        },
+        {
+          "player_id": "10232",
+          "player_name": "Michael Wilson",
+          "position": "WR",
+          "nfl_team": "ARI",
+          "points": 15.5,
+          "path": "players/10232.html"
+        },
+        {
+          "player_id": "10236",
+          "player_name": "Dalton Kincaid",
+          "position": "TE",
+          "nfl_team": "BUF",
+          "points": 13.7,
+          "path": "players/10236.html"
+        },
+        {
+          "player_id": "8112",
+          "player_name": "Drake London",
+          "position": "WR",
+          "nfl_team": "ATL",
+          "points": 11.6,
+          "path": "players/8112.html"
+        },
+        {
+          "player_id": "8148",
+          "player_name": "Jameson Williams",
+          "position": "WR",
+          "nfl_team": "DET",
+          "points": 10.5,
+          "path": "players/8148.html"
+        },
+        {
+          "player_id": "8174",
+          "player_name": "Kevin Harris",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 9.9,
+          "path": "players/8174.html"
+        },
+        {
+          "player_id": "9488",
+          "player_name": "Jaxon Smith-Njigba",
+          "position": "WR",
+          "nfl_team": "SEA",
+          "points": 8.2,
+          "path": "players/9488.html"
+        },
+        {
+          "player_id": "10927",
+          "player_name": "Jordan Battle",
+          "position": "DB",
+          "nfl_team": "CIN",
+          "points": 7.0,
+          "path": "players/10927.html"
+        },
+        {
+          "player_id": "5284",
+          "player_name": "Jeff Wilson",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 6.4,
+          "path": "players/5284.html"
+        },
+        {
+          "player_id": "5987",
+          "player_name": "Alexander Mattison",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 5.0,
+          "path": "players/5987.html"
+        },
+        {
+          "player_id": "8153",
+          "player_name": "Isaiah Spiller",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 2.9,
+          "path": "players/8153.html"
+        },
+        {
+          "player_id": "11199",
+          "player_name": "Emari Demercado",
+          "position": "RB",
+          "nfl_team": "HOU",
+          "points": 1.9,
+          "path": "players/11199.html"
+        },
+        {
+          "player_id": "11370",
+          "player_name": "Chris Brooks",
+          "position": "RB",
+          "nfl_team": "GB",
+          "points": 1.2,
+          "path": "players/11370.html"
+        },
+        {
+          "player_id": "8116",
+          "player_name": "Pierre Strong Jr.",
+          "position": "RB",
+          "nfl_team": "GB",
+          "points": 0.9,
+          "path": "players/8116.html"
+        },
+        {
+          "player_id": "9231",
+          "player_name": "Jaren Hall",
+          "position": "QB",
+          "nfl_team": null,
+          "points": 0.08,
+          "path": "players/9231.html"
+        },
+        {
+          "player_id": "10219",
+          "player_name": "Chris Rodriguez Jr.",
+          "position": "RB",
+          "nfl_team": "JAX",
+          "points": 0.0,
+          "path": "players/10219.html"
+        },
+        {
+          "player_id": "5870",
+          "player_name": "Daniel Jones",
+          "position": "QB",
+          "nfl_team": "ATL",
+          "points": 0.0,
+          "path": "players/5870.html"
+        },
+        {
+          "player_id": "9220",
+          "player_name": "Evan Hull",
+          "position": "RB",
+          "nfl_team": "ARI",
+          "points": 0.0,
+          "path": "players/9220.html"
+        },
+        {
+          "player_id": "8172",
+          "player_name": "Greg Dulcich",
+          "position": "TE",
+          "nfl_team": "MIA",
+          "points": 0.0,
+          "path": "players/8172.html"
+        },
+        {
+          "player_id": "9757",
+          "player_name": "Kendre Miller",
+          "position": "RB",
+          "nfl_team": "DAL",
+          "points": 0.0,
+          "path": "players/9757.html"
+        },
+        {
+          "player_id": "7021",
+          "player_name": "Rico Dowdle",
+          "position": "RB",
+          "nfl_team": "PIT",
+          "points": 0.0,
+          "path": "players/7021.html"
+        },
+        {
+          "player_id": "10889",
+          "player_name": "Tyree Wilson",
+          "position": "LB",
+          "nfl_team": "NO",
+          "points": 0.0,
+          "path": "players/10889.html"
+        },
+        {
+          "player_id": "8122",
+          "player_name": "Zonovan Knight",
+          "position": "RB",
+          "nfl_team": "ARI",
+          "points": 0.0,
+          "path": "players/8122.html"
+        }
+      ],
+      "bench_b": [
+        {
+          "player_id": "10866",
+          "player_name": "Aidan O'Connell",
+          "position": "QB",
+          "nfl_team": "LV",
+          "points": 20.26,
+          "path": "players/10866.html"
+        },
+        {
+          "player_id": "8157",
+          "player_name": "Bailey Zappe",
+          "position": "QB",
+          "nfl_team": null,
+          "points": 16.06,
+          "path": "players/8157.html"
+        },
+        {
+          "player_id": "8134",
+          "player_name": "Khalil Shakir",
+          "position": "WR",
+          "nfl_team": "BUF",
+          "points": 8.9,
+          "path": "players/8134.html"
+        },
+        {
+          "player_id": "8111",
+          "player_name": "Cade Otton",
+          "position": "TE",
+          "nfl_team": "TB",
+          "points": 4.0,
+          "path": "players/8111.html"
+        },
+        {
+          "player_id": "7117",
+          "player_name": "L'Jarius Sneed",
+          "position": "CB",
+          "nfl_team": "KC",
+          "points": 3.5,
+          "path": "players/7117.html"
+        },
+        {
+          "player_id": "8135",
+          "player_name": "Treylon Burks",
+          "position": "WR",
+          "nfl_team": "WAS",
+          "points": 3.1,
+          "path": "players/8135.html"
+        },
+        {
+          "player_id": "3161",
+          "player_name": "Carson Wentz",
+          "position": "QB",
+          "nfl_team": "MIN",
+          "points": 0.0,
+          "path": "players/3161.html"
+        },
+        {
+          "player_id": "8167",
+          "player_name": "Christian Watson",
+          "position": "WR",
+          "nfl_team": "GB",
+          "points": 0.0,
+          "path": "players/8167.html"
+        },
+        {
+          "player_id": "6694",
+          "player_name": "D'Ernest Johnson",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/6694.html"
+        },
+        {
+          "player_id": "10870",
+          "player_name": "Deneric Prince",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/10870.html"
+        },
+        {
+          "player_id": "8123",
+          "player_name": "Hassan Haskins",
+          "position": "RB",
+          "nfl_team": "CLE",
+          "points": 0.0,
+          "path": "players/8123.html"
+        },
+        {
+          "player_id": "5955",
+          "player_name": "Hunter Renfrow",
+          "position": "WR",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/5955.html"
+        },
+        {
+          "player_id": "7889",
+          "player_name": "Jerry Jacobs",
+          "position": "CB",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/7889.html"
+        },
+        {
+          "player_id": "3969",
+          "player_name": "Leonard Fournette",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/3969.html"
+        },
+        {
+          "player_id": "9481",
+          "player_name": "Luke Musgrave",
+          "position": "TE",
+          "nfl_team": "GB",
+          "points": 0.0,
+          "path": "players/9481.html"
+        },
+        {
+          "player_id": "9482",
+          "player_name": "Michael Mayer",
+          "position": "TE",
+          "nfl_team": "LV",
+          "points": 0.0,
+          "path": "players/9482.html"
+        },
+        {
+          "player_id": "4068",
+          "player_name": "Mike Williams",
+          "position": "WR",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/4068.html"
+        },
+        {
+          "player_id": "8168",
+          "player_name": "Skyy Moore",
+          "position": "WR",
+          "nfl_team": "GB",
+          "points": 0.0,
+          "path": "players/8168.html"
+        },
+        {
+          "player_id": "9502",
+          "player_name": "Tank Dell",
+          "position": "WR",
+          "nfl_team": "HOU",
+          "points": 0.0,
+          "path": "players/9502.html"
+        },
+        {
+          "player_id": "7523",
+          "player_name": "Trevor Lawrence",
+          "position": "QB",
+          "nfl_team": "JAX",
+          "points": 0.0,
+          "path": "players/7523.html"
+        }
+      ],
+      "highest_a": [
+        {
+          "player_id": "5849",
+          "player_name": "Kyler Murray",
+          "position": "QB",
+          "nfl_team": "MIN",
+          "points": 24.68,
+          "path": "players/5849.html"
+        }
+      ],
+      "highest_b": [
+        {
+          "player_id": "8150",
+          "player_name": "Kyren Williams",
+          "position": "RB",
+          "nfl_team": "LAR",
+          "points": 30.1,
+          "path": "players/8150.html"
+        }
+      ],
+      "split_a": {
+        "offense": 115.86,
+        "defense": 29.0,
+        "other": 0.0,
+        "method": "Sum of official starters_points grouped by official starter slot. QB/RB/WR/TE/FLEX/SUPER_FLEX count as offense; DL/LB/DB/IDP_FLEX as defensive (IDP)."
+      },
+      "split_b": {
+        "offense": 152.62,
+        "defense": 20.5,
+        "other": 0.0,
+        "method": "Sum of official starters_points grouped by official starter slot. QB/RB/WR/TE/FLEX/SUPER_FLEX count as offense; DL/LB/DB/IDP_FLEX as defensive (IDP)."
+      },
+      "starters_sum_a": 144.86,
+      "starters_sum_b": 173.12,
+      "starters_sum_mismatch_a": false,
+      "starters_sum_mismatch_b": false,
+      "optimal_a": {
+        "points": 175.36,
+        "missed_points": 30.5,
+        "lineup": [
+          {
+            "slot": "QB",
+            "player_id": "5849",
+            "player_name": "Kyler Murray",
+            "position": "QB",
+            "points": 24.68,
+            "path": "players/5849.html"
+          },
+          {
+            "slot": "RB",
+            "player_id": "8132",
+            "player_name": "Tyler Allgeier",
+            "position": "RB",
+            "points": 16.8,
+            "path": "players/8132.html"
+          },
+          {
+            "slot": "RB",
+            "player_id": "8154",
+            "player_name": "Brian Robinson Jr.",
+            "position": "RB",
+            "points": 11.6,
+            "path": "players/8154.html"
+          },
+          {
+            "slot": "WR",
+            "player_id": "8112",
+            "player_name": "Drake London",
+            "position": "WR",
+            "points": 11.6,
+            "path": "players/8112.html"
+          },
+          {
+            "slot": "WR",
+            "player_id": "9493",
+            "player_name": "Puka Nacua",
+            "position": "WR",
+            "points": 19.7,
+            "path": "players/9493.html"
+          },
+          {
+            "slot": "TE",
+            "player_id": "10236",
+            "player_name": "Dalton Kincaid",
+            "position": "TE",
+            "points": 13.7,
+            "path": "players/10236.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_id": "7569",
+            "player_name": "Nico Collins",
+            "position": "WR",
+            "points": 15.7,
+            "path": "players/7569.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_id": "10232",
+            "player_name": "Michael Wilson",
+            "position": "WR",
+            "points": 15.5,
+            "path": "players/10232.html"
+          },
+          {
+            "slot": "SUPER_FLEX",
+            "player_id": "421",
+            "player_name": "Matthew Stafford",
+            "position": "QB",
+            "points": 15.58,
+            "path": "players/421.html"
+          },
+          {
+            "slot": "IDP_FLEX",
+            "player_id": "5017",
+            "player_name": "Jessie Bates III",
+            "position": "DB",
+            "points": 10.5,
+            "path": "players/5017.html"
+          },
+          {
+            "slot": "DL",
+            "player_id": "3172",
+            "player_name": "DeForest Buckner",
+            "position": "DT",
+            "points": 6.0,
+            "path": "players/3172.html"
+          },
+          {
+            "slot": "LB",
+            "player_id": "4118",
+            "player_name": "Alex Anzalone",
+            "position": "LB",
+            "points": 7.0,
+            "path": "players/4118.html"
+          },
+          {
+            "slot": "DB",
+            "player_id": "10927",
+            "player_name": "Jordan Battle",
+            "position": "DB",
+            "points": 7.0,
+            "path": "players/10927.html"
+          }
+        ],
+        "players_missing_eligibility": null,
+        "note": "Calculated by LOEF Lorekeeper. Highest-scoring assignment of this week's Sleeper matchup `players` list to official starter slots, using catalog fantasy_positions (and position as fallback). Weekly taxi and IR lists are not present on matchup files, so those players cannot be excluded week by week. Players with no position data are omitted from the pool."
+      },
+      "optimal_b": {
+        "points": 186.82,
+        "missed_points": 13.7,
+        "lineup": [
+          {
+            "slot": "QB",
+            "player_id": "10866",
+            "player_name": "Aidan O'Connell",
+            "position": "QB",
+            "points": 20.26,
+            "path": "players/10866.html"
+          },
+          {
+            "slot": "RB",
+            "player_id": "10235",
+            "player_name": "Roschon Johnson",
+            "position": "RB",
+            "points": 14.9,
+            "path": "players/10235.html"
+          },
+          {
+            "slot": "RB",
+            "player_id": "7528",
+            "player_name": "Najee Harris",
+            "position": "RB",
+            "points": 24.2,
+            "path": "players/7528.html"
+          },
+          {
+            "slot": "WR",
+            "player_id": "8137",
+            "player_name": "George Pickens",
+            "position": "WR",
+            "points": 20.1,
+            "path": "players/8137.html"
+          },
+          {
+            "slot": "WR",
+            "player_id": "8134",
+            "player_name": "Khalil Shakir",
+            "position": "WR",
+            "points": 8.9,
+            "path": "players/8134.html"
+          },
+          {
+            "slot": "TE",
+            "player_id": "5133",
+            "player_name": "Tyler Conklin",
+            "position": "TE",
+            "points": 9.5,
+            "path": "players/5133.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_id": "8228",
+            "player_name": "Jaylen Warren",
+            "position": "RB",
+            "points": 19.8,
+            "path": "players/8228.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_id": "8150",
+            "player_name": "Kyren Williams",
+            "position": "RB",
+            "points": 30.1,
+            "path": "players/8150.html"
+          },
+          {
+            "slot": "SUPER_FLEX",
+            "player_id": "8157",
+            "player_name": "Bailey Zappe",
+            "position": "QB",
+            "points": 16.06,
+            "path": "players/8157.html"
+          },
+          {
+            "slot": "IDP_FLEX",
+            "player_id": "4960",
+            "player_name": "Roquan Smith",
+            "position": "LB",
+            "points": 9.0,
+            "path": "players/4960.html"
+          },
+          {
+            "slot": "DL",
+            "player_id": "6120",
+            "player_name": "Christian Wilkins",
+            "position": "DT",
+            "points": 1.5,
+            "path": "players/6120.html"
+          },
+          {
+            "slot": "LB",
+            "player_id": "2617",
+            "player_name": "Alex Singleton",
+            "position": "LB",
+            "points": 9.0,
+            "path": "players/2617.html"
+          },
+          {
+            "slot": "DB",
+            "player_id": "7117",
+            "player_name": "L'Jarius Sneed",
+            "position": "CB",
+            "points": 3.5,
+            "path": "players/7117.html"
+          }
+        ],
+        "players_missing_eligibility": null,
+        "note": "Calculated by LOEF Lorekeeper. Highest-scoring assignment of this week's Sleeper matchup `players` list to official starter slots, using catalog fantasy_positions (and position as fallback). Weekly taxi and IR lists are not present on matchup files, so those players cannot be excluded week by week. Players with no position data are omitted from the pool."
+      },
+      "h2h_entering": {
+        "season_regular": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0,
+          "games": 1,
+          "text": "1–0–0"
+        },
+        "season_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        },
+        "alltime_regular": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0,
+          "games": 1,
+          "text": "1–0–0"
+        },
+        "alltime_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        }
+      },
+      "nav": {
+        "season_prev": {
+          "path": "seasons/2023/week-17/roster-1-vs-roster-10.html",
+          "week": 17,
+          "label": "Week 17"
+        },
+        "season_next": {
+          "path": "seasons/2023/week-17/roster-5-vs-roster-12.html",
+          "week": 17,
+          "label": "Week 17"
+        },
+        "franchise": {
+          "2": {
+            "prev": {
+              "path": "seasons/2023/week-16/roster-2-vs-roster-10.html",
+              "week": 16
+            }
+          },
+          "6": {
+            "prev": {
+              "path": "seasons/2023/week-16/roster-1-vs-roster-6.html",
+              "week": 16
+            }
+          }
+        }
+      },
+      "h2h_entering_a": {
+        "season_regular": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0,
+          "games": 1,
+          "text": "1–0–0"
+        },
+        "season_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        },
+        "alltime_regular": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0,
+          "games": 1,
+          "text": "1–0–0"
+        },
+        "alltime_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        }
+      },
+      "h2h_entering_b": {
+        "season_regular": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 0,
+          "games": 1,
+          "text": "0–1–0"
+        },
+        "season_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        },
+        "alltime_regular": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 0,
+          "games": 1,
+          "text": "0–1–0"
+        },
+        "alltime_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        }
+      }
+    },
+    {
+      "season": "2023",
+      "week": 17,
+      "matchup_id": 1,
+      "kind": "playoff",
+      "scored": true,
+      "is_championship": true,
+      "path": "seasons/2023/week-17/roster-5-vs-roster-12.html",
+      "roster_a": 5,
+      "roster_b": 12,
+      "team_a": "Cinderella",
+      "team_b": "WatsOn Whacks Off",
+      "display_a": "OwenK15",
+      "display_b": "hillzi420",
+      "points_a": 128.64,
+      "points_b": 209.92,
+      "winner": 12,
+      "margin": 81.28,
+      "combined": 338.56,
+      "slots": [
+        "QB",
+        "RB",
+        "RB",
+        "WR",
+        "WR",
+        "TE",
+        "FLEX",
+        "FLEX",
+        "SUPER_FLEX",
+        "IDP_FLEX",
+        "DL",
+        "LB",
+        "DB"
+      ],
+      "lineup_a": [
+        {
+          "slot": "QB",
+          "player_id": "2549",
+          "player_name": "Trevor Siemian",
+          "position": "QB",
+          "nfl_team": null,
+          "points": 14.74,
+          "empty": false,
+          "path": "players/2549.html"
+        },
+        {
+          "slot": "RB",
+          "player_id": "4034",
+          "player_name": "Christian McCaffrey",
+          "position": "RB",
+          "nfl_team": "SF",
+          "points": 13.1,
+          "empty": false,
+          "path": "players/4034.html"
+        },
+        {
+          "slot": "RB",
+          "player_id": "8195",
+          "player_name": "Ronnie Rivers",
+          "position": "RB",
+          "nfl_team": "LAR",
+          "points": 1.4,
+          "empty": false,
+          "path": "players/8195.html"
+        },
+        {
+          "slot": "WR",
+          "player_id": "6786",
+          "player_name": "CeeDee Lamb",
+          "position": "WR",
+          "nfl_team": "DAL",
+          "points": 42.2,
+          "empty": false,
+          "path": "players/6786.html"
+        },
+        {
+          "slot": "WR",
+          "player_id": "8676",
+          "player_name": "Rashid Shaheed",
+          "position": "WR",
+          "nfl_team": "SEA",
+          "points": 3.4,
+          "empty": false,
+          "path": "players/8676.html"
+        },
+        {
+          "slot": "TE",
+          "player_id": "9484",
+          "player_name": "Tucker Kraft",
+          "position": "TE",
+          "nfl_team": "GB",
+          "points": 10.8,
+          "empty": false,
+          "path": "players/9484.html"
+        },
+        {
+          "slot": "FLEX",
+          "player_id": "10229",
+          "player_name": "Rashee Rice",
+          "position": "WR",
+          "nfl_team": "KC",
+          "points": 18.7,
+          "empty": false,
+          "path": "players/10229.html"
+        },
+        {
+          "slot": "FLEX",
+          "player_id": "8119",
+          "player_name": "Jahan Dotson",
+          "position": "WR",
+          "nfl_team": "ATL",
+          "points": 0.0,
+          "empty": false,
+          "path": "players/8119.html"
+        },
+        {
+          "slot": "SUPER_FLEX",
+          "player_id": "4951",
+          "player_name": "DJ Chark",
+          "position": "WR",
+          "nfl_team": null,
+          "points": 3.3,
+          "empty": false,
+          "path": "players/4951.html"
+        },
+        {
+          "slot": "IDP_FLEX",
+          "player_id": "8476",
+          "player_name": "DaRon Bland",
+          "position": "DB",
+          "nfl_team": "DAL",
+          "points": 4.0,
+          "empty": false,
+          "path": "players/8476.html"
+        },
+        {
+          "slot": "DL",
+          "player_id": "7765",
+          "player_name": "Jonathon Cooper",
+          "position": "DL",
+          "nfl_team": "DEN",
+          "points": 3.5,
+          "empty": false,
+          "path": "players/7765.html"
+        },
+        {
+          "slot": "LB",
+          "player_id": "1192",
+          "player_name": "Lavonte David",
+          "position": "LB",
+          "nfl_team": null,
+          "points": 8.0,
+          "empty": false,
+          "path": "players/1192.html"
+        },
+        {
+          "slot": "DB",
+          "player_id": "6888",
+          "player_name": "Antoine Winfield Jr.",
+          "position": "DB",
+          "nfl_team": "TB",
+          "points": 5.5,
+          "empty": false,
+          "path": "players/6888.html"
+        }
+      ],
+      "lineup_b": [
+        {
+          "slot": "QB",
+          "player_id": "4881",
+          "player_name": "Lamar Jackson",
+          "position": "QB",
+          "nfl_team": "BAL",
+          "points": 37.34,
+          "empty": false,
+          "path": "players/4881.html"
+        },
+        {
+          "slot": "RB",
+          "player_id": "4866",
+          "player_name": "Saquon Barkley",
+          "position": "RB",
+          "nfl_team": "PHI",
+          "points": 8.8,
+          "empty": false,
+          "path": "players/4866.html"
+        },
+        {
+          "slot": "RB",
+          "player_id": "4018",
+          "player_name": "Joe Mixon",
+          "position": "RB",
+          "nfl_team": "SEA",
+          "points": 18.7,
+          "empty": false,
+          "path": "players/4018.html"
+        },
+        {
+          "slot": "WR",
+          "player_id": "2133",
+          "player_name": "Davante Adams",
+          "position": "WR",
+          "nfl_team": "LAR",
+          "points": 37.6,
+          "empty": false,
+          "path": "players/2133.html"
+        },
+        {
+          "slot": "WR",
+          "player_id": "5927",
+          "player_name": "Terry McLaurin",
+          "position": "WR",
+          "nfl_team": "WAS",
+          "points": 18.1,
+          "empty": false,
+          "path": "players/5927.html"
+        },
+        {
+          "slot": "TE",
+          "player_id": "4066",
+          "player_name": "Evan Engram",
+          "position": "TE",
+          "nfl_team": "DEN",
+          "points": 12.0,
+          "empty": false,
+          "path": "players/4066.html"
+        },
+        {
+          "slot": "FLEX",
+          "player_id": "8138",
+          "player_name": "James Cook III",
+          "position": "RB",
+          "nfl_team": "BUF",
+          "points": 5.4,
+          "empty": false,
+          "path": "players/8138.html"
+        },
+        {
+          "slot": "FLEX",
+          "player_id": "7608",
+          "player_name": "Khalil Herbert",
+          "position": "RB",
+          "nfl_team": "ATL",
+          "points": 20.9,
+          "empty": false,
+          "path": "players/7608.html"
+        },
+        {
+          "slot": "SUPER_FLEX",
+          "player_id": "6111",
+          "player_name": "Jake Browning",
+          "position": "QB",
+          "nfl_team": "LAC",
+          "points": 21.08,
+          "empty": false,
+          "path": "players/6111.html"
+        },
+        {
+          "slot": "IDP_FLEX",
+          "player_id": "5346",
+          "player_name": "Zaire Franklin",
+          "position": "LB",
+          "nfl_team": "GB",
+          "points": 9.5,
+          "empty": false,
+          "path": "players/5346.html"
+        },
+        {
+          "slot": "DL",
+          "player_id": "4967",
+          "player_name": "Bradley Chubb",
+          "position": "LB",
+          "nfl_team": "BUF",
+          "points": 4.5,
+          "empty": false,
+          "path": "players/4967.html"
+        },
+        {
+          "slot": "LB",
+          "player_id": "1233",
+          "player_name": "Bobby Wagner",
+          "position": "LB",
+          "nfl_team": "DET",
+          "points": 9.5,
+          "empty": false,
+          "path": "players/1233.html"
+        },
+        {
+          "slot": "DB",
+          "player_id": "6901",
+          "player_name": "Joshua Metellus",
+          "position": "DB",
+          "nfl_team": "MIN",
+          "points": 6.5,
+          "empty": false,
+          "path": "players/6901.html"
+        }
+      ],
+      "bench_a": [
+        {
+          "player_id": "7596",
+          "player_name": "Elijah Moore",
+          "position": "WR",
+          "nfl_team": "PHI",
+          "points": 17.1,
+          "path": "players/7596.html"
+        },
+        {
+          "player_id": "7561",
+          "player_name": "Elijah Mitchell",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 14.0,
+          "path": "players/7561.html"
+        },
+        {
+          "player_id": "2505",
+          "player_name": "Darren Waller",
+          "position": "TE",
+          "nfl_team": "CAR",
+          "points": 10.1,
+          "path": "players/2505.html"
+        },
+        {
+          "player_id": "2320",
+          "player_name": "Melvin Gordon",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 7.0,
+          "path": "players/2320.html"
+        },
+        {
+          "player_id": "7593",
+          "player_name": "Trey Sermon",
+          "position": "RB",
+          "nfl_team": "ATL",
+          "points": 6.1,
+          "path": "players/7593.html"
+        },
+        {
+          "player_id": "6963",
+          "player_name": "Patrick Taylor",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 3.0,
+          "path": "players/6963.html"
+        },
+        {
+          "player_id": "10218",
+          "player_name": "Xavier Hutchinson",
+          "position": "WR",
+          "nfl_team": "HOU",
+          "points": 2.8,
+          "path": "players/10218.html"
+        },
+        {
+          "player_id": "10444",
+          "player_name": "Cedric Tillman",
+          "position": "WR",
+          "nfl_team": "NO",
+          "points": 1.8,
+          "path": "players/10444.html"
+        },
+        {
+          "player_id": "8408",
+          "player_name": "Jordan Mason",
+          "position": "RB",
+          "nfl_team": "MIN",
+          "points": 0.3,
+          "path": "players/8408.html"
+        },
+        {
+          "player_id": "8176",
+          "player_name": "Danny Gray",
+          "position": "WR",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/8176.html"
+        },
+        {
+          "player_id": "7090",
+          "player_name": "Darnell Mooney",
+          "position": "WR",
+          "nfl_team": "NYG",
+          "points": 0.0,
+          "path": "players/7090.html"
+        },
+        {
+          "player_id": "5906",
+          "player_name": "Dawson Knox",
+          "position": "TE",
+          "nfl_team": "BUF",
+          "points": 0.0,
+          "path": "players/5906.html"
+        },
+        {
+          "player_id": "11435",
+          "player_name": "Emanuel Wilson",
+          "position": "RB",
+          "nfl_team": "SEA",
+          "points": 0.0,
+          "path": "players/11435.html"
+        },
+        {
+          "player_id": "9511",
+          "player_name": "Keaton Mitchell",
+          "position": "RB",
+          "nfl_team": "LAC",
+          "points": 0.0,
+          "path": "players/9511.html"
+        },
+        {
+          "player_id": "9495",
+          "player_name": "Rakim Jarrett",
+          "position": "WR",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/9495.html"
+        },
+        {
+          "player_id": "7611",
+          "player_name": "Rhamondre Stevenson",
+          "position": "RB",
+          "nfl_team": "NE",
+          "points": 0.0,
+          "path": "players/7611.html"
+        },
+        {
+          "player_id": "1234",
+          "player_name": "Russell Wilson",
+          "position": "QB",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/1234.html"
+        },
+        {
+          "player_id": "7610",
+          "player_name": "Trey Lance",
+          "position": "QB",
+          "nfl_team": "LAC",
+          "points": 0.0,
+          "path": "players/7610.html"
+        },
+        {
+          "player_id": "7538",
+          "player_name": "Zach Wilson",
+          "position": "QB",
+          "nfl_team": "NO",
+          "points": 0.0,
+          "path": "players/7538.html"
+        },
+        {
+          "player_id": "9483",
+          "player_name": "Zack Kuntz",
+          "position": "TE",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/9483.html"
+        },
+        {
+          "player_id": "4080",
+          "player_name": "Zay Jones",
+          "position": "WR",
+          "nfl_team": "ARI",
+          "points": 0.0,
+          "path": "players/4080.html"
+        },
+        {
+          "player_id": "4943",
+          "player_name": "Sam Darnold",
+          "position": "QB",
+          "nfl_team": "SEA",
+          "points": -0.2,
+          "path": "players/4943.html"
+        },
+        {
+          "player_id": "5089",
+          "player_name": "Mike White",
+          "position": "QB",
+          "nfl_team": null,
+          "points": -2.0,
+          "path": "players/5089.html"
+        }
+      ],
+      "bench_b": [
+        {
+          "player_id": "4149",
+          "player_name": "Jamaal Williams",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 11.1,
+          "path": "players/4149.html"
+        },
+        {
+          "player_id": "8162",
+          "player_name": "Sam Howell",
+          "position": "QB",
+          "nfl_team": "DAL",
+          "points": 9.66,
+          "path": "players/8162.html"
+        },
+        {
+          "player_id": "4464",
+          "player_name": "Nick Mullens",
+          "position": "QB",
+          "nfl_team": "SEA",
+          "points": 9.12,
+          "path": "players/4464.html"
+        },
+        {
+          "player_id": "4098",
+          "player_name": "Kareem Hunt",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 9.1,
+          "path": "players/4098.html"
+        },
+        {
+          "player_id": "7083",
+          "player_name": "Tyler Huntley",
+          "position": "QB",
+          "nfl_team": "BAL",
+          "points": 4.66,
+          "path": "players/7083.html"
+        },
+        {
+          "player_id": "8207",
+          "player_name": "Tyler Goodson",
+          "position": "RB",
+          "nfl_team": "DAL",
+          "points": 0.3,
+          "path": "players/8207.html"
+        },
+        {
+          "player_id": "7794",
+          "player_name": "Chris Evans",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/7794.html"
+        },
+        {
+          "player_id": "1535",
+          "player_name": "Cordarrelle Patterson",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/1535.html"
+        },
+        {
+          "player_id": "9512",
+          "player_name": "DeWayne McBride",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/9512.html"
+        },
+        {
+          "player_id": "4017",
+          "player_name": "Deshaun Watson",
+          "position": "QB",
+          "nfl_team": "CLE",
+          "points": 0.0,
+          "path": "players/4017.html"
+        },
+        {
+          "player_id": "7529",
+          "player_name": "Gary Brightwell",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/7529.html"
+        },
+        {
+          "player_id": "3214",
+          "player_name": "Hunter Henry",
+          "position": "TE",
+          "nfl_team": "NE",
+          "points": 0.0,
+          "path": "players/3214.html"
+        },
+        {
+          "player_id": "7066",
+          "player_name": "K.J. Osborn",
+          "position": "WR",
+          "nfl_team": "TEN",
+          "points": 0.0,
+          "path": "players/7066.html"
+        },
+        {
+          "player_id": "1479",
+          "player_name": "Keenan Allen",
+          "position": "WR",
+          "nfl_team": "SF",
+          "points": 0.0,
+          "path": "players/1479.html"
+        },
+        {
+          "player_id": "10860",
+          "player_name": "Malik Cunningham",
+          "position": "WR",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/10860.html"
+        },
+        {
+          "player_id": "4455",
+          "player_name": "Matt Breida",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/4455.html"
+        },
+        {
+          "player_id": "3199",
+          "player_name": "Michael Thomas",
+          "position": "WR",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/3199.html"
+        },
+        {
+          "player_id": "9222",
+          "player_name": "Zach Evans",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/9222.html"
+        },
+        {
+          "player_id": "6845",
+          "player_name": "Zack Moss",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/6845.html"
+        }
+      ],
+      "highest_a": [
+        {
+          "player_id": "6786",
+          "player_name": "CeeDee Lamb",
+          "position": "WR",
+          "nfl_team": "DAL",
+          "points": 42.2,
+          "path": "players/6786.html"
+        }
+      ],
+      "highest_b": [
+        {
+          "player_id": "2133",
+          "player_name": "Davante Adams",
+          "position": "WR",
+          "nfl_team": "LAR",
+          "points": 37.6,
+          "path": "players/2133.html"
+        }
+      ],
+      "split_a": {
+        "offense": 107.64,
+        "defense": 21.0,
+        "other": 0.0,
+        "method": "Sum of official starters_points grouped by official starter slot. QB/RB/WR/TE/FLEX/SUPER_FLEX count as offense; DL/LB/DB/IDP_FLEX as defensive (IDP)."
+      },
+      "split_b": {
+        "offense": 179.92,
+        "defense": 30.0,
+        "other": 0.0,
+        "method": "Sum of official starters_points grouped by official starter slot. QB/RB/WR/TE/FLEX/SUPER_FLEX count as offense; DL/LB/DB/IDP_FLEX as defensive (IDP)."
+      },
+      "starters_sum_a": 128.64,
+      "starters_sum_b": 209.92,
+      "starters_sum_mismatch_a": false,
+      "starters_sum_mismatch_b": false,
+      "optimal_a": {
+        "points": 168.74,
+        "missed_points": 40.1,
+        "lineup": [
+          {
+            "slot": "QB",
+            "player_id": "2549",
+            "player_name": "Trevor Siemian",
+            "position": "QB",
+            "points": 14.74,
+            "path": "players/2549.html"
+          },
+          {
+            "slot": "RB",
+            "player_id": "4034",
+            "player_name": "Christian McCaffrey",
+            "position": "RB",
+            "points": 13.1,
+            "path": "players/4034.html"
+          },
+          {
+            "slot": "RB",
+            "player_id": "7561",
+            "player_name": "Elijah Mitchell",
+            "position": "RB",
+            "points": 14.0,
+            "path": "players/7561.html"
+          },
+          {
+            "slot": "WR",
+            "player_id": "10229",
+            "player_name": "Rashee Rice",
+            "position": "WR",
+            "points": 18.7,
+            "path": "players/10229.html"
+          },
+          {
+            "slot": "WR",
+            "player_id": "7596",
+            "player_name": "Elijah Moore",
+            "position": "WR",
+            "points": 17.1,
+            "path": "players/7596.html"
+          },
+          {
+            "slot": "TE",
+            "player_id": "2505",
+            "player_name": "Darren Waller",
+            "position": "TE",
+            "points": 10.1,
+            "path": "players/2505.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_id": "9484",
+            "player_name": "Tucker Kraft",
+            "position": "TE",
+            "points": 10.8,
+            "path": "players/9484.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_id": "2320",
+            "player_name": "Melvin Gordon",
+            "position": "RB",
+            "points": 7.0,
+            "path": "players/2320.html"
+          },
+          {
+            "slot": "SUPER_FLEX",
+            "player_id": "6786",
+            "player_name": "CeeDee Lamb",
+            "position": "WR",
+            "points": 42.2,
+            "path": "players/6786.html"
+          },
+          {
+            "slot": "IDP_FLEX",
+            "player_id": "6888",
+            "player_name": "Antoine Winfield Jr.",
+            "position": "DB",
+            "points": 5.5,
+            "path": "players/6888.html"
+          },
+          {
+            "slot": "DL",
+            "player_id": "7765",
+            "player_name": "Jonathon Cooper",
+            "position": "DL",
+            "points": 3.5,
+            "path": "players/7765.html"
+          },
+          {
+            "slot": "LB",
+            "player_id": "1192",
+            "player_name": "Lavonte David",
+            "position": "LB",
+            "points": 8.0,
+            "path": "players/1192.html"
+          },
+          {
+            "slot": "DB",
+            "player_id": "8476",
+            "player_name": "DaRon Bland",
+            "position": "DB",
+            "points": 4.0,
+            "path": "players/8476.html"
+          }
+        ],
+        "players_missing_eligibility": null,
+        "note": "Calculated by LOEF Lorekeeper. Highest-scoring assignment of this week's Sleeper matchup `players` list to official starter slots, using catalog fantasy_positions (and position as fallback). Weekly taxi and IR lists are not present on matchup files, so those players cannot be excluded week by week. Players with no position data are omitted from the pool."
+      },
+      "optimal_b": {
+        "points": 215.92,
+        "missed_points": 6.0,
+        "lineup": [
+          {
+            "slot": "QB",
+            "player_id": "4881",
+            "player_name": "Lamar Jackson",
+            "position": "QB",
+            "points": 37.34,
+            "path": "players/4881.html"
+          },
+          {
+            "slot": "RB",
+            "player_id": "4018",
+            "player_name": "Joe Mixon",
+            "position": "RB",
+            "points": 18.7,
+            "path": "players/4018.html"
+          },
+          {
+            "slot": "RB",
+            "player_id": "4098",
+            "player_name": "Kareem Hunt",
+            "position": "RB",
+            "points": 9.1,
+            "path": "players/4098.html"
+          },
+          {
+            "slot": "WR",
+            "player_id": "2133",
+            "player_name": "Davante Adams",
+            "position": "WR",
+            "points": 37.6,
+            "path": "players/2133.html"
+          },
+          {
+            "slot": "WR",
+            "player_id": "5927",
+            "player_name": "Terry McLaurin",
+            "position": "WR",
+            "points": 18.1,
+            "path": "players/5927.html"
+          },
+          {
+            "slot": "TE",
+            "player_id": "4066",
+            "player_name": "Evan Engram",
+            "position": "TE",
+            "points": 12.0,
+            "path": "players/4066.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_id": "4149",
+            "player_name": "Jamaal Williams",
+            "position": "RB",
+            "points": 11.1,
+            "path": "players/4149.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_id": "7608",
+            "player_name": "Khalil Herbert",
+            "position": "RB",
+            "points": 20.9,
+            "path": "players/7608.html"
+          },
+          {
+            "slot": "SUPER_FLEX",
+            "player_id": "6111",
+            "player_name": "Jake Browning",
+            "position": "QB",
+            "points": 21.08,
+            "path": "players/6111.html"
+          },
+          {
+            "slot": "IDP_FLEX",
+            "player_id": "1233",
+            "player_name": "Bobby Wagner",
+            "position": "LB",
+            "points": 9.5,
+            "path": "players/1233.html"
+          },
+          {
+            "slot": "DL",
+            "player_id": "4967",
+            "player_name": "Bradley Chubb",
+            "position": "LB",
+            "points": 4.5,
+            "path": "players/4967.html"
+          },
+          {
+            "slot": "LB",
+            "player_id": "5346",
+            "player_name": "Zaire Franklin",
+            "position": "LB",
+            "points": 9.5,
+            "path": "players/5346.html"
+          },
+          {
+            "slot": "DB",
+            "player_id": "6901",
+            "player_name": "Joshua Metellus",
+            "position": "DB",
+            "points": 6.5,
+            "path": "players/6901.html"
+          }
+        ],
+        "players_missing_eligibility": null,
+        "note": "Calculated by LOEF Lorekeeper. Highest-scoring assignment of this week's Sleeper matchup `players` list to official starter slots, using catalog fantasy_positions (and position as fallback). Weekly taxi and IR lists are not present on matchup files, so those players cannot be excluded week by week. Players with no position data are omitted from the pool."
+      },
+      "h2h_entering": {
+        "season_regular": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 0,
+          "games": 1,
+          "text": "0–1–0"
+        },
+        "season_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        },
+        "alltime_regular": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 0,
+          "games": 1,
+          "text": "0–1–0"
+        },
+        "alltime_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        }
+      },
+      "nav": {
+        "season_prev": {
+          "path": "seasons/2023/week-17/roster-2-vs-roster-6.html",
+          "week": 17,
+          "label": "Week 17"
+        },
+        "season_next": {
+          "path": "seasons/2023/week-17/roster-7-vs-roster-9.html",
+          "week": 17,
+          "label": "Week 17"
+        },
+        "franchise": {
+          "5": {
+            "prev": {
+              "path": "seasons/2023/week-16/roster-5-vs-roster-7.html",
+              "week": 16
+            }
+          },
+          "12": {
+            "prev": {
+              "path": "seasons/2023/week-16/roster-9-vs-roster-12.html",
+              "week": 16
+            }
+          }
+        }
+      },
+      "h2h_entering_a": {
+        "season_regular": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 0,
+          "games": 1,
+          "text": "0–1–0"
+        },
+        "season_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        },
+        "alltime_regular": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 0,
+          "games": 1,
+          "text": "0–1–0"
+        },
+        "alltime_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        }
+      },
+      "h2h_entering_b": {
+        "season_regular": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0,
+          "games": 1,
+          "text": "1–0–0"
+        },
+        "season_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        },
+        "alltime_regular": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0,
+          "games": 1,
+          "text": "1–0–0"
+        },
+        "alltime_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        }
+      }
+    },
+    {
+      "season": "2023",
+      "week": 17,
+      "matchup_id": 2,
+      "kind": "playoff",
+      "scored": true,
+      "is_championship": false,
+      "path": "seasons/2023/week-17/roster-7-vs-roster-9.html",
+      "roster_a": 7,
+      "roster_b": 9,
+      "team_a": "Joe Buck Yourself",
+      "team_b": "No Chubb Intended",
+      "display_a": "Karnak",
+      "display_b": "BallzDeepnTDs",
+      "points_a": 161.62,
+      "points_b": 148.64,
+      "winner": 7,
+      "margin": 12.98,
+      "combined": 310.26,
+      "slots": [
+        "QB",
+        "RB",
+        "RB",
+        "WR",
+        "WR",
+        "TE",
+        "FLEX",
+        "FLEX",
+        "SUPER_FLEX",
+        "IDP_FLEX",
+        "DL",
+        "LB",
+        "DB"
+      ],
+      "lineup_a": [
+        {
+          "slot": "QB",
+          "player_id": "9758",
+          "player_name": "C.J. Stroud",
+          "position": "QB",
+          "nfl_team": "HOU",
+          "points": 12.92,
+          "empty": false,
+          "path": "players/9758.html"
+        },
+        {
+          "slot": "RB",
+          "player_id": "8143",
+          "player_name": "Jerome Ford",
+          "position": "RB",
+          "nfl_team": "ARI",
+          "points": 27.1,
+          "empty": false,
+          "path": "players/8143.html"
+        },
+        {
+          "slot": "RB",
+          "player_id": "8151",
+          "player_name": "Kenneth Walker III",
+          "position": "RB",
+          "nfl_team": "KC",
+          "points": 16.5,
+          "empty": false,
+          "path": "players/8151.html"
+        },
+        {
+          "slot": "WR",
+          "player_id": "5859",
+          "player_name": "A.J. Brown",
+          "position": "WR",
+          "nfl_team": "NE",
+          "points": 9.3,
+          "empty": false,
+          "path": "players/5859.html"
+        },
+        {
+          "slot": "WR",
+          "player_id": "6803",
+          "player_name": "Brandon Aiyuk",
+          "position": "WR",
+          "nfl_team": "WAS",
+          "points": 24.4,
+          "empty": false,
+          "path": "players/6803.html"
+        },
+        {
+          "slot": "TE",
+          "player_id": "8131",
+          "player_name": "Isaiah Likely",
+          "position": "TE",
+          "nfl_team": "NYG",
+          "points": 18.2,
+          "empty": false,
+          "path": "players/8131.html"
+        },
+        {
+          "slot": "FLEX",
+          "player_id": "2216",
+          "player_name": "Mike Evans",
+          "position": "WR",
+          "nfl_team": "SF",
+          "points": 10.0,
+          "empty": false,
+          "path": "players/2216.html"
+        },
+        {
+          "slot": "FLEX",
+          "player_id": "1689",
+          "player_name": "Adam Thielen",
+          "position": "WR",
+          "nfl_team": null,
+          "points": 9.8,
+          "empty": false,
+          "path": "players/1689.html"
+        },
+        {
+          "slot": "SUPER_FLEX",
+          "player_id": "6185",
+          "player_name": "Easton Stick",
+          "position": "QB",
+          "nfl_team": "TB",
+          "points": 11.9,
+          "empty": false,
+          "path": "players/6185.html"
+        },
+        {
+          "slot": "IDP_FLEX",
+          "player_id": "8329",
+          "player_name": "Devin Lloyd",
+          "position": "LB",
+          "nfl_team": "CAR",
+          "points": 4.5,
+          "empty": false,
+          "path": "players/8329.html"
+        },
+        {
+          "slot": "DL",
+          "player_id": "6124",
+          "player_name": "Montez Sweat",
+          "position": "DE",
+          "nfl_team": "CHI",
+          "points": 0.5,
+          "empty": false,
+          "path": "players/6124.html"
+        },
+        {
+          "slot": "LB",
+          "player_id": "5944",
+          "player_name": "Bobby Okereke",
+          "position": "LB",
+          "nfl_team": "CAR",
+          "points": 9.0,
+          "empty": false,
+          "path": "players/5944.html"
+        },
+        {
+          "slot": "DB",
+          "player_id": "7715",
+          "player_name": "Cam Bynum",
+          "position": "DB",
+          "nfl_team": "IND",
+          "points": 7.5,
+          "empty": false,
+          "path": "players/7715.html"
+        }
+      ],
+      "lineup_b": [
+        {
+          "slot": "QB",
+          "player_id": "6904",
+          "player_name": "Jalen Hurts",
+          "position": "QB",
+          "nfl_team": "PHI",
+          "points": 20.18,
+          "empty": false,
+          "path": "players/6904.html"
+        },
+        {
+          "slot": "RB",
+          "player_id": "6790",
+          "player_name": "D'Andre Swift",
+          "position": "RB",
+          "nfl_team": "CHI",
+          "points": 7.6,
+          "empty": false,
+          "path": "players/6790.html"
+        },
+        {
+          "slot": "RB",
+          "player_id": "6130",
+          "player_name": "Devin Singletary",
+          "position": "RB",
+          "nfl_team": "NYG",
+          "points": 11.6,
+          "empty": false,
+          "path": "players/6130.html"
+        },
+        {
+          "slot": "WR",
+          "player_id": "9997",
+          "player_name": "Zay Flowers",
+          "position": "WR",
+          "nfl_team": "BAL",
+          "points": 20.6,
+          "empty": false,
+          "path": "players/9997.html"
+        },
+        {
+          "slot": "WR",
+          "player_id": "6943",
+          "player_name": "Gabe Davis",
+          "position": "WR",
+          "nfl_team": null,
+          "points": 4.1,
+          "empty": false,
+          "path": "players/6943.html"
+        },
+        {
+          "slot": "TE",
+          "player_id": "7600",
+          "player_name": "Pat Freiermuth",
+          "position": "TE",
+          "nfl_team": "PIT",
+          "points": 7.4,
+          "empty": false,
+          "path": "players/7600.html"
+        },
+        {
+          "slot": "FLEX",
+          "player_id": "3321",
+          "player_name": "Tyreek Hill",
+          "position": "WR",
+          "nfl_team": null,
+          "points": 14.6,
+          "empty": false,
+          "path": "players/3321.html"
+        },
+        {
+          "slot": "FLEX",
+          "player_id": "5248",
+          "player_name": "Gus Edwards",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 11.8,
+          "empty": false,
+          "path": "players/5248.html"
+        },
+        {
+          "slot": "SUPER_FLEX",
+          "player_id": "6011",
+          "player_name": "Gardner Minshew II",
+          "position": "QB",
+          "nfl_team": "ARI",
+          "points": 15.26,
+          "empty": false,
+          "path": "players/6011.html"
+        },
+        {
+          "slot": "IDP_FLEX",
+          "player_id": "7672",
+          "player_name": "Ernest Jones IV",
+          "position": "LB",
+          "nfl_team": "SEA",
+          "points": 10.5,
+          "empty": false,
+          "path": "players/7672.html"
+        },
+        {
+          "slot": "DL",
+          "player_id": "5991",
+          "player_name": "Maxx Crosby",
+          "position": "DE",
+          "nfl_team": "LV",
+          "points": 5.5,
+          "empty": false,
+          "path": "players/5991.html"
+        },
+        {
+          "slot": "LB",
+          "player_id": "5332",
+          "player_name": "Foyesade Oluokun",
+          "position": "LB",
+          "nfl_team": "JAX",
+          "points": 5.5,
+          "empty": false,
+          "path": "players/5332.html"
+        },
+        {
+          "slot": "DB",
+          "player_id": "4971",
+          "player_name": "Derwin James Jr.",
+          "position": "DB",
+          "nfl_team": "LAC",
+          "points": 14.0,
+          "empty": false,
+          "path": "players/4971.html"
+        }
+      ],
+      "bench_a": [
+        {
+          "player_id": "4983",
+          "player_name": "DJ Moore",
+          "position": "WR",
+          "nfl_team": "BUF",
+          "points": 30.9,
+          "path": "players/4983.html"
+        },
+        {
+          "player_id": "8142",
+          "player_name": "Alec Pierce",
+          "position": "WR",
+          "nfl_team": "IND",
+          "points": 13.8,
+          "path": "players/8142.html"
+        },
+        {
+          "player_id": "4381",
+          "player_name": "Taysom Hill",
+          "position": "TE",
+          "nfl_team": null,
+          "points": 11.54,
+          "path": "players/4381.html"
+        },
+        {
+          "player_id": "9753",
+          "player_name": "Zach Charbonnet",
+          "position": "RB",
+          "nfl_team": "SEA",
+          "points": 9.1,
+          "path": "players/9753.html"
+        },
+        {
+          "player_id": "7588",
+          "player_name": "Javonte Williams",
+          "position": "RB",
+          "nfl_team": "DAL",
+          "points": 8.8,
+          "path": "players/7588.html"
+        },
+        {
+          "player_id": "8121",
+          "player_name": "Romeo Doubs",
+          "position": "WR",
+          "nfl_team": "NE",
+          "points": 5.8,
+          "path": "players/8121.html"
+        },
+        {
+          "player_id": "6945",
+          "player_name": "Antonio Gibson",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 5.6,
+          "path": "players/6945.html"
+        },
+        {
+          "player_id": "7666",
+          "player_name": "Jevón Holland",
+          "position": "DB",
+          "nfl_team": "NYG",
+          "points": 4.0,
+          "path": "players/7666.html"
+        },
+        {
+          "player_id": "10983",
+          "player_name": "Sean Clifford",
+          "position": "QB",
+          "nfl_team": "CIN",
+          "points": 1.28,
+          "path": "players/10983.html"
+        },
+        {
+          "player_id": "6144",
+          "player_name": "Trayveon Williams",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 0.2,
+          "path": "players/6144.html"
+        },
+        {
+          "player_id": "10226",
+          "player_name": "Andrei Iosivas",
+          "position": "WR",
+          "nfl_team": "CIN",
+          "points": 0.0,
+          "path": "players/10226.html"
+        },
+        {
+          "player_id": "1737",
+          "player_name": "Case Keenum",
+          "position": "QB",
+          "nfl_team": "CHI",
+          "points": 0.0,
+          "path": "players/1737.html"
+        },
+        {
+          "player_id": "4111",
+          "player_name": "D'Onta Foreman",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/4111.html"
+        },
+        {
+          "player_id": "7585",
+          "player_name": "Davis Mills",
+          "position": "QB",
+          "nfl_team": "HOU",
+          "points": 0.0,
+          "path": "players/7585.html"
+        },
+        {
+          "player_id": "9998",
+          "player_name": "Hendon Hooker",
+          "position": "QB",
+          "nfl_team": "TEN",
+          "points": 0.0,
+          "path": "players/9998.html"
+        },
+        {
+          "player_id": "6949",
+          "player_name": "Jordyn Brooks",
+          "position": "LB",
+          "nfl_team": "MIA",
+          "points": 0.0,
+          "path": "players/6949.html"
+        },
+        {
+          "player_id": "6797",
+          "player_name": "Justin Herbert",
+          "position": "QB",
+          "nfl_team": "LAC",
+          "points": 0.0,
+          "path": "players/6797.html"
+        },
+        {
+          "player_id": "1476",
+          "player_name": "Latavius Murray",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/1476.html"
+        },
+        {
+          "player_id": "10871",
+          "player_name": "Luke Schoonmaker",
+          "position": "TE",
+          "nfl_team": "DAL",
+          "points": 0.0,
+          "path": "players/10871.html"
+        },
+        {
+          "player_id": "5012",
+          "player_name": "Mark Andrews",
+          "position": "TE",
+          "nfl_team": "BAL",
+          "points": 0.0,
+          "path": "players/5012.html"
+        },
+        {
+          "player_id": "9506",
+          "player_name": "Sean Tucker",
+          "position": "RB",
+          "nfl_team": "TB",
+          "points": 0.0,
+          "path": "players/9506.html"
+        },
+        {
+          "player_id": "9999",
+          "player_name": "Will Levis",
+          "position": "QB",
+          "nfl_team": "NYJ",
+          "points": -1.36,
+          "path": "players/9999.html"
+        }
+      ],
+      "bench_b": [
+        {
+          "player_id": "5995",
+          "player_name": "Justice Hill",
+          "position": "RB",
+          "nfl_team": "BAL",
+          "points": 23.2,
+          "path": "players/5995.html"
+        },
+        {
+          "player_id": "8311",
+          "player_name": "Terrel Bernard",
+          "position": "LB",
+          "nfl_team": "BUF",
+          "points": 14.5,
+          "path": "players/8311.html"
+        },
+        {
+          "player_id": "7607",
+          "player_name": "Michael Carter",
+          "position": "RB",
+          "nfl_team": "TEN",
+          "points": 13.7,
+          "path": "players/7607.html"
+        },
+        {
+          "player_id": "10892",
+          "player_name": "Will Anderson Jr.",
+          "position": "DL",
+          "nfl_team": "HOU",
+          "points": 7.0,
+          "path": "players/10892.html"
+        },
+        {
+          "player_id": "5409",
+          "player_name": "Tanner Hudson",
+          "position": "TE",
+          "nfl_team": "CIN",
+          "points": 6.8,
+          "path": "players/5409.html"
+        },
+        {
+          "player_id": "1049",
+          "player_name": "Ryan Tannehill",
+          "position": "QB",
+          "nfl_team": null,
+          "points": 6.72,
+          "path": "players/1049.html"
+        },
+        {
+          "player_id": "10888",
+          "player_name": "Jalen Carter",
+          "position": "DL",
+          "nfl_team": "PHI",
+          "points": 3.5,
+          "path": "players/10888.html"
+        },
+        {
+          "player_id": "8129",
+          "player_name": "Dameon Pierce",
+          "position": "RB",
+          "nfl_team": "CHI",
+          "points": 3.1,
+          "path": "players/8129.html"
+        },
+        {
+          "player_id": "6828",
+          "player_name": "A.J. Dillon",
+          "position": "RB",
+          "nfl_team": "PHI",
+          "points": 2.7,
+          "path": "players/6828.html"
+        },
+        {
+          "player_id": "829",
+          "player_name": "Andy Dalton",
+          "position": "QB",
+          "nfl_team": "ATL",
+          "points": 0.0,
+          "path": "players/829.html"
+        },
+        {
+          "player_id": "4574",
+          "player_name": "Cooper Rush",
+          "position": "QB",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/4574.html"
+        },
+        {
+          "player_id": "5045",
+          "player_name": "Courtland Sutton",
+          "position": "WR",
+          "nfl_team": "DEN",
+          "points": 0.0,
+          "path": "players/5045.html"
+        },
+        {
+          "player_id": "2306",
+          "player_name": "Jameis Winston",
+          "position": "QB",
+          "nfl_team": "NYG",
+          "points": 0.0,
+          "path": "players/2306.html"
+        },
+        {
+          "player_id": "2161",
+          "player_name": "Jerick McKinnon",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/2161.html"
+        },
+        {
+          "player_id": "4144",
+          "player_name": "Jonnu Smith",
+          "position": "TE",
+          "nfl_team": "GB",
+          "points": 0.0,
+          "path": "players/4144.html"
+        },
+        {
+          "player_id": "9489",
+          "player_name": "Justin Shorter",
+          "position": "WR",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/9489.html"
+        },
+        {
+          "player_id": "1166",
+          "player_name": "Kirk Cousins",
+          "position": "QB",
+          "nfl_team": "MIN",
+          "points": 0.0,
+          "path": "players/1166.html"
+        },
+        {
+          "player_id": "2307",
+          "player_name": "Marcus Mariota",
+          "position": "QB",
+          "nfl_team": "WAS",
+          "points": 0.0,
+          "path": "players/2307.html"
+        },
+        {
+          "player_id": "5848",
+          "player_name": "Marquise Brown",
+          "position": "WR",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/5848.html"
+        },
+        {
+          "player_id": "4988",
+          "player_name": "Nick Chubb",
+          "position": "RB",
+          "nfl_team": null,
+          "points": 0.0,
+          "path": "players/4988.html"
+        },
+        {
+          "player_id": "7811",
+          "player_name": "Talanoa Hufanga",
+          "position": "DB",
+          "nfl_team": "DEN",
+          "points": 0.0,
+          "path": "players/7811.html"
+        }
+      ],
+      "highest_a": [
+        {
+          "player_id": "4983",
+          "player_name": "DJ Moore",
+          "position": "WR",
+          "nfl_team": "BUF",
+          "points": 30.9,
+          "path": "players/4983.html"
+        }
+      ],
+      "highest_b": [
+        {
+          "player_id": "5995",
+          "player_name": "Justice Hill",
+          "position": "RB",
+          "nfl_team": "BAL",
+          "points": 23.2,
+          "path": "players/5995.html"
+        }
+      ],
+      "split_a": {
+        "offense": 140.12,
+        "defense": 21.5,
+        "other": 0.0,
+        "method": "Sum of official starters_points grouped by official starter slot. QB/RB/WR/TE/FLEX/SUPER_FLEX count as offense; DL/LB/DB/IDP_FLEX as defensive (IDP)."
+      },
+      "split_b": {
+        "offense": 113.14,
+        "defense": 35.5,
+        "other": 0.0,
+        "method": "Sum of official starters_points grouped by official starter slot. QB/RB/WR/TE/FLEX/SUPER_FLEX count as offense; DL/LB/DB/IDP_FLEX as defensive (IDP)."
+      },
+      "starters_sum_a": 161.62,
+      "starters_sum_b": 148.64,
+      "starters_sum_mismatch_a": false,
+      "starters_sum_mismatch_b": false,
+      "optimal_a": {
+        "points": 188.76,
+        "missed_points": 27.14,
+        "lineup": [
+          {
+            "slot": "QB",
+            "player_id": "9758",
+            "player_name": "C.J. Stroud",
+            "position": "QB",
+            "points": 12.92,
+            "path": "players/9758.html"
+          },
+          {
+            "slot": "RB",
+            "player_id": "8151",
+            "player_name": "Kenneth Walker III",
+            "position": "RB",
+            "points": 16.5,
+            "path": "players/8151.html"
+          },
+          {
+            "slot": "RB",
+            "player_id": "8143",
+            "player_name": "Jerome Ford",
+            "position": "RB",
+            "points": 27.1,
+            "path": "players/8143.html"
+          },
+          {
+            "slot": "WR",
+            "player_id": "6803",
+            "player_name": "Brandon Aiyuk",
+            "position": "WR",
+            "points": 24.4,
+            "path": "players/6803.html"
+          },
+          {
+            "slot": "WR",
+            "player_id": "4983",
+            "player_name": "DJ Moore",
+            "position": "WR",
+            "points": 30.9,
+            "path": "players/4983.html"
+          },
+          {
+            "slot": "TE",
+            "player_id": "4381",
+            "player_name": "Taysom Hill",
+            "position": "TE",
+            "points": 11.54,
+            "path": "players/4381.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_id": "8142",
+            "player_name": "Alec Pierce",
+            "position": "WR",
+            "points": 13.8,
+            "path": "players/8142.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_id": "8131",
+            "player_name": "Isaiah Likely",
+            "position": "TE",
+            "points": 18.2,
+            "path": "players/8131.html"
+          },
+          {
+            "slot": "SUPER_FLEX",
+            "player_id": "6185",
+            "player_name": "Easton Stick",
+            "position": "QB",
+            "points": 11.9,
+            "path": "players/6185.html"
+          },
+          {
+            "slot": "IDP_FLEX",
+            "player_id": "5944",
+            "player_name": "Bobby Okereke",
+            "position": "LB",
+            "points": 9.0,
+            "path": "players/5944.html"
+          },
+          {
+            "slot": "DL",
+            "player_id": "6124",
+            "player_name": "Montez Sweat",
+            "position": "DE",
+            "points": 0.5,
+            "path": "players/6124.html"
+          },
+          {
+            "slot": "LB",
+            "player_id": "8329",
+            "player_name": "Devin Lloyd",
+            "position": "LB",
+            "points": 4.5,
+            "path": "players/8329.html"
+          },
+          {
+            "slot": "DB",
+            "player_id": "7715",
+            "player_name": "Cam Bynum",
+            "position": "DB",
+            "points": 7.5,
+            "path": "players/7715.html"
+          }
+        ],
+        "players_missing_eligibility": null,
+        "note": "Calculated by LOEF Lorekeeper. Highest-scoring assignment of this week's Sleeper matchup `players` list to official starter slots, using catalog fantasy_positions (and position as fallback). Weekly taxi and IR lists are not present on matchup files, so those players cannot be excluded week by week. Players with no position data are omitted from the pool."
+      },
+      "optimal_b": {
+        "points": 184.34,
+        "missed_points": 35.7,
+        "lineup": [
+          {
+            "slot": "QB",
+            "player_id": "6011",
+            "player_name": "Gardner Minshew II",
+            "position": "QB",
+            "points": 15.26,
+            "path": "players/6011.html"
+          },
+          {
+            "slot": "RB",
+            "player_id": "5248",
+            "player_name": "Gus Edwards",
+            "position": "RB",
+            "points": 11.8,
+            "path": "players/5248.html"
+          },
+          {
+            "slot": "RB",
+            "player_id": "7607",
+            "player_name": "Michael Carter",
+            "position": "RB",
+            "points": 13.7,
+            "path": "players/7607.html"
+          },
+          {
+            "slot": "WR",
+            "player_id": "9997",
+            "player_name": "Zay Flowers",
+            "position": "WR",
+            "points": 20.6,
+            "path": "players/9997.html"
+          },
+          {
+            "slot": "WR",
+            "player_id": "3321",
+            "player_name": "Tyreek Hill",
+            "position": "WR",
+            "points": 14.6,
+            "path": "players/3321.html"
+          },
+          {
+            "slot": "TE",
+            "player_id": "7600",
+            "player_name": "Pat Freiermuth",
+            "position": "TE",
+            "points": 7.4,
+            "path": "players/7600.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_id": "6130",
+            "player_name": "Devin Singletary",
+            "position": "RB",
+            "points": 11.6,
+            "path": "players/6130.html"
+          },
+          {
+            "slot": "FLEX",
+            "player_id": "5995",
+            "player_name": "Justice Hill",
+            "position": "RB",
+            "points": 23.2,
+            "path": "players/5995.html"
+          },
+          {
+            "slot": "SUPER_FLEX",
+            "player_id": "6904",
+            "player_name": "Jalen Hurts",
+            "position": "QB",
+            "points": 20.18,
+            "path": "players/6904.html"
+          },
+          {
+            "slot": "IDP_FLEX",
+            "player_id": "8311",
+            "player_name": "Terrel Bernard",
+            "position": "LB",
+            "points": 14.5,
+            "path": "players/8311.html"
+          },
+          {
+            "slot": "DL",
+            "player_id": "10892",
+            "player_name": "Will Anderson Jr.",
+            "position": "DL",
+            "points": 7.0,
+            "path": "players/10892.html"
+          },
+          {
+            "slot": "LB",
+            "player_id": "7672",
+            "player_name": "Ernest Jones IV",
+            "position": "LB",
+            "points": 10.5,
+            "path": "players/7672.html"
+          },
+          {
+            "slot": "DB",
+            "player_id": "4971",
+            "player_name": "Derwin James Jr.",
+            "position": "DB",
+            "points": 14.0,
+            "path": "players/4971.html"
+          }
+        ],
+        "players_missing_eligibility": null,
+        "note": "Calculated by LOEF Lorekeeper. Highest-scoring assignment of this week's Sleeper matchup `players` list to official starter slots, using catalog fantasy_positions (and position as fallback). Weekly taxi and IR lists are not present on matchup files, so those players cannot be excluded week by week. Players with no position data are omitted from the pool."
+      },
+      "h2h_entering": {
+        "season_regular": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 0,
+          "games": 1,
+          "text": "0–1–0"
+        },
+        "season_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        },
+        "alltime_regular": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 0,
+          "games": 1,
+          "text": "0–1–0"
+        },
+        "alltime_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        }
+      },
+      "nav": {
+        "season_prev": {
+          "path": "seasons/2023/week-17/roster-5-vs-roster-12.html",
+          "week": 17,
+          "label": "Week 17"
+        },
+        "franchise": {
+          "9": {
+            "prev": {
+              "path": "seasons/2023/week-16/roster-9-vs-roster-12.html",
+              "week": 16
+            }
+          },
+          "7": {
+            "prev": {
+              "path": "seasons/2023/week-16/roster-5-vs-roster-7.html",
+              "week": 16
+            }
+          }
+        }
+      },
+      "h2h_entering_a": {
+        "season_regular": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 0,
+          "games": 1,
+          "text": "0–1–0"
+        },
+        "season_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        },
+        "alltime_regular": {
+          "wins": 0,
+          "losses": 1,
+          "ties": 0,
+          "games": 1,
+          "text": "0–1–0"
+        },
+        "alltime_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        }
+      },
+      "h2h_entering_b": {
+        "season_regular": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0,
+          "games": 1,
+          "text": "1–0–0"
+        },
+        "season_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        },
+        "alltime_regular": {
+          "wins": 1,
+          "losses": 0,
+          "ties": 0,
+          "games": 1,
+          "text": "1–0–0"
+        },
+        "alltime_playoff": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 0,
+          "games": 0,
+          "text": "0–0–0"
+        }
+      }
+    }
+  ]
+}

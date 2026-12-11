@@ -1,0 +1,80 @@
+# Approved image files (rc2). Any other image in the repository or built site fails scripts/repo_guard.py.
+# LOEF crest and variants (owner-approved league branding)
+assets/brand/apple-touch-icon.png
+assets/brand/favicon.ico
+assets/brand/leof-crest-128.png
+assets/brand/leof-crest-16.png
+assets/brand/leof-crest-180.png
+assets/brand/leof-crest-192.png
+assets/brand/leof-crest-256.png
+assets/brand/leof-crest-256.webp
+assets/brand/leof-crest-32.png
+assets/brand/leof-crest-48.png
+assets/brand/leof-crest-512.png
+assets/brand/leof-crest-512.webp
+assets/brand/leof-crest-64.png
+assets/brand/leof-crest-800.png
+assets/brand/leof-crest-800.webp
+assets/brand/leof-crest.png
+assets/brand/leof-vs-shield.svg
+assets/brand/og-share.png
+assets/brand/og-share.webp
+# Franchise logos: manager-uploaded Sleeper team logos (owner-approved; see docs/IMAGE-RIGHTS.md)
+assets/franchises/1/logo-128.png
+assets/franchises/1/logo.png
+assets/franchises/1/logo.webp
+assets/franchises/10/logo-128.png
+assets/franchises/10/logo.png
+assets/franchises/10/logo.webp
+assets/franchises/11/logo-128.png
+assets/franchises/11/logo.png
+assets/franchises/11/logo.webp
+assets/franchises/12/logo-128.png
+assets/franchises/12/logo.png
+assets/franchises/12/logo.webp
+assets/franchises/2/logo-128.png
+assets/franchises/2/logo.png
+assets/franchises/2/logo.webp
+assets/franchises/3/logo-128.png
+assets/franchises/3/logo.png
+assets/franchises/3/logo.webp
+assets/franchises/4/logo-128.png
+assets/franchises/4/logo.png
+assets/franchises/4/logo.webp
+assets/franchises/5/logo-128.png
+assets/franchises/5/logo.png
+assets/franchises/5/logo.webp
+assets/franchises/6/logo-128.png
+assets/franchises/6/logo.png
+assets/franchises/6/logo.webp
+assets/franchises/7/logo-128.png
+assets/franchises/7/logo.png
+assets/franchises/7/logo.webp
+assets/franchises/8/logo-128.png
+assets/franchises/8/logo.png
+assets/franchises/8/logo.webp
+assets/franchises/9/logo-128.png
+assets/franchises/9/logo.png
+assets/franchises/9/logo.webp
+# Design reference drawing (own work)
+docs/design/playoff-bracket-reference.svg
+
+# rc3: temporary original emblems (vector sources) for rosters 2, 3, 5, 6, 8; their logo.png / logo.webp /
+# logo-128.png are rasterised from these SVGs (scripts/emblems/). The retired photographic logos are blocked
+# by sha256 in data/branding/logo-blocklist.json.
+assets/franchises/2/emblem.svg
+assets/franchises/3/emblem.svg
+assets/franchises/5/emblem.svg
+assets/franchises/6/emblem.svg
+assets/franchises/8/emblem.svg
+# rc3: small variants (shield + initials only) shown where the emblem renders at 32 px or less.
+assets/franchises/2/emblem-small.svg
+assets/franchises/2/logo-small.png
+assets/franchises/3/emblem-small.svg
+assets/franchises/3/logo-small.png
+assets/franchises/5/emblem-small.svg
+assets/franchises/5/logo-small.png
+assets/franchises/6/emblem-small.svg
+assets/franchises/6/logo-small.png
+assets/franchises/8/emblem-small.svg
+assets/franchises/8/logo-small.png

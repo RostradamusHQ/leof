@@ -1,0 +1,30 @@
+{% extends "page.html" %}
+{% from "components.html" import method_note %}
+{% block body_class %}tier-administrative{% endblock %}
+{% block page %}
+<p class="lede">League settings as published by Sleeper for the current season.</p>
+<section class="section"><h2>Current settings</h2>
+{% if settings %}
+<ul class="headlines">
+  <li>Format: {{ settings.total_rosters }} teams · dynasty (type {{ settings.type }}) · Superflex and IDP starters.</li>
+  <li>Starting lineup (current): {{ settings.lineup }}</li>
+  <li>Bench: {{ settings.bench }} · Taxi: {{ settings.taxi_slots }} ({{ settings.taxi_years }} year, deadline week {{ settings.taxi_deadline }}) · Reserve: {{ settings.reserve_slots }}</li>
+  <li>Playoffs: {{ settings.playoff_teams }} teams, beginning week {{ settings.playoff_week_start }}.</li>
+  <li>Waivers: FAAB (type {{ settings.waiver_type }}), budget {{ settings.waiver_budget }}, daily waivers on.</li>
+  <li>Trade deadline week in the API: {{ settings.trade_deadline }} (99 conventionally means no mid-season deadline).</li>
+  <li>Scoring, offense: full PPR (reception 1.0); passing 0.04 yards / 4-point TDs; rushing and receiving 0.1 yards / 6-point TDs.</li>
+  <li>Scoring, IDP: solo tackle 1, assist 0.5, TFL 0.5, sack 2, interception 2, pass defended 1, forced fumble 0.5, fumble recovery 1, defensive TD 6.</li>
+  <li>Return yards (current season): kick {{ settings.kr_yd }}, punt {{ settings.pr_yd }}. These values changed across seasons; see the evolution notes.</li>
+</ul>
+{% endif %}
+</section>
+<section class="section">
+<h2>League evolution recorded by the API</h2>
+<ul class="headlines">
+  <li>2023 bench was 16 slots; 2024–2026 benches are 20.</li>
+  <li>2023 startup draft was a 33-round snake. Later seasons used 5-round linear rookie drafts.</li>
+  <li>Kick and punt return yard scoring was absent in 2023, 0.1 each in 2024–2025, and 0.04 / 0.05 in 2026.</li>
+</ul>
+{% call method_note('Source and limits') %}<p>Values come from Sleeper’s public league settings, roster positions and scoring settings for each season. They are not a substitute for a written constitution; customs and any history before Sleeper are not covered.</p>{% endcall %}
+</section>
+{% endblock %}

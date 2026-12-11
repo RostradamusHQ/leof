@@ -1,0 +1,3 @@
+# Extra pinned tools for QA/asset regeneration only (not needed to build the site).
+# fontTools: scripts/emblems/make_emblems.py (glyph outlines for the temporary original emblems).
+fonttools==4.65.0

@@ -1,0 +1,19 @@
+{% extends "page.html" %}
+{% from "components.html" import trade_card %}
+{% block body_class %}tier-competitive{% endblock %}
+{% block page %}
+<section class="section">
+<p class="lede">Completed trades only. Failed waiver bids are not listed. Each side shows what that franchise received.</p>
+<form class="filters" data-filter-target="#trade-list" hidden>
+  <label>Season <select name="season"><option value="">All seasons</option>{% for s in trade_seasons %}<option value="{{ s }}">{{ s }}</option>{% endfor %}</select></label>
+  <label>Franchise <select name="franchise"><option value="">All franchises</option>{% for fr in franchise_list %}<option value="{{ fr.roster_id }}">{{ fr.team_name or fr.display_name }}</option>{% endfor %}</select></label>
+  <button type="button" class="filter-reset">Reset</button>
+  <span class="filter-count" role="status" aria-live="polite"></span>
+</form>
+<div class="trade-grid" id="trade-list">
+{% for t in trades | sort(attribute='created', reverse=True) %}
+  {{ trade_card(t, franchises, base) }}
+{% endfor %}
+</div>
+</section>
+{% endblock %}

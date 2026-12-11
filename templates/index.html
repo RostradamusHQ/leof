@@ -1,0 +1,179 @@
+{% extends "base.html" %}
+{% from "macros.html" import logo, team %}
+{% from "components.html" import stat_card, chip, method_note, scoreboard, achievement_cards, playoff_watch %}
+{% from "_standings.html" import standings_table %}
+{% block title %}{{ league_name | trim }}{% endblock %}
+{% block main %}
+<section class="hero">
+  <div class="wrap">
+    <img class="hero-crest" src="{{ base }}assets/brand/leof-crest-512.webp" width="320" height="320"
+         alt="The League of Extraordinary Footballers crest" onerror="this.onerror=null;this.src='{{ base }}assets/brand/leof-crest-512.png'">
+    <h1 class="sr-only">{{ league_name | trim }}</h1>
+    <p class="motto">{{ motto }}</p>
+    <p class="hero-kicker">A 12-team dynasty league. Superflex and IDP. Established on Sleeper in 2023.</p>
+    <div class="season-flag">
+      {% if in_season %}{{ current.season }} season in progress · through week {{ current.last_scored_leg }}{% else %}{{ current.season }} · {{ current.status | replace('_', ' ') }}{% endif %}
+    </div>
+    {% if refresh %}<p class="refresh-stamp">Data last refreshed from Sleeper: <time datetime="{{ refresh.fetched_at_utc }}"><strong>{{ refresh.display_toronto }}</strong></time></p>{% endif %}
+    <div class="stat-grid stat-strip">
+      {{ stat_card('Seasons on record', n_seasons, '2023 to ' ~ current.season, '') }}
+      {{ stat_card('Championships awarded', n_titles, 'Winners-bracket titles', 'gold') }}
+      {{ stat_card('Box scores', n_games, 'Every paired game', 'playoff', base ~ 'seasons/index.html') }}
+      {{ stat_card('Players profiled', n_players, 'Drafted, traded or rostered', '', base ~ 'players/index.html') }}
+    </div>
+  </div>
+</section>
+
+{% if in_season %}
+<nav class="quick-links" aria-label="This season">
+  <a href="#week">Week {{ current.last_scored_leg }} results</a>
+  <a href="#notes">Season notes</a>
+  <a href="#watch">Playoff Watch</a>
+  <a href="#standings">Standings</a>
+  <a href="#champion">Defending champion</a>
+  <a href="#franchises">Franchises</a>
+  <a href="{{ base }}championships.html">Championship history</a>
+</nav>
+<section class="section tier-competitive" id="week">
+  <div class="wrap">
+    <p class="kicker">Latest scored week</p>
+    <div class="sec-head"><h2>Week {{ current.last_scored_leg }} results</h2><a class="sec-link" href="{{ base }}{{ nav_week_path }}">Week page and highlights →</a></div>
+    {{ scoreboard(latest_games, franchises, base) }}
+  </div>
+</section>
+<section class="section tier-competitive" id="notes">
+  <div class="wrap">
+    <p class="kicker">Weekly storylines</p>
+    {% if storylines and storylines.weeks %}
+    {% set latest = storylines.weeks[-1] %}
+    <div class="sec-head"><h2>Season notes · Week {{ latest.week }}</h2><span class="label-calc">Calculated by LOEF</span></div>
+    {{ achievement_cards(latest, franchises, base) }}
+    <div id="watch">{{ playoff_watch(latest, storylines.method, 'week ' ~ latest.week, base, franchises, True) }}</div>
+    <p class="sec-link-row"><a href="{{ base }}seasons/{{ current.season }}.html#weeks">Earlier weeks’ highlights →</a></p>
+    {% else %}<p class="caveat">No scored weeks yet.</p>{% endif %}
+  </div>
+</section>
+<section class="section tier-analytical" id="standings">
+  <div class="wrap grid-2">
+    <div>
+      <p class="kicker">{{ current.season }} season</p>
+      <h2>Standings</h2>
+      <p class="lede">Official regular-season records and points through week {{ current.last_scored_leg }}. The season is in progress.</p>
+      {{ standings_table(current.standings, franchises, base, 6, None, True) }}
+      <div class="warn" role="note"><div>Points for are official Sleeper roster totals. Three 2026 franchises’ weekly scores sum to slightly different figures; the official totals are used.</div></div>
+    </div>
+    <div>
+      <p class="kicker">Playoff picture</p>
+      <h2>Field of six</h2>
+      <div class="playoff-card">
+        <p class="provisional">Provisional: projected from the current winners bracket. Seeds and byes will change. No playoff games have been played.</p>
+        {% if bracket_preview %}
+          <p class="seed"><strong>Byes.</strong> {{ bracket_preview.byes | join('; ') }}</p>
+          <p class="seed"><strong>Opening round.</strong> {{ bracket_preview.round1 | join('; ') }}</p>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% else %}
+<section class="section" id="offseason">
+  <div class="wrap">
+    <p class="kicker">Offseason</p>
+    <h2>The archive in the quiet months</h2>
+    <p class="lede">The league is not in season. This desk emphasizes the draft, completed trades, milestones, and championship history until kickoff returns.</p>
+    <div class="grid-3">
+      <a class="legacy" href="{{ base }}drafts/index.html"><h3>Drafts</h3><p>Startup 2023 and every rookie draft since.</p></a>
+      <a class="legacy" href="{{ base }}trades.html"><h3>Trades</h3><p>Every completed trade on record.</p></a>
+      <a class="legacy" href="{{ base }}records.html"><h3>Milestones</h3><p>All-time records from completed seasons.</p></a>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="section tier-ceremonial" id="champion">
+  <div class="wrap">
+    <p class="kicker">{% if in_season %}Defending champion{% else %}Reigning champion{% endif %}</p>
+    <h2>{{ current.defending_champion_season }} Champion</h2>
+    {% if current.defending_champion %}
+    {% set ch = current.defending_champion %}
+    {% set fr = franchises[ch.roster_id] %}
+    <div class="champion">
+      <a href="{{ base }}franchises/{{ ch.roster_id }}.html" aria-label="{{ ch.team_name or ch.display_name }} franchise page">{{ logo(fr, 140, base) }}</a>
+      <div>
+        <p class="name"><a href="{{ base }}franchises/{{ ch.roster_id }}.html">{{ ch.team_name or ch.display_name }}</a></p>
+        <p class="owner">{{ chip('champ', current.defending_champion_season ~ ' champion') }} &nbsp;Managed by {{ ch.display_name }}</p>
+        <p class="lede" style="margin-top:0.8rem">Won in the {{ current.defending_champion_season }} winners-bracket final. See the <a href="{{ base }}championships.html#season-{{ current.defending_champion_season }}">{{ current.defending_champion_season }} bracket</a>{% if defending_champ_path %} and the <a href="{{ base }}{{ defending_champ_path }}">championship box score</a>{% endif %}.</p>
+      </div>
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+<section class="section tier-competitive" id="franchises">
+  <div class="wrap">
+    <p class="kicker">The league</p>
+    <div class="sec-head"><h2>The twelve franchises</h2><a class="sec-link" href="{{ base }}franchises/index.html">Franchise directory →</a></div>
+    <div class="legacy-grid franchise-grid">
+    {% for fr in franchise_list %}
+      <a class="legacy" href="{{ base }}franchises/{{ fr.roster_id }}.html">
+        {{ logo(fr, 72, base) }}
+        <h3>{{ fr.team_name or fr.display_name }}</h3>
+        <p>{{ fr.display_name }}</p>
+        {% set cr = career_by_id.get(fr.roster_id) %}
+        {% if cr %}<div class="chips">{% if cr.titles %}{{ chip('champ', cr.titles ~ (' title' if cr.titles == 1 else ' titles')) }}{% endif %}{{ chip('muted', cr.wins ~ '–' ~ cr.losses) }}</div>{% endif %}
+      </a>
+    {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section tier-ceremonial" id="history">
+  <div class="wrap">
+    <p class="kicker">Permanent record</p>
+    <h2>Championship history</h2>
+    <div class="champ-timeline">
+    {% for c in champions %}
+      {% if c.status == 'complete' and c.champion %}
+      <div class="champ-year">
+        <div class="yr">{{ c.season }}</div>
+        {{ logo(franchises[c.champion.roster_id], 72, base) }}
+        <div>
+          <strong><a href="{{ base }}franchises/{{ c.champion.roster_id }}.html">{{ c.champion.team_name or c.champion.display_name }}</a></strong>
+          <div style="color:var(--ivory-dim)">{{ c.champion.display_name }}
+            {% if c.runner_up %} · Runner-up: {{ c.runner_up.team_name or c.runner_up.display_name }}{% endif %}
+          </div>
+        </div>
+      </div>
+      {% endif %}
+    {% endfor %}
+    </div>
+    <p><a href="{{ base }}championships.html">Full championship ledger</a></p>
+  </div>
+</section>
+
+<section class="section tier-analytical" id="legacies">
+  <div class="wrap">
+    <p class="kicker">All-time</p>
+    <h2>Records and franchise legacies</h2>
+    <p class="lede">Career figures below cover completed seasons (2023–2025) only. {{ current.season }} is still being played.</p>
+    {% if records.single_season_most_wins %}
+    <div class="grid-3">
+      <div class="panel">
+        <p class="kicker">Most regular-season wins</p>
+        <p><strong>{{ records.single_season_most_wins.display_name }}</strong>, {{ records.single_season_most_wins.season }} — {{ records.single_season_most_wins.wins }}–{{ records.single_season_most_wins.losses }}–{{ records.single_season_most_wins.ties }}</p>
+      </div>
+      <div class="panel">
+        <p class="kicker">Highest season points</p>
+        <p><strong>{{ records.single_season_highest_pf.display_name }}</strong>, {{ records.single_season_highest_pf.season }} — {{ '%.2f'|format(records.single_season_highest_pf.fpts) }}</p>
+      </div>
+      <div class="panel">
+        <p class="kicker">Highest paired week</p>
+        <p><strong>{{ records.highest_paired_week_score.display_name }}</strong>, {{ records.highest_paired_week_score.season }} week {{ records.highest_paired_week_score.week }} — {{ '%.2f'|format(records.highest_paired_week_score.points) }}</p>
+      </div>
+    </div>
+    {% endif %}
+    <p class="sec-link-row"><a href="{{ base }}records.html">All-time records</a> · <a href="{{ base }}rivalries.html">Rivalries</a> · <a href="{{ base }}drafts/index.html">Drafts</a> · <a href="{{ base }}trades.html">Trades</a> · <a href="{{ base }}rules.html">Rules</a></p>
+  </div>
+</section>
+{% endblock %}

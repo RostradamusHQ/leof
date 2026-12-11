@@ -1,0 +1,150 @@
+{% extends "base.html" %}
+{% from "macros.html" import logo %}
+{% from "components.html" import stat_card, chip, bar_chart, player_link, method_note, crumbs, prev_next, trade_card %}
+{% block title %}{{ fr.team_name or fr.display_name }} — LOEF{% endblock %}
+{% block body_class %}tier-competitive{% endblock %}
+{% block main %}
+<div class="wrap">
+  {{ crumbs([('Home', base ~ 'index.html'), ('Franchises', base ~ 'franchises/index.html'), (fr.team_name or fr.display_name, None)]) }}
+  <div class="franchise-hero">
+    {{ logo(fr, 180, base) }}
+    <div>
+      <p class="kicker">Franchise {{ fr.roster_id }}</p>
+      <h1 class="page-title">{{ fr.team_name or fr.display_name }}</h1>
+      <div class="hero-meta">
+        <span>Manager <strong>{{ fr.display_name }}</strong></span>
+        {% if career %}<span>{{ career.seasons }} completed seasons</span>{% endif %}
+        {% if fr.logo_source == 'temporary_original_emblem' %}<span>Temporary original emblem</span>{% elif fr.logo_temporary %}<span>Original crest not yet on file — monogram shown</span>{% endif %}
+      </div>
+      <p class="hero-meta"><span><span class="color-chip" style="background:{{ fr.primary }}"></span>{{ fr.primary }}</span> <span><span class="color-chip" style="background:{{ fr.accent }}"></span>{{ fr.accent }}</span> <span>{{ fr.color_name }}</span></p>
+    </div>
+  </div>
+
+  {% if career %}
+  {% set games = career.wins + career.losses + career.ties %}
+  <section class="section" id="honors">
+    <h2>Career honors</h2>
+    <div class="stat-grid">
+      {{ stat_card('Championships', career.titles, 'League titles (winners bracket)', 'gold' if career.titles else '', base ~ 'championships.html' if career.titles else '') }}
+      {{ stat_card('Runner-up', career.runner_up, 'Lost the championship game', '') }}
+      {{ stat_card('Playoff appearances', career.playoff_apps, 'of ' ~ career.seasons ~ ' completed seasons', 'playoff') }}
+      {{ stat_card('Record', career.wins ~ '–' ~ career.losses ~ ('–' ~ career.ties if career.ties else ''), ('%.1f'|format(career.wins / games * 100) ~ '% wins') if games else '', 'win') }}
+      {{ stat_card('Points for', '{:,.0f}'.format(career.fpts), 'Official PF · ' ~ ('%.1f'|format(career.fpts / games)) ~ ' per game (calculated)' if games else '', '') }}
+      {{ stat_card('Third place', career.third, '', '') }}
+    </div>
+    <p class="caveat">Completed seasons only (2023–2025). The in-progress season is shown in the season cards below.</p>
+  </section>
+  {% endif %}
+
+  <section class="section" id="seasons">
+    <h2>Season by season</h2>
+    {% set ch_items = [] %}
+    {% for h in season_rows %}
+      {% set tone = 'champ' if h.outcome == 'champ' else ('playoff' if h.outcome in ['runner','third','playoff'] else 'default') %}
+      {% if ch_items.append({'label': h.season, 'value': h.fpts, 'tone': tone, 'note': h.record ~ (' · live' if not h.outcome and h.season == '2026' else '')}) %}{% endif %}
+    {% endfor %}
+    {{ bar_chart(ch_items, 'Official points for by season', 'PF', '%.0f') }}
+    <ul class="legend"><li><i style="background:var(--gold)"></i>Champion</li><li><i style="background:#7ea0f0"></i>Playoff team</li><li><i style="background:#8f74d6"></i>Missed playoffs or in progress</li></ul>
+    <div class="season-cards" style="margin-top:1.2rem">
+    {% for h in season_rows %}
+      <div class="season-card{% if h.outcome == 'champ' %} is-champ{% elif h.outcome %} is-playoff{% endif %}">
+        <p class="yr"><a href="{{ base }}seasons/{{ h.season }}.html">{{ h.season }}</a></p>
+        <p class="rec">{{ h.record }}</p>
+        <p>{{ h.team_name or '—' }} · {{ h.display_name }}</p>
+        <p>Rank {{ h.rank }} · {{ '%.2f'|format(h.fpts) }} PF</p>
+        <div class="chips">
+          {% if h.outcome == 'champ' %}{{ chip('champ') }}
+          {% elif h.outcome == 'runner' %}{{ chip('runner') }}
+          {% elif h.outcome == 'third' %}{{ chip('third') }}
+          {% elif h.outcome == 'playoff' %}{{ chip('playoff') }}
+          {% elif h.season == '2026' %}{{ chip('muted', 'In progress') }}
+          {% else %}{{ chip('miss') }}{% endif %}
+        </div>
+      </div>
+    {% endfor %}
+    </div>
+  </section>
+
+  <section class="section tier-analytical" id="name-history">
+    <h2>Name history</h2>
+    <p class="lede">Team name as recorded in Sleeper’s users file for each season. Games, draft picks and trades on the site use the name from their own season. Where no team name was set, the manager’s display name is shown.</p>
+    <table class="data name-history">
+      <thead><tr><th>Season</th><th>Team name that season</th><th>Manager</th></tr></thead>
+      <tbody>
+      {% for h in fr.history %}
+        <tr><td><a href="{{ base }}seasons/{{ h.season }}.html">{{ h.season }}</a></td>
+          <td>{% if h.team_name %}{{ h.team_name }}{% else %}<span class="name-fallback">{{ h.display_name }} (display name)</span>{% endif %}</td>
+          <td>{{ h.display_name }}</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </section>
+
+  {% if form %}
+  <section class="section" id="form">
+    <h2>Latest results</h2>
+    <p class="lede">The last {{ form|length }} scored games, including playoffs. Open any result for the full box score.</p>
+    <ul class="form-strip">
+    {% for g in form %}
+      <li><a href="{{ base }}{{ g.path }}" title="{{ g.season }} week {{ g.week }}: {{ '%.2f'|format(g.mine) }}–{{ '%.2f'|format(g.theirs) }} vs {{ franchises[g.opp].team_name or franchises[g.opp].display_name }}">
+        {{ chip('win' if g.res == 'W' else ('loss' if g.res == 'L' else 'tie'), g.res ~ ' ' ~ '%.1f'|format(g.mine) ~ '–' ~ '%.1f'|format(g.theirs)) }}</a></li>
+    {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  <div class="cols-2">
+  <section class="section" id="h2h">
+    <h2>Head-to-head</h2>
+    <p class="lede">Regular-season paired games, all years.</p>
+    <table class="data">
+      <thead><tr><th>Opponent</th><th class="num">W</th><th class="num">L</th><th class="num">T</th><th><span class="sr-only">Meetings</span></th></tr></thead>
+      <tbody>
+      {% for row in h2h_rows %}
+        <tr>
+          <td><span class="team-cell">{{ logo(franchises[row.opp_id], 32, base) }}<a href="{{ base }}franchises/{{ row.opp_id }}.html">{{ row.opp_name }}</a></span></td>
+          <td class="num">{{ row.wins }}</td>
+          <td class="num">{{ row.losses }}</td>
+          <td class="num">{{ row.ties }}</td>
+          <td><a href="{{ base }}rivalries/{{ [fr.roster_id, row.opp_id]|min }}-vs-{{ [fr.roster_id, row.opp_id]|max }}.html">All meetings</a></td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    <p class="caveat">Playoff meetings are excluded here and listed on each rivalry page.</p>
+  </section>
+
+  <section class="section" id="drafts">
+    <h2>Draft picks</h2>
+    {% if draft_picks %}
+    <details class="season-log"><summary>Show all {{ draft_picks|length }} picks<span class="count">{{ draft_picks|map(attribute='season')|unique|list|length }} drafts</span></summary>
+    <table class="data">
+      <thead><tr><th>Draft</th><th class="num">Rnd</th><th class="num">Pick</th><th>Player</th><th>Pos</th></tr></thead>
+      <tbody>
+      {% for p in draft_picks %}
+        <tr>
+          <td><a href="{{ base }}drafts/{{ p.season }}.html">{{ p.season }}</a></td>
+          <td class="num">{{ p.round }}</td>
+          <td class="num">{{ p.pick_no }}</td>
+          <td>{{ player_link(p.player_id, p.player_name, base, position=p.position) }}</td>
+          <td>{{ p.position or '—' }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    </details>
+    {% else %}<p>No draft picks on file for this franchise.</p>{% endif %}
+  </section>
+  </div>
+
+  <section class="section" id="trades">
+    <div class="sec-head"><h2>Completed trades</h2><a class="sec-link" href="{{ base }}trades.html?franchise={{ fr.roster_id }}">Filter on the trades page →</a></div>
+    {% if trades %}
+    <div class="trade-grid">
+    {% for t in trades | sort(attribute='created', reverse=True) %}{{ trade_card(t, franchises, base) }}{% endfor %}
+    </div>
+    {% else %}<p>No completed trades on file.</p>{% endif %}
+  </section>
+  {{ prev_next((prev_fr.team_name or prev_fr.display_name, base ~ 'franchises/' ~ prev_fr.roster_id ~ '.html') if prev_fr else None, (next_fr.team_name or next_fr.display_name, base ~ 'franchises/' ~ next_fr.roster_id ~ '.html') if next_fr else None, 'franchise') }}
+</div>
+{% endblock %}

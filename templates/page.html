@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% from "components.html" import crumbs %}
+{% block title %}{{ page_title }} — LOEF{% endblock %}
+{% block main %}
+<div class="wrap">
+  {% block crumbs %}{{ crumbs([('Home', base ~ 'index.html'), (page_title, None)]) }}{% endblock %}
+  {% block page_header %}<h1 class="page-title">{{ page_title }}</h1>
+  {% if lede %}<p class="lede">{{ lede }}</p>{% endif %}{% endblock %}
+  {% block page %}{% endblock %}
+</div>
+{% endblock %}

@@ -1,0 +1,202 @@
+{
+  "player_id": "6923",
+  "full_name": "Geno Stone",
+  "position": "DB",
+  "nfl_team": "BUF",
+  "fantasy_positions": [
+    "DB"
+  ],
+  "catalog_snapshot": true,
+  "path": "players/6923.html",
+  "appearances": [
+    {
+      "season": "2025",
+      "week": 9,
+      "roster_id": 2,
+      "team_name": "The WR Whisperer",
+      "display_name": "Odog689",
+      "points": 5.5,
+      "started": true,
+      "slot": "DB",
+      "matchup_path": "seasons/2025/week-9/roster-2-vs-roster-8.html",
+      "opponent_roster_id": 8,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
+    }
+  ],
+  "drafts": [],
+  "trades": [],
+  "completeness": {
+    "status": "incomplete",
+    "notes": [
+      "Career timeline and ownership rows are built only from completed Sleeper drafts and completed transactions (trades, waiver claims, free-agent adds and drops, commissioner moves). Failed waiver bids are not in the public archive.",
+      "A listed matchup week proves only that the player was on that week’s Sleeper matchup roster. Weeks without a listing, including most of the offseason, are not proof of being unowned or owned.",
+      "First-round bye weeks have official points but no paired opponent; those weeks are included in point totals and labeled unpaired. Week 18 unpaired points are excluded, consistent with official PF.",
+      "Playoff splits count winners-bracket games only as playoffs. Losers-bracket games are labeled consolation. They are not league title games.",
+      "The 2026 franchise is taken from the current Sleeper roster file, which is a snapshot, not a week-by-week history.",
+      "NFL name, position and team are from the player catalog snapshot at build time, not a historical NFL record.",
+      "Point totals add official players_points only for listed weeks 1–17. Scoring rules changed by season (see the season table). They are not a Sleeper-published career stat line.",
+      "Ownership and statistics below are limited to what the public Sleeper files prove.",
+      "A week is listed only when this player appears in that week's matchup `players` list. Gaps do not prove the player was unowned, and a listing does not reconstruct taxi, IR, or waiver timing.",
+      "Name, position and NFL team come from the NFL player catalog snapshot used at build time (and draft metadata when present). They are not a weekly historical record and may not match the player's team or status in that season.",
+      "Sleeper matchup files do not include weekly taxi or IR lists, so those assignments cannot be verified here.",
+      "Where a figure cannot be proven, it is omitted rather than estimated."
+    ]
+  },
+  "proven_start_count": 1,
+  "proven_appearance_count": 1,
+  "proven_points_in_listed_weeks": 5.5,
+  "proven_points_as_starter": 5.5,
+  "stats_are_partial": true,
+  "current_franchise": null,
+  "original_draft": null,
+  "timeline": [
+    {
+      "kind": "waiver_add",
+      "txn_type": "waiver",
+      "role": "add",
+      "season": "2025",
+      "week": 8,
+      "created_local": "2025-10-28 22:32:08 EDT",
+      "roster_id": 2,
+      "from_roster_id": null,
+      "to_roster_id": 2,
+      "transaction_id": "1289088377336901632",
+      "trade_path": null,
+      "draft_path": null,
+      "pick_no": null,
+      "round": null,
+      "waiver_budget": null,
+      "trade": null,
+      "franchise": {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "The WR Whisperer",
+        "label": "The WR Whisperer"
+      },
+      "to_franchise": {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "The WR Whisperer",
+        "label": "The WR Whisperer"
+      },
+      "label": "Added on waivers by The WR Whisperer in 2025 week 8 (2025-10-28 22:32:08 EDT)."
+    },
+    {
+      "kind": "waiver_drop",
+      "txn_type": "waiver",
+      "role": "drop",
+      "season": "2025",
+      "week": 9,
+      "created_local": "2025-11-04 16:32:37 EST",
+      "roster_id": 2,
+      "from_roster_id": 2,
+      "to_roster_id": null,
+      "transaction_id": "1291549717729132544",
+      "trade_path": null,
+      "draft_path": null,
+      "pick_no": null,
+      "round": null,
+      "waiver_budget": null,
+      "trade": null,
+      "franchise": {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "The WR Whisperer",
+        "label": "The WR Whisperer"
+      },
+      "from_franchise": {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "The WR Whisperer",
+        "label": "The WR Whisperer"
+      },
+      "label": "Dropped as part of a waiver claim by The WR Whisperer in 2025 week 9 (2025-11-04 16:32:37 EST)."
+    }
+  ],
+  "ownership": [
+    {
+      "roster_id": 2,
+      "display_name": "Odog689",
+      "team_name": "The WR Whisperer",
+      "label": "The WR Whisperer",
+      "from_season": "2025",
+      "from_week": 8,
+      "from_local": "2025-10-28 22:32:08 EDT",
+      "to_season": "2025",
+      "to_week": 9,
+      "to_local": "2025-11-04 16:32:37 EST",
+      "how_acquired": "Waiver claim",
+      "how_departed": "Dropped as part of a waiver claim",
+      "acquired_unproven": false,
+      "departed_unproven": false,
+      "is_current": null,
+      "notes": [],
+      "team_names_seen": [
+        {
+          "season": "2025",
+          "name": "The WR Whisperer"
+        }
+      ],
+      "unproven": false
+    }
+  ],
+  "points_by_season_franchise": [
+    {
+      "season": "2025",
+      "roster_id": 2,
+      "team_name": "The WR Whisperer",
+      "display_name": "Odog689",
+      "points": 5.5,
+      "starter_points": 5.5,
+      "games_listed": 1,
+      "starts": 1,
+      "regular_points": 5.5,
+      "winners_bracket_points": 0.0,
+      "consolation_points": 0.0,
+      "unpaired_playoff_points": 0.0,
+      "other_playoff_points": 0.0,
+      "has_any_points": true,
+      "scoring_note": "2025 scoring: kickoff and punt return yards were worth 0.1 points each. Bench was 20 spots."
+    }
+  ],
+  "career_points_listed_weeks": 5.5,
+  "career_starter_points": 5.5,
+  "top_performances": [
+    {
+      "season": "2025",
+      "week": 9,
+      "points": 5.5,
+      "started": true,
+      "slot": "DB",
+      "roster_id": 2,
+      "team_name": "The WR Whisperer",
+      "display_name": "Odog689",
+      "matchup_path": "seasons/2025/week-9/roster-2-vs-roster-8.html",
+      "kind": "regular",
+      "kind_label": "Regular season",
+      "is_championship": false,
+      "unpaired": null
+    }
+  ],
+  "splits": [
+    {
+      "kind": "regular",
+      "label": "Regular season",
+      "points": 5.5,
+      "starter_points": 5.5,
+      "games_listed": 1,
+      "starts": 1,
+      "has_points": true
+    }
+  ],
+  "championship_appearances": [],
+  "scoring_notes": {
+    "2023": "2023 scoring did not include kickoff or punt return yards. Bench was 16 spots.",
+    "2024": "2024 scoring: kickoff and punt return yards were worth 0.1 points each. Bench was 20 spots.",
+    "2025": "2025 scoring: kickoff and punt return yards were worth 0.1 points each. Bench was 20 spots.",
+    "2026": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
+  }
+}

@@ -1,0 +1,12 @@
+{% extends "page.html" %}
+{% block page %}
+<section class="section">
+  <form id="search-page" role="search" aria-label="Search the archive" action="{{ base }}search.html" method="get">
+    <label for="search-page-input"><strong>Search players, franchises, seasons, trades, rivalries and box scores</strong></label>
+    <input id="search-page-input" class="search-big" type="search" name="q" autocomplete="off" placeholder="e.g. Burrow, Forgot About Trey, 2025 champion">
+  </form>
+  <p id="search-status" class="caveat" role="status" aria-live="polite"></p>
+  <ul id="search-page-results" class="search-list"></ul>
+  <noscript><p class="warn">Search needs JavaScript. Without it, use the menu: <a href="{{ base }}players/index.html">Players</a>, <a href="{{ base }}franchises/index.html">Franchises</a>, <a href="{{ base }}records.html">Records</a>.</p></noscript>
+</section>
+{% endblock %}

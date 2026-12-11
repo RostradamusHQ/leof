@@ -1,0 +1,18 @@
+{% extends "page.html" %}
+{% block body_class %}tier-administrative{% endblock %}
+{% block page %}
+<section class="section">
+<p class="lede">Downloadable JSON and CSV are generated from the sanitized Sleeper archive. Notification and privacy metadata are not included. Failed waiver bids are omitted from the public raw transactions.</p>
+<ul class="headlines">
+  <li><a href="{{ base }}data/public/seasons.json">seasons.json</a></li>
+  <li><a href="{{ base }}data/public/champions.json">champions.json</a></li>
+  <li><a href="{{ base }}data/public/franchises.json">franchises.json</a> · <a href="{{ base }}data/public/franchises.csv">franchises.csv</a></li>
+  <li><a href="{{ base }}data/public/records.json">records.json</a></li>
+  <li><a href="{{ base }}data/public/h2h.json">h2h.json</a> · <a href="{{ base }}data/public/h2h-alltime.csv">h2h-alltime.csv</a></li>
+  <li><a href="{{ base }}data/public/trades/all.json">trades/all.json</a> · <a href="{{ base }}data/public/trades/all.csv">trades/all.csv</a></li>
+  <li>Standings, drafts, brackets, weekly files and box scores are under <code>data/public/</code> by season.</li>
+  <li>Matchup URL scheme (stable, never team names): <code>seasons/{season}/week-{week}/roster-{lowId}-vs-roster-{highId}.html</code>, with roster IDs sorted ascending. Source JSON: <code>data/public/matchups/{season}/week-{week}.json</code>.</li>
+  <li><a href="{{ base }}data/public/matchups/index.json">matchups/index.json</a> · <a href="{{ base }}data/public/players/index.json">players/index.json</a> · <a href="{{ base }}data/public/records.json">records.json</a></li>
+</ul>
+</section>
+{% endblock %}

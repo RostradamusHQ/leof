@@ -1,0 +1,23 @@
+{% extends "page.html" %}
+{% block page %}
+<section class="section">
+<p class="lede">Regular-season head-to-head, all scored paired games, tracked by franchise (roster ID). Open a pair for every meeting, including playoffs, each linked to its box score.</p>
+<table class="data">
+  <thead><tr><th>Franchise</th><th class="num">W</th><th><span class="sr-only">Meetings</span></th><th>Franchise</th><th class="num">W</th><th class="num">T</th><th class="num">Games</th></tr></thead>
+  <tbody>
+  {% for row in h2h %}
+    <tr>
+      <td><a href="{{ base }}franchises/{{ row.roster_a }}.html">{{ row.display_a }}</a></td>
+      <td class="num">{{ row.wins_a }}</td>
+      <td style="text-align:center"><a href="{{ base }}{{ row.path or ('rivalries/' ~ row.roster_a ~ '-vs-' ~ row.roster_b ~ '.html') }}">meetings</a></td>
+      <td><a href="{{ base }}franchises/{{ row.roster_b }}.html">{{ row.display_b }}</a></td>
+      <td class="num">{{ row.wins_b }}</td>
+      <td class="num">{{ row.ties }}</td>
+      <td class="num">{{ row.games }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+<p class="caveat">The table counts regular-season games only. Playoff meetings are listed on each pair’s page and in the championship brackets.</p>
+</section>
+{% endblock %}

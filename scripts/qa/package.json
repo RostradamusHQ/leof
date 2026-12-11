@@ -1,0 +1,12 @@
+{
+  "name": "loef-qa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser QA for the LOEF site (puppeteer-core + axe-core). Uses an installed Chrome/Chromium; set CHROME to its path.",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "axe-core": "4.14.1",
+    "puppeteer-core": "26.0.0"
+  }
+}

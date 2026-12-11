@@ -1,0 +1,215 @@
+{% from "macros.html" import logo %}
+{# Shared UI components. Import with: {% from "components.html" import stat_card, chip, player_marker, bar_chart, method_note %} #}
+
+{% macro stat_card(label, value, sub='', tone='', href='') -%}
+<div class="stat-card{% if tone %} is-{{ tone }}{% endif %}">
+  <span class="v">{% if href %}<a href="{{ href }}">{{ value }}</a>{% else %}{{ value }}{% endif %}</span>
+  <span class="l">{{ label }}</span>
+  {% if sub %}<span class="s">{{ sub }}</span>{% endif %}
+</div>
+{%- endmacro %}
+
+{# kind: win loss tie playoff champ runner third miss muted official calc #}
+{% macro chip(kind, text=None) -%}
+{%- set icons = {'win': '✓ ', 'loss': '✕ ', 'tie': '= ', 'playoff': '◆ ', 'champ': '★ ', 'runner': '◇ ', 'third': '▲ ', 'miss': '', 'muted': ''} -%}
+{%- set labels = {'win': 'Win', 'loss': 'Loss', 'tie': 'Tie', 'playoff': 'Playoffs', 'champ': 'Champion', 'runner': 'Runner-up', 'third': 'Third place', 'miss': 'Missed playoffs'} -%}
+<span class="chip chip-{{ kind }}">{{ icons.get(kind, '') }}{{ text if text is not none else labels.get(kind, kind) }}</span>
+{%- endmacro %}
+
+{# rc2: player marker — initials in a neutral badge plus a position tag (text + colour). No player photos. #}
+{%- set pos_group = {'QB':'qb','RB':'rb','WR':'wr','TE':'te','K':'k','DL':'dl','DE':'dl','DT':'dl','LB':'lb','DB':'db','CB':'db','S':'db','SS':'db','FS':'db'} -%}
+{% macro player_marker(name, position=None, size='sm') -%}
+{%- set suffixes = ['jr', 'sr', 'ii', 'iii', 'iv', 'v'] -%}
+{%- set parts = (name or '?').replace('.', ' ')|trim -%}
+{%- set parts = parts.split() -%}
+{%- set parts = parts[:-1] if (parts|length > 2 and parts[-1]|lower in suffixes) or (parts|length == 2 and parts[-1]|lower in ['jr','sr','ii','iii','iv'] ) else parts -%}
+{%- set initials = ((parts[0][0] ~ parts[-1][0]) if parts|length > 1 else parts[0][:2])|upper -%}
+<span class="pmarker pmarker-{{ size }}" aria-hidden="true"><span class="pm-initials">{{ initials }}</span>{% if position %}<span class="pm-pos pg-{{ pos_group.get(position|upper, 'other') }}">{{ position|upper }}</span>{% endif %}</span>
+{%- endmacro %}
+
+{% macro player_link(player_id, name, base='', show_hs=True, position=None) -%}
+{%- if player_id -%}
+<span class="player-cell">{% if show_hs %}{{ player_marker(name, position, 'sm') }}{% endif %}<a href="{{ base }}players/{{ player_id }}.html">{{ name }}</a></span>
+{%- else -%}{{ name }}{%- endif -%}
+{%- endmacro %}
+
+{# items: list of {label, value, tone (default|playoff|champ|muted), note}. Inline SVG, no external services. #}
+{% macro bar_chart(items, title, unit='', fmt='%.0f', height=220) -%}
+{%- set ns = namespace(max=1) -%}
+{%- for it in items %}{% if it.value is not none and it.value > ns.max %}{% set ns.max = it.value %}{% endif %}{% endfor -%}
+{%- set n = items|length -%}
+{%- set slot = 120 -%}
+{%- set w = [n * slot + 40, 480]|max -%}
+{%- set top = 28 -%}{%- set bottom = 54 -%}
+{%- set ph = height - top - bottom -%}
+<figure class="chart">
+<svg viewBox="0 0 {{ w }} {{ height }}" role="img" aria-label="{{ title }}: {% for it in items %}{{ it.label }} {{ fmt|format(it.value or 0) }}{{ unit }}{% if not loop.last %}; {% endif %}{% endfor %}" preserveAspectRatio="xMidYMid meet">
+  <title>{{ title }}</title>
+  <line class="axis" x1="20" y1="{{ top + ph }}" x2="{{ w - 20 }}" y2="{{ top + ph }}"/>
+  {%- for it in items %}
+    {%- set v = it.value or 0 -%}
+    {%- set bh = (v / ns.max * ph)|round(1) -%}
+    {%- set x = 20 + loop.index0 * ((w - 40) / n) + ((w - 40) / n - 64) / 2 -%}
+    <rect class="bar-{{ it.tone or 'default' }}" x="{{ x|round(1) }}" y="{{ top + ph - bh }}" width="64" height="{{ bh }}" rx="5"/>
+    <text x="{{ (x + 32)|round(1) }}" y="{{ top + ph - bh - 7 }}" text-anchor="middle" font-size="15" font-weight="700">{{ fmt|format(v) }}</text>
+    <text x="{{ (x + 32)|round(1) }}" y="{{ top + ph + 20 }}" text-anchor="middle" font-size="14" font-weight="650">{{ it.label }}</text>
+    {%- if it.note %}<text x="{{ (x + 32)|round(1) }}" y="{{ top + ph + 38 }}" text-anchor="middle" font-size="12.5" style="fill:#d9d0ea">{{ it.note }}</text>{% endif %}
+  {%- endfor %}
+</svg>
+<figcaption>{{ title }}{% if unit %} ({{ unit }}){% endif %}.</figcaption>
+</figure>
+{%- endmacro %}
+
+{% macro method_note(title='How this is calculated') -%}
+<details class="method"><summary>{{ title }}</summary><div>{{ caller() }}</div></details>
+{%- endmacro %}
+
+{% macro story_week(w, base) -%}
+<ul class="story-list">
+  <li><span class="lab">Highest score</span><span><strong>{{ w.highest_score.team }}</strong> scored {{ '%.2f'|format(w.highest_score.points) }} · <a href="{{ base }}{{ w.highest_score.path }}">box score</a></span></li>
+  <li><span class="lab">Closest game</span><span><strong>{{ w.closest.winner }}</strong> {{ '%.2f'|format(w.closest.winner_pts) }}, {{ w.closest.loser }} {{ '%.2f'|format(w.closest.loser_pts) }} (margin {{ '%.2f'|format(w.closest.margin) }}) · <a href="{{ base }}{{ w.closest.path }}">box score</a></span></li>
+  <li><span class="lab">Biggest victory</span><span><strong>{{ w.biggest.winner }}</strong> {{ '%.2f'|format(w.biggest.winner_pts) }}, {{ w.biggest.loser }} {{ '%.2f'|format(w.biggest.loser_pts) }} (margin {{ '%.2f'|format(w.biggest.margin) }}) · <a href="{{ base }}{{ w.biggest.path }}">box score</a></span></li>
+  {% if w.top_player %}<li><span class="lab">Top player</span><span>{% if w.top_player.player_path %}<a href="{{ base }}{{ w.top_player.player_path }}"><strong>{{ w.top_player.name }}</strong></a>{% else %}<strong>{{ w.top_player.name }}</strong>{% endif %}{% if w.top_player.position %} ({{ w.top_player.position }}){% endif %} scored {{ '%.2f'|format(w.top_player.points) }} · <a href="{{ base }}{{ w.top_player.path }}">box score</a></span></li>{% endif %}
+  {% for i in w.implications %}<li><span class="lab">Playoff picture</span><span>{{ i.text }}</span></li>{% endfor %}
+</ul>
+{%- endmacro %}
+
+
+{# ===================== Design-system components (see docs/DESIGN-SYSTEM.md) ===================== #}
+
+{# Original LOEF VS emblem: purple-and-gold shield. Decorative; the visible word "versus" is provided to screen readers. #}
+{% macro vs_shield(size=40, label='versus') -%}
+<span class="vs-shield" style="--vs:{{ size }}px"><svg viewBox="0 0 48 56" aria-hidden="true" focusable="false"><path class="vs-rim" d="M24 1.5 45.5 9v19.5c0 14-9.4 22.4-21.5 26.5C11.9 50.9 2.5 42.5 2.5 28.5V9Z"/><path class="vs-face" d="M24 5 42 11v17.2c0 11.9-7.8 19.1-18 22.8C13.8 47.3 6 40.100 6 28.200V11Z"/><path class="vs-crown" d="M16.500 15.500 19.500 11.500 24 15 28.500 11.500 31.500 15.500Z"/><text x="24" y="38" text-anchor="middle">VS</text></svg><span class="sr-only">{{ label }}</span></span>
+{%- endmacro %}
+
+{% macro crumbs(items) -%}
+<nav class="crumbs" aria-label="Breadcrumb"><ol>
+{%- for label, url in items %}
+  <li>{% if url and not loop.last %}<a href="{{ url }}">{{ label }}</a>{% else %}<span{% if loop.last %} aria-current="page"{% endif %}>{{ label }}</span>{% endif %}</li>
+{%- endfor %}
+</ol></nav>
+{%- endmacro %}
+
+{# prev / next: each is (label, url) or none #}
+{% macro prev_next(prev, next, what='') -%}
+<nav class="prevnext" aria-label="{{ what }} navigation">
+  {% if prev %}<a class="pn-prev" rel="prev" href="{{ prev[1] }}"><span class="pn-dir">← Previous {{ what }}</span><span class="pn-label">{{ prev[0] }}</span></a>{% else %}<span class="pn-spacer"></span>{% endif %}
+  {% if next %}<a class="pn-next" rel="next" href="{{ next[1] }}"><span class="pn-dir">Next {{ what }} →</span><span class="pn-label">{{ next[0] }}</span></a>{% else %}<span class="pn-spacer"></span>{% endif %}
+</nav>
+{%- endmacro %}
+
+{# Professional matchup card. The whole card is ONE link to the box score (no nested links). #}
+{% macro match_card(g, franchises, base, tag='') -%}
+{%- set fa = franchises[g.roster_a] -%}{%- set fb = franchises[g.roster_b] -%}
+{%- set na = g.team_a or fa.team_name or fa.display_name -%}{%- set nb = g.team_b or fb.team_name or fb.display_name -%}
+{%- set ma = g.display_a or fa.display_name -%}{%- set mb = g.display_b or fb.display_name -%}
+{%- set played = g.winner or g.points_a or g.points_b -%}
+{%- set margin = (g.points_a - g.points_b)|abs -%}
+{%- set wa = played and g.points_a > g.points_b -%}{%- set wb = played and g.points_b > g.points_a -%}
+<article class="mcard{% if g.is_championship %} is-title{% endif %}{% if not played %} is-pending{% endif %}">
+{%- if g.path and played %}<a class="mcard-link" href="{{ base }}{{ g.path }}">{% else %}<div class="mcard-link">{% endif %}
+  <span class="mc-top"><span class="mc-status {{ 'st-final' if played else 'st-pending' }}">{{ 'Final' if played else 'Scheduled' }}</span>{% if tag %}<span class="mc-tag{{ ' is-title' if g.is_championship }}">{{ tag }}</span>{% endif %}<span class="mc-margin">{% if played and margin %}Margin {{ '%.2f'|format(margin) }}{% elif played %}Tie{% else %}Not yet played{% endif %}</span></span>
+  <span class="mc-team side-a{{ ' is-win' if wa }}{{ ' is-lose' if wb }}">{{ logo(fa, 48, base) }}<span class="mc-name">{{ na }}</span>{% if ma|lower != na|lower %}<span class="mc-mgr">{{ ma }}</span>{% endif %}</span>
+  <span class="mc-core">
+    <span class="mc-score side-a{{ ' is-win' if wa }}{{ ' is-lose' if wb }}">{% if played %}{%- set _s = '%.2f'|format(g.points_a) -%}<span class="sc-num"><span class="sc-int">{{ _s.split('.')[0] }}</span>.<span class="sc-frac">{{ _s.split('.')[1] }}</span></span>{% else %}<span class="sc-num">—</span>{% endif %}{% if wa %}<span class="win-chip" aria-hidden="true">W</span><span class="sr-only"> winner</span>{% endif %}</span>
+    <span class="mc-mid">{{ vs_shield(44) }}</span>
+    <span class="mc-score side-b{{ ' is-win' if wb }}{{ ' is-lose' if wa }}">{% if played %}{%- set _s = '%.2f'|format(g.points_b) -%}<span class="sc-num"><span class="sc-int">{{ _s.split('.')[0] }}</span>.<span class="sc-frac">{{ _s.split('.')[1] }}</span></span>{% else %}<span class="sc-num">—</span>{% endif %}{% if wb %}<span class="win-chip" aria-hidden="true">W</span><span class="sr-only"> winner</span>{% endif %}</span>
+  </span>
+  <span class="mc-team side-b{{ ' is-win' if wb }}{{ ' is-lose' if wa }}">{{ logo(fb, 48, base) }}<span class="mc-name">{{ nb }}</span>{% if mb|lower != nb|lower %}<span class="mc-mgr">{{ mb }}</span>{% endif %}</span>
+  {% if g.path and played %}<span class="mc-cta">Full box score <span aria-hidden="true">→</span></span>{% endif %}
+{%- if g.path and played %}</a>{% else %}</div>{% endif %}
+</article>
+{%- endmacro %}
+
+{% macro scoreboard(games, franchises, base, tag='') -%}
+<div class="scoreboard">
+{%- for g in games %}
+  {{ match_card(g, franchises, base, ('Championship' if g.is_championship else tag)) }}
+{%- endfor %}
+</div>
+{%- endmacro %}
+
+{# Compact achievement cards for one story week (storylines.py). Calculated by LOEF. #}
+{% macro achievement_cards(w, franchises, base) -%}
+{%- set hs = w.highest_score -%}{%- set cl = w.closest -%}{%- set bg = w.biggest -%}{%- set tp = w.top_player -%}
+<div class="ach-grid">
+  <a class="ach" href="{{ base }}{{ hs.path }}">
+    <span class="ach-kicker">Highest team score</span>
+    <span class="ach-visual">{{ logo(franchises[hs.roster_id], 48, base) }}</span>
+    <span class="ach-value">{{ '%.2f'|format(hs.points) }}</span>
+    <span class="ach-who">{{ hs.team }}</span>
+    <span class="ach-sub">vs {{ hs.opponent }} · box score →</span>
+  </a>
+  <a class="ach" href="{{ base }}{{ cl.path }}">
+    <span class="ach-kicker">Closest battle</span>
+    <span class="ach-visual">{{ logo(franchises[cl.winner_id], 48, base) }}</span>
+    <span class="ach-value">{{ '%.2f'|format(cl.margin) }}</span>
+    <span class="ach-who">{{ cl.winner }} edged {{ cl.loser }}</span>
+    <span class="ach-sub">{{ '%.2f'|format(cl.winner_pts) }}–{{ '%.2f'|format(cl.loser_pts) }} · box score →</span>
+  </a>
+  <a class="ach" href="{{ base }}{{ bg.path }}">
+    <span class="ach-kicker">Biggest victory</span>
+    <span class="ach-visual">{{ logo(franchises[bg.winner_id], 48, base) }}</span>
+    <span class="ach-value">{{ '%.2f'|format(bg.margin) }}</span>
+    <span class="ach-who">{{ bg.winner }} over {{ bg.loser }}</span>
+    <span class="ach-sub">{{ '%.2f'|format(bg.winner_pts) }}–{{ '%.2f'|format(bg.loser_pts) }} · box score →</span>
+  </a>
+  {% if tp %}
+  <div class="ach ach-player">
+    <span class="ach-kicker">Player of the week</span>
+    <span class="ach-visual">{{ player_marker(tp.name, tp.position, 'md') }}</span>
+    <span class="ach-value">{{ '%.2f'|format(tp.points) }}</span>
+    <a class="ach-who" href="{{ base }}{{ tp.player_path }}">{{ tp.name }}{% if tp.position %} <span class="pos">{{ tp.position }}</span>{% endif %}</a>
+    <span class="ach-sub">{{ tp.team }}{% if tp.tied > 1 %} (tied with {{ tp.tied - 1 }} other{{ 's' if tp.tied > 2 }}){% endif %} · <a href="{{ base }}{{ tp.path }}">box score →</a></span>
+  </div>
+  {% endif %}
+</div>
+<details class="method potw-note"><summary>How Player of the Week is chosen</summary><div><p><span class="label-calc">Calculated by LOEF</span> <strong>Player of the Week</strong> is the highest-scoring <em>started</em> player of the week, using official Sleeper starter points under that season’s scoring. Bench players are not counted; exact ties are all counted. Highest team score, closest battle and biggest victory are likewise calculated from the official scores of that week’s scored games.</p></div></details>
+{%- endmacro %}
+
+{% macro playoff_watch(w, method, week_label='', base='', franchises=None, bracket_below=False) -%}
+<section class="playoff-watch" aria-labelledby="pw-h">
+  <h3 id="pw-h">Playoff Watch <span class="label-calc">Calculated by LOEF</span></h3>
+  <p class="pw-asof">After {{ week_label or ('week ' ~ w.week) }}. Only teams whose status holds under <em>any</em> tiebreaker are listed.</p>
+  <div class="pw-cols">
+    <div><h4>✓ Clinched a playoff spot</h4>
+      {% if w.watch.clinched %}<ul class="pw-list">{% for c in w.watch.clinched %}<li><a href="{{ base }}franchises/{{ c.roster_id }}.html">{{ logo(franchises[c.roster_id], 28, base) }}<span>{{ c.team }}</span><small>{{ c.wins }} W</small></a></li>{% endfor %}</ul>
+      {% else %}<p class="pw-none">None yet.</p>{% endif %}</div>
+    <div><h4>✕ Eliminated</h4>
+      {% if w.watch.eliminated %}<ul class="pw-list">{% for c in w.watch.eliminated %}<li><a href="{{ base }}franchises/{{ c.roster_id }}.html">{{ logo(franchises[c.roster_id], 28, base) }}<span>{{ c.team }}</span><small>max {{ c.max_wins }} W</small></a></li>{% endfor %}</ul>
+      {% else %}<p class="pw-none">None yet.</p>{% endif %}</div>
+  </div>
+  {% call method_note('How Playoff Watch is decided (and what it can’t say)') %}
+    <p>{{ method }}</p>
+    <p><strong>Clinched</strong>: at most {{ 5 }} other teams could still finish with at least as many wins. <strong>Eliminated</strong>: six or more teams already have more wins than this team can possibly reach. Remaining games come from the published schedule; no tie exists in the data.</p>
+    <p>Playoff Watch makes no seeding claims; the provisional bracket {% if bracket_below %}below{% else %}on the homepage{% endif %} is Sleeper’s current projection. A team can be effectively in or out before it appears here.</p>
+  {% endcall %}
+</section>
+{%- endmacro %}
+
+{# Two-sided trade card. Each side shows what that franchise RECEIVES. #}
+{% macro trade_card(t, franchises, base, detail=False) -%}
+<article class="tcard" data-season="{{ t.season }}" data-franchise="{{ t.roster_ids | join(' ') }}">
+  <header class="t-head"><span class="t-when">{% if detail %}{{ t.season }} · Week {{ t.week }}{% else %}<a href="{{ base }}trades/{{ t.transaction_id }}.html">{{ t.season }} · Week {{ t.week }}</a>{% endif %}</span>{% if t.created_local %}<span class="t-date">{{ t.created_local[:10] }}</span>{% endif %}</header>
+  <div class="t-sides">
+  {%- for p in t.parties %}
+    {%- if not loop.first %}<span class="t-swap" aria-hidden="true">⇄</span>{% endif %}
+    <div class="t-side">
+      <p class="t-team"><a href="{{ base }}franchises/{{ p.roster_id }}.html">{{ logo(franchises[p.roster_id], 40, base) }}<span class="t-name">{{ p.team_name or p.display_name }}</span></a>{% if p.display_name|lower != (p.team_name or p.display_name)|lower %}<span class="t-mgr">{{ p.display_name }}</span>{% endif %}</p>
+      <p class="t-label">Receives</p>
+      <ul class="t-assets">
+      {%- for a in t.assets %}{% if a.to_roster_id == p.roster_id or a.receiver == p.roster_id %}
+        {%- if a.kind == 'player' %}<li class="t-player">{{ player_link(a.player_id, a.player_name, base, position=a.position) }}{% if a.position %} <span class="pos">{{ a.position }}</span>{% endif %}</li>
+        {%- elif a.kind == 'draft_pick' %}<li class="t-pick">{{ a.season }} round {{ a.round }} pick{% if a.original_roster_id and a.original_roster_id != a.from_roster_id %} <small>(originally {{ franchises[a.original_roster_id].team_name or franchises[a.original_roster_id].display_name }}’s)</small>{% endif %}</li>
+        {%- elif a.kind == 'faab' %}<li class="t-faab">{% if a.amount is not none %}${{ a.amount }} {% endif %}FAAB</li>
+        {%- endif %}
+      {%- endif %}{% endfor %}
+      </ul>
+    </div>
+  {%- endfor %}
+  </div>
+</article>
+{%- endmacro %}
+
+{# Name as used in a given season. `fallback` true = that season had no team name, manager display name shown. #}
+{% macro sname(name, fallback=false) -%}{{ name }}{% if fallback %}<span class="name-fallback" title="No team name was set in Sleeper that season; the manager's display name is shown"> (display name)</span>{% endif %}{%- endmacro %}

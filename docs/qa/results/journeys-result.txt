@@ -1,0 +1,43 @@
+J1 manager: this week -> box score -> player -> that player's trade -> other franchise
+  PASS: homepage week scoreboard has 6 cards (6 expected)
+  click 1: scoreboard card (whole card) -> /seasons/2026/week-12/roster-5-vs-roster-12.html
+  click 2: player in lineup -> /players/3294.html
+  click 3: player timeline: Trade record -> /trades/1385044664188407808.html
+  click 4: franchise in trade card -> /franchises/4.html
+  PASS: reached a franchise page via a player's trade in 4 clicks from the homepage (page: /franchises/4.html)
+  PASS: <= 5 clicks (4)
+J2 fan: 2025 champion path -> bracket -> final -> top player
+  click 1: champion section: 2025 bracket -> /championships.html
+  bracket anchor in view: #season-2025; final link: /seasons/2025/week-17/roster-1-vs-roster-8.html
+  click 2: bracket: championship game -> /seasons/2025/week-17/roster-1-vs-roster-8.html
+  click 3: Top starter callout (Bijan Robinson) -> /players/9509.html
+  PASS: player page 'Bijan Robinson' reached in 3 clicks
+J3 rivalry: rivalries -> pair -> past meetings -> specific game
+  click 1: homepage: Rivalries link -> /rivalries.html
+  click 2: a pair (meetings) -> /rivalries/1-vs-2.html
+  rivalry header record: 4–2
+  click 3: a past meeting card -> /seasons/2023/week-8/roster-1-vs-roster-2.html
+  PASS: specific game reached in 3 clicks
+J4 draft research: drafts -> 2025 board filtered -> pick -> player -> franchise; Back restores state
+  click 1: homepage: Drafts link -> /drafts/index.html
+  click 2: 2025 draft card -> /drafts/2025.html
+  filters set: pos=RB, round=1 -> "Showing 6 of 60", url ?pos=RB&round=1
+  sorted by Franchise (aria-sort=ascending), url ?pos=RB&round=1&sort=2%3Aascending, scrollY=260
+  click 3: a pick's player -> /players/12504.html
+  player current franchise link: WatsOn Whacks Off
+  click 4: current franchise -> /franchises/12.html
+  after Back x2: {"url":"?pos=RB&round=1&sort=2%3Aascending","pos":"RB","rnd":"1","count":"Showing 6 of 60","y":260,"aria":"ascending"}
+  PASS: Back restores filters, count and sort
+  PASS: Back restores scroll position (260 -> 260)
+J4b trades: filter season/franchise, open trade, Back
+  deep-link ?season=2025 -> selects 2025, -> "Showing 28 of 126"
+  after Back: {"s":"2025","f":"","c":"Showing 28 of 126","y":500}
+  PASS: Back restores trade filters
+  PASS: Back restores scroll (500 -> 500)
+J5 mobile (390px): standings PF/PA, then search a player
+  tap 1: quick link 'Standings' -> hash #standings
+  PASS: PA column reachable by sideways scroll inside the table ({"scrollable":true,"paVisible":true,"pageOverflow":false})
+  tap/type: search 'Bonitto' (1 options) -> /players/8280.html
+  PASS: reached Nik Bonitto profile; header (sticky) visible: sticky
+
+JOURNEY CHECKS: 11/11 passed

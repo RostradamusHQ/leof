@@ -1,0 +1,42 @@
+{
+  "draft_id": "986064786611904512",
+  "type": "snake",
+  "status": "complete",
+  "season": "2023",
+  "season_type": "regular",
+  "league_id": "986064785181601792",
+  "start_time": 1690754413726,
+  "last_picked": 1691102705929,
+  "created": 1689458674613,
+  "settings": {
+    "alpha_sort": 0,
+    "autopause_enabled": 1,
+    "autopause_end_time": 600,
+    "autopause_start_time": 240,
+    "autostart": 0,
+    "cpu_autopick": 1,
+    "enforce_position_limits": 1,
+    "nomination_timer": 60,
+    "pick_timer": 28800,
+    "player_type": 0,
+    "reversal_round": 0,
+    "rounds": 33,
+    "slots_bn": 16,
+    "slots_db": 1,
+    "slots_dl": 1,
+    "slots_flex": 2,
+    "slots_idp_flex": 1,
+    "slots_lb": 1,
+    "slots_qb": 1,
+    "slots_rb": 2,
+    "slots_super_flex": 1,
+    "slots_te": 1,
+    "slots_wr": 2,
+    "teams": 12
+  },
+  "metadata": {
+    "name": "The League of Extraordinary Footballers",
+    "scoring_type": "idp",
+    "description": ""
+  }
+}

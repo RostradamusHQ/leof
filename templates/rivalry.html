@@ -1,0 +1,69 @@
+{% extends "page.html" %}
+{% from "macros.html" import logo %}
+{% from "components.html" import chip, crumbs, vs_shield, match_card, method_note %}
+{% block body_class %}tier-competitive{% endblock %}
+{% block crumbs %}{% set cur_a = pair.team_a or pair.display_a %}{% set cur_b = pair.team_b or pair.display_b %}{{ crumbs([('Home', base ~ 'index.html'), ('Rivalries', base ~ 'rivalries.html'), (cur_a ~ ' vs ' ~ cur_b, None)]) }}{% endblock %}
+{% block page_header %}{% endblock %}
+{% block page %}
+{% set fa = franchises[pair.roster_a] %}{% set fb = franchises[pair.roster_b] %}{% set cur_a = pair.team_a or pair.display_a %}{% set cur_b = pair.team_b or pair.display_b %}
+{% set tot = pair.wins_a + pair.wins_b + pair.ties %}
+<header class="rivalry-head">
+  <a class="rv-team" href="{{ base }}franchises/{{ pair.roster_a }}.html">{{ logo(fa, 96, base) }}<span class="rv-name">{{ pair.team_a or pair.display_a }}</span>{% if pair.display_a|lower != (pair.team_a or pair.display_a)|lower %}<span class="rv-mgr">{{ pair.display_a }}</span>{% endif %}</a>
+  <div class="rv-mid">
+    {{ vs_shield(72) }}
+    <p class="rv-record" aria-label="Regular-season series: {{ pair.display_a }} {{ pair.wins_a }}, {{ pair.display_b }} {{ pair.wins_b }}{% if pair.ties %}, {{ pair.ties }} ties{% endif %}"><span class="{{ 'lead' if pair.wins_a > pair.wins_b }}">{{ pair.wins_a }}</span><span class="dash">–</span><span class="{{ 'lead' if pair.wins_b > pair.wins_a }}">{{ pair.wins_b }}</span>{% if pair.ties %}<span class="dash">–</span><span>{{ pair.ties }}</span>{% endif %}</p>
+    {% if tot %}<div class="rv-bar" aria-hidden="true"><i class="a" style="width:{{ (pair.wins_a / tot * 100)|round(1) }}%"></i><i class="t" style="width:{{ (pair.ties / tot * 100)|round(1) }}%"></i><i class="b" style="width:{{ (pair.wins_b / tot * 100)|round(1) }}%"></i></div>{% endif %}
+    <p class="rv-cap">Regular-season series, all years · {{ pair.games }} games</p>
+  </div>
+  <a class="rv-team" href="{{ base }}franchises/{{ pair.roster_b }}.html">{{ logo(fb, 96, base) }}<span class="rv-name">{{ pair.team_b or pair.display_b }}</span>{% if pair.display_b|lower != (pair.team_b or pair.display_b)|lower %}<span class="rv-mgr">{{ pair.display_b }}</span>{% endif %}</a>
+</header>
+<h1 class="page-title rv-title">{{ cur_a }} vs {{ cur_b }}</h1>
+<section class="section tier-analytical rivalry-stats" aria-labelledby="rs-h">
+  <div class="sec-head"><h2 id="rs-h">Rivalry summary</h2><span class="label-calc">Calculated by LOEF</span></div>
+  <p class="lede">From official Sleeper results of scored paired games. “All meetings” includes playoffs; {{ rstats.n_all }} meetings ({{ rstats.n_regular }} regular season, {{ rstats.n_playoff }} playoff).</p>
+  <div class="table-wrap" tabindex="0"><table class="data rivalry-table">
+    <thead><tr><th>Measure</th><th class="num">{{ pair.team_a or pair.display_a }}</th><th class="num">{{ pair.team_b or pair.display_b }}</th></tr></thead>
+    <tbody>
+      {% set sa = rstats.all[pair.roster_a] %}{% set sb = rstats.all[pair.roster_b] %}
+      {% set ra = rstats.regular[pair.roster_a] %}{% set rb = rstats.regular[pair.roster_b] %}
+      <tr><td>Record, all meetings</td><td class="num">{{ sa.wins }}–{{ sa.losses }}{% if sa.ties %}–{{ sa.ties }}{% endif %}</td><td class="num">{{ sb.wins }}–{{ sb.losses }}{% if sb.ties %}–{{ sb.ties }}{% endif %}</td></tr>
+      <tr><td>Win %, all meetings</td><td class="num">{% if sa.win_pct is not none %}{{ '%.1f'|format(sa.win_pct * 100) }}%{% else %}—{% endif %}</td><td class="num">{% if sb.win_pct is not none %}{{ '%.1f'|format(sb.win_pct * 100) }}%{% else %}—{% endif %}</td></tr>
+      <tr><td>Win %, regular season</td><td class="num">{% if ra.win_pct is not none %}{{ '%.1f'|format(ra.win_pct * 100) }}%{% else %}—{% endif %}</td><td class="num">{% if rb.win_pct is not none %}{{ '%.1f'|format(rb.win_pct * 100) }}%{% else %}—{% endif %}</td></tr>
+      <tr><td>Longest winning streak</td><td class="num">{{ sa.longest_streak }}</td><td class="num">{{ sb.longest_streak }}</td></tr>
+      <tr><td>Current winning streak</td><td class="num">{{ sa.current_streak }}</td><td class="num">{{ sb.current_streak }}</td></tr>
+      <tr><td>Average margin of victory</td><td class="num">{% if sa.avg_margin is not none %}{{ '%.2f'|format(sa.avg_margin) }} <small>({{ sa.win_count_for_margin }} win{{ 's' if sa.win_count_for_margin != 1 }})</small>{% else %}—{% endif %}</td><td class="num">{% if sb.avg_margin is not none %}{{ '%.2f'|format(sb.avg_margin) }} <small>({{ sb.win_count_for_margin }} win{{ 's' if sb.win_count_for_margin != 1 }})</small>{% else %}—{% endif %}</td></tr>
+    </tbody>
+  </table></div>
+  {% if rstats.notable %}
+  <h3>Notable meetings</h3>
+  <ul class="notable-list">
+    {% for label, g, note in rstats.notable %}
+    <li><span class="nl-label">{{ label }}</span>
+      <a href="{{ base }}{{ g.path }}">{{ g.season }} week {{ g.week }}{% if g.kind == 'playoff' %} (playoffs){% endif %}</a>:
+      {{ g.team_a }} {{ '%.2f'|format(g.points_a) }}–{{ '%.2f'|format(g.points_b) }} {{ g.team_b }} <small>· {{ note }}</small></li>
+    {% endfor %}
+    {% if rstats.playoff_games %}
+    <li><span class="nl-label">Playoff meetings</span>
+      {% for g in rstats.playoff_games %}<a href="{{ base }}{{ g.path }}">{{ g.season }} week {{ g.week }}</a>{% if g.is_championship %} (championship){% endif %}{% if not loop.last %} · {% endif %}{% endfor %}</li>
+    {% endif %}
+  </ul>
+  {% endif %}
+  {% call method_note('How these rivalry numbers are calculated') %}
+    <p>Win % = (wins + ½ × ties) ÷ games. A streak is consecutive wins in date order; a tie or loss ends it. The current streak counts back from the most recent meeting. Average margin of victory = the mean of (own points − opponent points) over the games that side won. Names on meeting cards are the names used in that season.</p>
+  {% endcall %}
+</section>
+
+{% for kind, label, rows in meetings %}
+  <section class="section" aria-labelledby="m-{{ kind }}">
+  <h2 id="m-{{ kind }}">{{ label }} meetings</h2>
+  {% if rows %}
+  <div class="scoreboard">
+  {% for g in rows %}{{ match_card(g, franchises, base, g.season ~ ' · Week ' ~ g.week) }}{% endfor %}
+  </div>
+  {% else %}
+  <p class="caveat">No {{ label.lower() }} meetings are on file.</p>
+  {% endif %}
+  </section>
+{% endfor %}
+<p class="sec-link-row"><a href="{{ base }}rivalries.html">All rivalries</a></p>
+{% endblock %}

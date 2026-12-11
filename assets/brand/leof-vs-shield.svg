@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 56" width="48" height="56" role="img" aria-label="Versus">
+<title>Versus</title>
+<path d="M24 1.5 45.5 9v19.5c0 14-9.4 22.4-21.5 26.5C11.9 50.9 2.5 42.5 2.5 28.5V9Z" fill="#e6b83c"/>
+<path d="M24 5 42 11v17.2c0 11.9-7.8 19.1-18 22.8C13.8 47.300 6 40.100 6 28.200V11Z" fill="#2b1b4a" stroke="#f5cf63" stroke-width="1"/>
+<path d="M16.500 15.500 19.500 11.500 24 15 28.500 11.500 31.500 15.500Z" fill="#f5cf63"/>
+<text x="24" y="38" text-anchor="middle" font-family="Cinzel,Georgia,serif" font-size="17" font-weight="800" fill="#fbf8f0" letter-spacing="0.5">VS</text>
+</svg>

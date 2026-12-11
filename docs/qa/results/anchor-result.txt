@@ -1,0 +1,11 @@
+PASS  1440px /championships.html#season-2024  header(sticky) bottom=80  heading "Rostradamus" top=145
+PASS  1440px /championships.html#season-2025  header(sticky) bottom=80  heading "Forgot About Trey" top=145
+PASS  1440px /index.html#standings  header(sticky) bottom=80  heading "Standings" top=150
+PASS  1440px /index.html#watch  header(sticky) bottom=80  heading "Playoff Watch Calculated by LEOF" top=109
+PASS  1440px /seasons/2025.html#weeks  header(sticky) bottom=80  heading "Weekly results" top=119
+PASS  1440px /seasons/2025.html#bracket  header(sticky) bottom=80  heading "Playoff bracket" top=118
+PASS  1440px /franchises/8.html#name-history  header(sticky) bottom=80  heading "Name history" top=119
+PASS  390px /index.html#standings  header(sticky) bottom=120  heading "Standings" top=190
+PASS  390px /championships.html#season-2023  header(sticky) bottom=120  heading "WatsOn Whacks Off" top=178
+PASS  768px /franchises/8.html#trades  header(sticky) bottom=120  heading "Completed trades" top=152
+SUMMARY: 10/10 anchor jumps leave the heading below the sticky header

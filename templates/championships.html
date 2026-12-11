@@ -1,0 +1,65 @@
+{% extends "page.html" %}
+{% from "macros.html" import logo, playoff_tree %}
+{% block body_class %}tier-ceremonial{% endblock %}
+{% block page %}
+{% set completed = champions | selectattr('status', 'equalto', 'complete') | list | reverse %}
+{% set pending = champions | selectattr('provisional') | list %}
+{% for c in completed %}
+  {% if c.tree and (c.status == 'complete' or c.provisional) %}
+  <section class="section" id="season-{{ c.season }}">
+    <p class="kicker">{% if c.provisional %}In progress{% else %}{{ c.season }} champion{% endif %}</p>
+    <h2>
+      {% if c.champion %}
+        <a href="{{ base }}franchises/{{ c.champion.roster_id }}.html">{{ c.champion.team_name or c.champion.display_name }}</a>
+      {% else %}
+        {{ c.season }} playoffs
+      {% endif %}
+    </h2>
+    {{ playoff_tree(c.tree, franchises, base) }}
+    {% if c.status == 'complete' %}
+    <div class="podium">
+      <div class="panel">
+        <h3>Champion</h3>
+        <p>{{ logo(franchises[c.champion.roster_id], 48, base) }}
+          <a href="{{ base }}franchises/{{ c.champion.roster_id }}.html">{{ c.champion.team_name or c.champion.display_name }}</a><br>
+          {{ c.champion.display_name }}
+          {% if c.championship_matchup_path %}<br><a href="{{ base }}{{ c.championship_matchup_path }}">Championship box score</a>{% endif %}
+        </p>
+      </div>
+      <div class="panel">
+        <h3>Runner-up</h3>
+        {% if c.runner_up %}
+        <p>{{ logo(franchises[c.runner_up.roster_id], 48, base) }}
+          <a href="{{ base }}franchises/{{ c.runner_up.roster_id }}.html">{{ c.runner_up.team_name or c.runner_up.display_name }}</a><br>
+          {{ c.runner_up.display_name }}</p>
+        {% endif %}
+      </div>
+      <div class="panel">
+        <h3>Third place</h3>
+        {% if c.third_place %}
+        <p>{{ logo(franchises[c.third_place.roster_id], 48, base) }}
+          <a href="{{ base }}franchises/{{ c.third_place.roster_id }}.html">{{ c.third_place.team_name or c.third_place.display_name }}</a><br>
+          {{ c.third_place.display_name }}</p>
+        {% endif %}
+      </div>
+    </div>
+    {% if c.consolation_winner %}
+    <p class="caveat">Consolation (losers-bracket) winner: <a href="{{ base }}franchises/{{ c.consolation_winner.roster_id }}.html">{{ c.consolation_winner.display_name }}</a> — not the league championship.</p>
+    {% endif %}
+    {% endif %}
+    <p><a href="{{ base }}seasons/{{ c.season }}.html">{{ c.season }} season ledger</a></p>
+  </section>
+  {% endif %}
+{% endfor %}
+{% for c in pending %}
+  {% if c.tree %}
+  <section class="section" id="season-{{ c.season }}">
+    <p class="kicker">In progress</p>
+    <h2>{{ c.season }} playoffs</h2>
+    {{ playoff_tree(c.tree, franchises, base) }}
+    <p><a href="{{ base }}seasons/{{ c.season }}.html">{{ c.season }} season ledger</a></p>
+  </section>
+  {% endif %}
+{% endfor %}
+<p class="caveat">Titles are taken from the Sleeper winners-bracket championship game (place = 1), confirmed against league metadata for completed seasons.</p>
+{% endblock %}

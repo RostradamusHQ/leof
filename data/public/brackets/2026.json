@@ -1,0 +1,957 @@
+{
+  "season": "2026",
+  "league_id": "1312484971373412352",
+  "status": "in_season",
+  "champion_roster_id": null,
+  "runner_up_roster_id": null,
+  "third_place_roster_id": null,
+  "champion": null,
+  "runner_up": null,
+  "third_place": null,
+  "consolation_winner": null,
+  "metadata_latest_league_winner_roster_id": "8",
+  "winners_bracket": [
+    {
+      "m": 1,
+      "r": 1,
+      "l": null,
+      "w": null,
+      "t1": 11,
+      "t2": 7,
+      "week": 15,
+      "played": false,
+      "matchup_id": null,
+      "matchup_path": null,
+      "margin": null,
+      "t1_points": null,
+      "t2_points": null,
+      "t1_seed": 4,
+      "t2_seed": 5,
+      "t1_is_bye": false,
+      "t2_is_bye": false
+    },
+    {
+      "m": 2,
+      "r": 1,
+      "l": null,
+      "w": null,
+      "t1": 3,
+      "t2": 8,
+      "week": 15,
+      "played": false,
+      "matchup_id": null,
+      "matchup_path": null,
+      "margin": null,
+      "t1_points": null,
+      "t2_points": null,
+      "t1_seed": 6,
+      "t2_seed": 3,
+      "t1_is_bye": false,
+      "t2_is_bye": false
+    },
+    {
+      "m": 3,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": 6,
+      "t2": null,
+      "t2_from": {
+        "w": 1
+      },
+      "week": 16,
+      "played": false,
+      "matchup_id": null,
+      "matchup_path": null,
+      "margin": null,
+      "t1_points": null,
+      "t2_points": null,
+      "t1_seed": 1,
+      "t2_seed": null,
+      "t1_is_bye": true,
+      "t2_is_bye": false
+    },
+    {
+      "m": 4,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": 2,
+      "t2": null,
+      "t2_from": {
+        "w": 2
+      },
+      "week": 16,
+      "played": false,
+      "matchup_id": null,
+      "matchup_path": null,
+      "margin": null,
+      "t1_points": null,
+      "t2_points": null,
+      "t1_seed": 2,
+      "t2_seed": null,
+      "t1_is_bye": true,
+      "t2_is_bye": false
+    },
+    {
+      "m": 5,
+      "p": 5,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": null,
+      "t2": null,
+      "t2_from": {
+        "l": 2
+      },
+      "t1_from": {
+        "l": 1
+      },
+      "week": 16,
+      "played": false,
+      "matchup_id": null,
+      "matchup_path": null,
+      "margin": null,
+      "t1_points": null,
+      "t2_points": null,
+      "t1_seed": null,
+      "t2_seed": null,
+      "t1_is_bye": false,
+      "t2_is_bye": false
+    },
+    {
+      "m": 6,
+      "p": 1,
+      "r": 3,
+      "l": null,
+      "w": null,
+      "t1": null,
+      "t2": null,
+      "t2_from": {
+        "w": 4
+      },
+      "t1_from": {
+        "w": 3
+      },
+      "week": 17,
+      "played": false,
+      "matchup_id": null,
+      "matchup_path": null,
+      "margin": null,
+      "t1_points": null,
+      "t2_points": null,
+      "t1_seed": null,
+      "t2_seed": null,
+      "t1_is_bye": false,
+      "t2_is_bye": false
+    },
+    {
+      "m": 7,
+      "p": 3,
+      "r": 3,
+      "l": null,
+      "w": null,
+      "t1": null,
+      "t2": null,
+      "t2_from": {
+        "l": 4
+      },
+      "t1_from": {
+        "l": 3
+      },
+      "week": 17,
+      "played": false,
+      "matchup_id": null,
+      "matchup_path": null,
+      "margin": null,
+      "t1_points": null,
+      "t2_points": null,
+      "t1_seed": null,
+      "t2_seed": null,
+      "t1_is_bye": false,
+      "t2_is_bye": false
+    }
+  ],
+  "losers_bracket": [
+    {
+      "m": 1,
+      "r": 1,
+      "l": null,
+      "w": null,
+      "t1": 9,
+      "t2": 10,
+      "t1_display_name": "BallzDeepnTDs",
+      "t1_team_name": "GraveDiggers",
+      "t2_display_name": "Amused2death",
+      "t2_team_name": null
+    },
+    {
+      "m": 2,
+      "r": 1,
+      "l": null,
+      "w": null,
+      "t1": 12,
+      "t2": 1,
+      "t1_display_name": "hillzi420",
+      "t1_team_name": "WatsOn Whacks Off",
+      "t2_display_name": "Rostradamus",
+      "t2_team_name": "Rostradamus"
+    },
+    {
+      "m": 3,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": 5,
+      "t2": null,
+      "t2_from": {
+        "w": 1
+      },
+      "t1_display_name": "OwenK15",
+      "t1_team_name": "The Good Guys"
+    },
+    {
+      "m": 4,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": 4,
+      "t2": null,
+      "t2_from": {
+        "w": 2
+      },
+      "t1_display_name": "Natrixxx",
+      "t1_team_name": "Natrix Reloaded"
+    },
+    {
+      "p": 5,
+      "m": 5,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": null,
+      "t2": null,
+      "t2_from": {
+        "l": 2
+      },
+      "t1_from": {
+        "l": 1
+      }
+    },
+    {
+      "p": 1,
+      "m": 6,
+      "r": 3,
+      "l": null,
+      "w": null,
+      "t1": null,
+      "t2": null,
+      "t2_from": {
+        "w": 4
+      },
+      "t1_from": {
+        "w": 3
+      }
+    },
+    {
+      "p": 3,
+      "m": 7,
+      "r": 3,
+      "l": null,
+      "w": null,
+      "t1": null,
+      "t2": null,
+      "t2_from": {
+        "l": 4
+      },
+      "t1_from": {
+        "l": 3
+      }
+    }
+  ],
+  "tree": {
+    "season": "2026",
+    "provisional": true,
+    "layout": "six_team_byes",
+    "settings": {
+      "playoff_teams": 6,
+      "playoff_week_start": 15,
+      "playoff_type": 1,
+      "playoff_round_type": 0,
+      "playoff_seed_type": 0,
+      "last_scored_leg": 13
+    },
+    "derivation": {
+      "source": "Sleeper winners_bracket plus league settings and scored week 15–17 pairings.",
+      "playoff_teams": 6,
+      "playoff_week_start": 15,
+      "playoff_type": 1,
+      "playoff_round_type": 0,
+      "playoff_seed_type": 0,
+      "layout": "six_team_byes",
+      "seeds": "Seeds are regular-season standing ranks 1 through playoff_teams (sort: wins, ties, official PF). playoff_seed_type is 0 in every Sleeper season on file; no other seed key is present.",
+      "byes": "A side is a bye when it has no t1_from/t2_from and that roster does not appear in an earlier title-path winners_bracket game.",
+      "feeders": "Semifinal and final pairings follow t1_from/t2_from (w = winner of match m, l = loser of match m). They are not assumed from seed numbers, so a reseed would be reflected automatically.",
+      "scores": "Scores attach only when a scored paired matchup in a playoff week contains both rosters, and only for weeks at or before last_scored_leg. Unscored 0–0 placeholders are ignored.",
+      "provisional": true
+    },
+    "seeds": [
+      {
+        "seed": 1,
+        "roster_id": 6,
+        "display_name": "KcBlaze7",
+        "team_name": "Blaze World",
+        "record": "10-3-0",
+        "fpts": 2138.8,
+        "bye": true
+      },
+      {
+        "seed": 2,
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "Get ARich or Die Trying",
+        "record": "10-3-0",
+        "fpts": 2050.51,
+        "bye": true
+      },
+      {
+        "seed": 3,
+        "roster_id": 8,
+        "display_name": "KalCraig",
+        "team_name": "Forgot About Trey",
+        "record": "9-4-0",
+        "fpts": 2234.95,
+        "bye": false
+      },
+      {
+        "seed": 4,
+        "roster_id": 11,
+        "display_name": "jasonsmith6",
+        "team_name": "In it tua win it",
+        "record": "8-5-0",
+        "fpts": 2031.39,
+        "bye": false
+      },
+      {
+        "seed": 5,
+        "roster_id": 7,
+        "display_name": "Karnak",
+        "team_name": "Joe Buck Yourself",
+        "record": "8-5-0",
+        "fpts": 1905.16,
+        "bye": false
+      },
+      {
+        "seed": 6,
+        "roster_id": 3,
+        "display_name": "JofaGarv77",
+        "team_name": "Dike Dynasty",
+        "record": "7-6-0",
+        "fpts": 2079.34,
+        "bye": false
+      }
+    ],
+    "columns": [
+      {
+        "key": "quarterfinals",
+        "label": "Quarterfinals",
+        "week": 15,
+        "games": [
+          {
+            "m": 1,
+            "r": 1,
+            "p": null,
+            "label": "Quarterfinals",
+            "week": 15,
+            "played": false,
+            "matchup_id": null,
+            "matchup_path": null,
+            "top": {
+              "roster_id": 11,
+              "seed": 4,
+              "display_name": "jasonsmith6",
+              "team_name": "In it tua win it",
+              "points": null,
+              "is_winner": false,
+              "is_loser": false,
+              "is_bye": false,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "bottom": {
+              "roster_id": 7,
+              "seed": 5,
+              "display_name": "Karnak",
+              "team_name": "Joe Buck Yourself",
+              "points": null,
+              "is_winner": false,
+              "is_loser": false,
+              "is_bye": false,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "t1": {
+              "roster_id": 11,
+              "seed": 4,
+              "display_name": "jasonsmith6",
+              "team_name": "In it tua win it",
+              "points": null,
+              "is_winner": false,
+              "is_loser": false,
+              "is_bye": false,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "t2": {
+              "roster_id": 7,
+              "seed": 5,
+              "display_name": "Karnak",
+              "team_name": "Joe Buck Yourself",
+              "points": null,
+              "is_winner": false,
+              "is_loser": false,
+              "is_bye": false,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "winner_roster_id": null,
+            "loser_roster_id": null,
+            "margin": null,
+            "caption": "Quarterfinals: No. 4 In it tua win it vs No. 5 Joe Buck Yourself (not yet played).",
+            "t1_from": null,
+            "t2_from": null,
+            "is_championship": false,
+            "is_third_place": false,
+            "preview_starters": null
+          },
+          {
+            "m": 2,
+            "r": 1,
+            "p": null,
+            "label": "Quarterfinals",
+            "week": 15,
+            "played": false,
+            "matchup_id": null,
+            "matchup_path": null,
+            "top": {
+              "roster_id": 8,
+              "seed": 3,
+              "display_name": "KalCraig",
+              "team_name": "Forgot About Trey",
+              "points": null,
+              "is_winner": false,
+              "is_loser": false,
+              "is_bye": false,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "bottom": {
+              "roster_id": 3,
+              "seed": 6,
+              "display_name": "JofaGarv77",
+              "team_name": "Dike Dynasty",
+              "points": null,
+              "is_winner": false,
+              "is_loser": false,
+              "is_bye": false,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "t1": {
+              "roster_id": 3,
+              "seed": 6,
+              "display_name": "JofaGarv77",
+              "team_name": "Dike Dynasty",
+              "points": null,
+              "is_winner": false,
+              "is_loser": false,
+              "is_bye": false,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "t2": {
+              "roster_id": 8,
+              "seed": 3,
+              "display_name": "KalCraig",
+              "team_name": "Forgot About Trey",
+              "points": null,
+              "is_winner": false,
+              "is_loser": false,
+              "is_bye": false,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "winner_roster_id": null,
+            "loser_roster_id": null,
+            "margin": null,
+            "caption": "Quarterfinals: No. 6 Dike Dynasty vs No. 3 Forgot About Trey (not yet played).",
+            "t1_from": null,
+            "t2_from": null,
+            "is_championship": false,
+            "is_third_place": false,
+            "preview_starters": null
+          }
+        ]
+      },
+      {
+        "key": "semifinals",
+        "label": "Semifinals",
+        "week": 16,
+        "games": [
+          {
+            "m": 3,
+            "r": 2,
+            "p": null,
+            "label": "Semifinals",
+            "week": 16,
+            "played": false,
+            "matchup_id": null,
+            "matchup_path": null,
+            "top": {
+              "roster_id": 6,
+              "seed": 1,
+              "display_name": "KcBlaze7",
+              "team_name": "Blaze World",
+              "points": null,
+              "is_winner": false,
+              "is_loser": false,
+              "is_bye": true,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "bottom": {
+              "roster_id": null,
+              "seed": null,
+              "display_name": null,
+              "team_name": null,
+              "points": null,
+              "is_winner": false,
+              "is_loser": false,
+              "is_bye": false,
+              "is_tbd": true,
+              "from_label": "Winner of quarterfinals"
+            },
+            "t1": {
+              "roster_id": 6,
+              "seed": 1,
+              "display_name": "KcBlaze7",
+              "team_name": "Blaze World",
+              "points": null,
+              "is_winner": false,
+              "is_loser": false,
+              "is_bye": true,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "t2": {
+              "roster_id": null,
+              "seed": null,
+              "display_name": null,
+              "team_name": null,
+              "points": null,
+              "is_winner": false,
+              "is_loser": false,
+              "is_bye": false,
+              "is_tbd": true,
+              "from_label": "Winner of quarterfinals"
+            },
+            "winner_roster_id": null,
+            "loser_roster_id": null,
+            "margin": null,
+            "caption": "No. 1 Blaze World received a first-round bye and awaits Winner of quarterfinals in the semifinals.",
+            "t1_from": null,
+            "t2_from": {
+              "w": 1
+            },
+            "is_championship": false,
+            "is_third_place": false,
+            "preview_starters": null
+          },
+          {
+            "m": 4,
+            "r": 2,
+            "p": null,
+            "label": "Semifinals",
+            "week": 16,
+            "played": false,
+            "matchup_id": null,
+            "matchup_path": null,
+            "top": {
+              "roster_id": 2,
+              "seed": 2,
+              "display_name": "Odog689",
+              "team_name": "Get ARich or Die Trying",
+              "points": null,
+              "is_winner": false,
+              "is_loser": false,
+              "is_bye": true,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "bottom": {
+              "roster_id": null,
+              "seed": null,
+              "display_name": null,
+              "team_name": null,
+              "points": null,
+              "is_winner": false,
+              "is_loser": false,
+              "is_bye": false,
+              "is_tbd": true,
+              "from_label": "Winner of quarterfinals"
+            },
+            "t1": {
+              "roster_id": 2,
+              "seed": 2,
+              "display_name": "Odog689",
+              "team_name": "Get ARich or Die Trying",
+              "points": null,
+              "is_winner": false,
+              "is_loser": false,
+              "is_bye": true,
+              "is_tbd": false,
+              "from_label": null
+            },
+            "t2": {
+              "roster_id": null,
+              "seed": null,
+              "display_name": null,
+              "team_name": null,
+              "points": null,
+              "is_winner": false,
+              "is_loser": false,
+              "is_bye": false,
+              "is_tbd": true,
+              "from_label": "Winner of quarterfinals"
+            },
+            "winner_roster_id": null,
+            "loser_roster_id": null,
+            "margin": null,
+            "caption": "No. 2 Get ARich or Die Trying received a first-round bye and awaits Winner of quarterfinals in the semifinals.",
+            "t1_from": null,
+            "t2_from": {
+              "w": 2
+            },
+            "is_championship": false,
+            "is_third_place": false,
+            "preview_starters": null
+          }
+        ]
+      }
+    ],
+    "championship": {
+      "m": 6,
+      "r": 3,
+      "p": 1,
+      "label": "Championship",
+      "week": 17,
+      "played": false,
+      "matchup_id": null,
+      "matchup_path": null,
+      "top": {
+        "roster_id": null,
+        "seed": null,
+        "display_name": null,
+        "team_name": null,
+        "points": null,
+        "is_winner": false,
+        "is_loser": false,
+        "is_bye": false,
+        "is_tbd": true,
+        "from_label": "Winner of semifinals"
+      },
+      "bottom": {
+        "roster_id": null,
+        "seed": null,
+        "display_name": null,
+        "team_name": null,
+        "points": null,
+        "is_winner": false,
+        "is_loser": false,
+        "is_bye": false,
+        "is_tbd": true,
+        "from_label": "Winner of semifinals"
+      },
+      "t1": {
+        "roster_id": null,
+        "seed": null,
+        "display_name": null,
+        "team_name": null,
+        "points": null,
+        "is_winner": false,
+        "is_loser": false,
+        "is_bye": false,
+        "is_tbd": true,
+        "from_label": "Winner of semifinals"
+      },
+      "t2": {
+        "roster_id": null,
+        "seed": null,
+        "display_name": null,
+        "team_name": null,
+        "points": null,
+        "is_winner": false,
+        "is_loser": false,
+        "is_bye": false,
+        "is_tbd": true,
+        "from_label": "Winner of semifinals"
+      },
+      "winner_roster_id": null,
+      "loser_roster_id": null,
+      "margin": null,
+      "caption": "Championship: Winner of semifinals vs Winner of semifinals (not yet played).",
+      "t1_from": {
+        "w": 3
+      },
+      "t2_from": {
+        "w": 4
+      },
+      "is_championship": true,
+      "is_third_place": false,
+      "preview_starters": null
+    },
+    "third_place": {
+      "m": 7,
+      "r": 3,
+      "p": 3,
+      "label": "Third-place game",
+      "week": 17,
+      "played": false,
+      "matchup_id": null,
+      "matchup_path": null,
+      "top": {
+        "roster_id": null,
+        "seed": null,
+        "display_name": null,
+        "team_name": null,
+        "points": null,
+        "is_winner": false,
+        "is_loser": false,
+        "is_bye": false,
+        "is_tbd": true,
+        "from_label": "Loser of semifinals"
+      },
+      "bottom": {
+        "roster_id": null,
+        "seed": null,
+        "display_name": null,
+        "team_name": null,
+        "points": null,
+        "is_winner": false,
+        "is_loser": false,
+        "is_bye": false,
+        "is_tbd": true,
+        "from_label": "Loser of semifinals"
+      },
+      "t1": {
+        "roster_id": null,
+        "seed": null,
+        "display_name": null,
+        "team_name": null,
+        "points": null,
+        "is_winner": false,
+        "is_loser": false,
+        "is_bye": false,
+        "is_tbd": true,
+        "from_label": "Loser of semifinals"
+      },
+      "t2": {
+        "roster_id": null,
+        "seed": null,
+        "display_name": null,
+        "team_name": null,
+        "points": null,
+        "is_winner": false,
+        "is_loser": false,
+        "is_bye": false,
+        "is_tbd": true,
+        "from_label": "Loser of semifinals"
+      },
+      "winner_roster_id": null,
+      "loser_roster_id": null,
+      "margin": null,
+      "caption": "Third-place game: Loser of semifinals vs Loser of semifinals (not yet played).",
+      "t1_from": {
+        "l": 3
+      },
+      "t2_from": {
+        "l": 4
+      },
+      "is_championship": false,
+      "is_third_place": true,
+      "preview_starters": null
+    },
+    "champion": null,
+    "captions": [
+      "No. 1 Blaze World received a first-round bye.",
+      "No. 2 Get ARich or Die Trying received a first-round bye.",
+      "Quarterfinals: No. 4 In it tua win it vs No. 5 Joe Buck Yourself (not yet played).",
+      "Quarterfinals: No. 6 Dike Dynasty vs No. 3 Forgot About Trey (not yet played).",
+      "Third-place game: Loser of semifinals vs Loser of semifinals (not yet played).",
+      "Championship: Winner of semifinals vs Winner of semifinals (not yet played)."
+    ],
+    "scored_winners_bracket": [
+      {
+        "m": 1,
+        "r": 1,
+        "l": null,
+        "w": null,
+        "t1": 11,
+        "t2": 7,
+        "week": 15,
+        "played": false,
+        "matchup_id": null,
+        "matchup_path": null,
+        "margin": null,
+        "t1_points": null,
+        "t2_points": null,
+        "t1_seed": 4,
+        "t2_seed": 5,
+        "t1_is_bye": false,
+        "t2_is_bye": false
+      },
+      {
+        "m": 2,
+        "r": 1,
+        "l": null,
+        "w": null,
+        "t1": 3,
+        "t2": 8,
+        "week": 15,
+        "played": false,
+        "matchup_id": null,
+        "matchup_path": null,
+        "margin": null,
+        "t1_points": null,
+        "t2_points": null,
+        "t1_seed": 6,
+        "t2_seed": 3,
+        "t1_is_bye": false,
+        "t2_is_bye": false
+      },
+      {
+        "m": 3,
+        "r": 2,
+        "l": null,
+        "w": null,
+        "t1": 6,
+        "t2": null,
+        "t2_from": {
+          "w": 1
+        },
+        "week": 16,
+        "played": false,
+        "matchup_id": null,
+        "matchup_path": null,
+        "margin": null,
+        "t1_points": null,
+        "t2_points": null,
+        "t1_seed": 1,
+        "t2_seed": null,
+        "t1_is_bye": true,
+        "t2_is_bye": false
+      },
+      {
+        "m": 4,
+        "r": 2,
+        "l": null,
+        "w": null,
+        "t1": 2,
+        "t2": null,
+        "t2_from": {
+          "w": 2
+        },
+        "week": 16,
+        "played": false,
+        "matchup_id": null,
+        "matchup_path": null,
+        "margin": null,
+        "t1_points": null,
+        "t2_points": null,
+        "t1_seed": 2,
+        "t2_seed": null,
+        "t1_is_bye": true,
+        "t2_is_bye": false
+      },
+      {
+        "m": 5,
+        "p": 5,
+        "r": 2,
+        "l": null,
+        "w": null,
+        "t1": null,
+        "t2": null,
+        "t2_from": {
+          "l": 2
+        },
+        "t1_from": {
+          "l": 1
+        },
+        "week": 16,
+        "played": false,
+        "matchup_id": null,
+        "matchup_path": null,
+        "margin": null,
+        "t1_points": null,
+        "t2_points": null,
+        "t1_seed": null,
+        "t2_seed": null,
+        "t1_is_bye": false,
+        "t2_is_bye": false
+      },
+      {
+        "m": 6,
+        "p": 1,
+        "r": 3,
+        "l": null,
+        "w": null,
+        "t1": null,
+        "t2": null,
+        "t2_from": {
+          "w": 4
+        },
+        "t1_from": {
+          "w": 3
+        },
+        "week": 17,
+        "played": false,
+        "matchup_id": null,
+        "matchup_path": null,
+        "margin": null,
+        "t1_points": null,
+        "t2_points": null,
+        "t1_seed": null,
+        "t2_seed": null,
+        "t1_is_bye": false,
+        "t2_is_bye": false
+      },
+      {
+        "m": 7,
+        "p": 3,
+        "r": 3,
+        "l": null,
+        "w": null,
+        "t1": null,
+        "t2": null,
+        "t2_from": {
+          "l": 4
+        },
+        "t1_from": {
+          "l": 3
+        },
+        "week": 17,
+        "played": false,
+        "matchup_id": null,
+        "matchup_path": null,
+        "margin": null,
+        "t1_points": null,
+        "t2_points": null,
+        "t1_seed": null,
+        "t2_seed": null,
+        "t1_is_bye": false,
+        "t2_is_bye": false
+      }
+    ]
+  },
+  "provisional": true
+}

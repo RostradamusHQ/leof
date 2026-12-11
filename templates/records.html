@@ -1,0 +1,90 @@
+{% extends "page.html" %}
+{% block body_class %}tier-analytical{% endblock %}
+{% block page %}
+<section class="section">
+<p class="lede">{{ records.scope }} Player scoring leaders (official players_points in listed weeks) are on the <a href="{{ base }}players/leaders.html">leaders board</a>. {% if records.scope_note %}{{ records.scope_note }}{% endif %}</p>
+{% if records.single_season_most_wins %}
+<div class="grid-3">
+  <div class="panel">
+    <p class="kicker">Most regular-season wins, one year</p>
+    <p><strong><a href="{{ base }}franchises/{{ records.single_season_most_wins.roster_id }}.html">{{ records.single_season_most_wins.display_name }}</a></strong>
+      (<a href="{{ base }}seasons/{{ records.single_season_most_wins.season }}.html">{{ records.single_season_most_wins.season }}</a>)
+      {{ records.single_season_most_wins.wins }}–{{ records.single_season_most_wins.losses }}–{{ records.single_season_most_wins.ties }}</p>
+  </div>
+  <div class="panel">
+    <p class="kicker">Highest official season PF</p>
+    <p><strong><a href="{{ base }}franchises/{{ records.single_season_highest_pf.roster_id }}.html">{{ records.single_season_highest_pf.display_name }}</a></strong>
+      (<a href="{{ base }}seasons/{{ records.single_season_highest_pf.season }}.html">{{ records.single_season_highest_pf.season }}</a>)
+      {{ '%.2f'|format(records.single_season_highest_pf.fpts) }}</p>
+  </div>
+  <div class="panel">
+    <p class="kicker">Highest individual paired weekly score</p>
+    {% set hi = records.highest_individual_score or records.highest_paired_week_score %}
+    {% if hi %}
+    <p><strong><a href="{{ base }}franchises/{{ hi.roster_id }}.html">{{ hi.display_name }}</a></strong>
+      ({% if hi.path %}<a href="{{ base }}{{ hi.path }}">{{ hi.season }}, week {{ hi.week }}</a>{% else %}{{ hi.season }}, week {{ hi.week }}{% endif %})
+      {{ '%.2f'|format(hi.points) }}</p>
+    {% endif %}
+  </div>
+</div>
+{% endif %}
+
+{% if records.closest_game %}
+<h2 style="margin-top:2rem">Closest game</h2>
+<p>Smallest official margin in a scored paired matchup (regular season and playoffs, all years on file, week 18 excluded).</p>
+<p><a href="{{ base }}{{ records.closest_game.path }}">{{ records.closest_game.season }} week {{ records.closest_game.week }}</a>:
+  <a href="{{ base }}franchises/{{ records.closest_game.roster_a }}.html">{{ records.closest_game.team_a }}</a>
+  {{ '%.2f'|format(records.closest_game.points_a) }}–
+  {{ '%.2f'|format(records.closest_game.points_b) }}
+  <a href="{{ base }}franchises/{{ records.closest_game.roster_b }}.html">{{ records.closest_game.team_b }}</a>
+  · margin {{ '%.2f'|format(records.closest_game.margin) }}
+</p>
+{% if records.closest_games and records.closest_games|length > 1 %}
+<table class="data sortable">
+  <thead><tr><th>Season</th><th>Week</th><th>Matchup</th><th class="num">Margin</th></tr></thead>
+  <tbody>
+  {% for g in records.closest_games[:5] %}
+    <tr>
+      <td>{{ g.season }}</td>
+      <td><a href="{{ base }}{{ g.path }}">{{ g.week }}</a></td>
+      <td>{{ g.team_a }} {{ '%.2f'|format(g.points_a) }}–{{ '%.2f'|format(g.points_b) }} {{ g.team_b }}</td>
+      <td class="num">{{ '%.2f'|format(g.margin) }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endif %}
+{% endif %}
+
+{% if records.highest_combined_game %}
+<h2>Highest-scoring game</h2>
+<p>Largest combined official points in a scored paired matchup (regular season and playoffs, all years on file, week 18 excluded).</p>
+<p><a href="{{ base }}{{ records.highest_combined_game.path }}">{{ records.highest_combined_game.season }} week {{ records.highest_combined_game.week }}</a>:
+  <a href="{{ base }}franchises/{{ records.highest_combined_game.roster_a }}.html">{{ records.highest_combined_game.team_a }}</a>
+  {{ '%.2f'|format(records.highest_combined_game.points_a) }}–
+  {{ '%.2f'|format(records.highest_combined_game.points_b) }}
+  <a href="{{ base }}franchises/{{ records.highest_combined_game.roster_b }}.html">{{ records.highest_combined_game.team_b }}</a>
+  · combined {{ '%.2f'|format(records.highest_combined_game.combined) }}
+  {% if records.highest_combined_game.kind == 'playoff' %} · playoffs{% endif %}
+</p>
+{% endif %}
+
+<h2 style="margin-top:2rem">Career, completed seasons</h2>
+<table class="data sortable">
+  <thead><tr><th>Franchise</th><th class="num">Titles</th><th class="num">W</th><th class="num">L</th><th class="num">T</th><th class="num">PF</th><th class="num">Playoffs</th></tr></thead>
+  <tbody>
+  {% for r in records.career %}
+    <tr>
+      <td><a href="{{ base }}franchises/{{ r.roster_id }}.html">{{ r.team_name or r.display_name }}</a> <span style="color:var(--ivory-dim)">({{ r.display_name }})</span></td>
+      <td class="num">{% if r.titles %}<a href="{{ base }}championships.html">{{ r.titles }}</a>{% else %}{{ r.titles }}{% endif %}</td>
+      <td class="num">{{ r.wins }}</td>
+      <td class="num">{{ r.losses }}</td>
+      <td class="num">{{ r.ties }}</td>
+      <td class="num">{{ '%.2f'|format(r.fpts) }}</td>
+      <td class="num">{{ r.playoff_apps }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</section>
+{% endblock %}

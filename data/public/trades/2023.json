@@ -1,0 +1,1671 @@
+[
+  {
+    "season": "2023",
+    "week": 1,
+    "transaction_id": "992984762815975424",
+    "created": 1691108525521,
+    "created_local": "2023-08-03 20:22:05 EDT",
+    "roster_ids": [
+      2,
+      8
+    ],
+    "parties": [
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "First Take"
+      },
+      {
+        "roster_id": 8,
+        "display_name": "KalCraig",
+        "team_name": "O-Bijan Kenobi"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 1,
+        "original_roster_id": 2,
+        "to_roster_id": 8,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 1,
+        "original_roster_id": 8,
+        "to_roster_id": 2,
+        "from_roster_id": 8
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 1,
+    "transaction_id": "997314496345493504",
+    "created": 1692140814437,
+    "created_local": "2023-08-15 19:06:54 EDT",
+    "roster_ids": [
+      3,
+      5
+    ],
+    "parties": [
+      {
+        "roster_id": 3,
+        "display_name": "JofaGarv77",
+        "team_name": "Breecetie Boys"
+      },
+      {
+        "roster_id": 5,
+        "display_name": "OwenK15",
+        "team_name": "Cinderella"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "10444",
+        "player_name": "Cedric Tillman",
+        "position": "WR",
+        "to_roster_id": 5,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "player",
+        "player_id": "3164",
+        "player_name": "Ezekiel Elliott",
+        "position": "RB",
+        "to_roster_id": 3,
+        "from_roster_id": 5
+      },
+      {
+        "kind": "player",
+        "player_id": "5880",
+        "player_name": "Parris Campbell",
+        "position": "WR",
+        "to_roster_id": 5,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 3,
+        "original_roster_id": 3,
+        "to_roster_id": 5,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 5,
+        "original_roster_id": 5,
+        "to_roster_id": 3,
+        "from_roster_id": 5
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 1,
+    "transaction_id": "997651467068665856",
+    "created": 1692221154518,
+    "created_local": "2023-08-16 17:25:54 EDT",
+    "roster_ids": [
+      5,
+      6
+    ],
+    "parties": [
+      {
+        "roster_id": 5,
+        "display_name": "OwenK15",
+        "team_name": "Cinderella"
+      },
+      {
+        "roster_id": 6,
+        "display_name": "KcBlaze7",
+        "team_name": "Blaze World"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "4035",
+        "player_name": "Alvin Kamara",
+        "position": "RB",
+        "to_roster_id": 6,
+        "from_roster_id": 5
+      },
+      {
+        "kind": "player",
+        "player_id": "7596",
+        "player_name": "Elijah Moore",
+        "position": "WR",
+        "to_roster_id": 5,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2024",
+        "round": 2,
+        "original_roster_id": 6,
+        "to_roster_id": 5,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "faab",
+        "amount": 10,
+        "sender": 5,
+        "receiver": 6
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 1,
+    "transaction_id": "1001258403504717824",
+    "created": 1693081115178,
+    "created_local": "2023-08-26 16:18:35 EDT",
+    "roster_ids": [
+      1,
+      2
+    ],
+    "parties": [
+      {
+        "roster_id": 1,
+        "display_name": "Rostradamus",
+        "team_name": null
+      },
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "First Take"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "3271",
+        "player_name": "Tyler Higbee",
+        "position": "TE",
+        "to_roster_id": 1,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 3,
+        "original_roster_id": 1,
+        "to_roster_id": 2,
+        "from_roster_id": 1
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 1,
+    "transaction_id": "1007458307814088704",
+    "created": 1694559287554,
+    "created_local": "2023-09-12 18:54:47 EDT",
+    "roster_ids": [
+      2,
+      3
+    ],
+    "parties": [
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "First Take"
+      },
+      {
+        "roster_id": 3,
+        "display_name": "JofaGarv77",
+        "team_name": "Breecetie Boys"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "9221",
+        "player_name": "Jahmyr Gibbs",
+        "position": "RB",
+        "to_roster_id": 3,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "player",
+        "player_id": "9493",
+        "player_name": "Puka Nacua",
+        "position": "WR",
+        "to_roster_id": 2,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2024",
+        "round": 5,
+        "original_roster_id": 2,
+        "to_roster_id": 3,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 5,
+        "original_roster_id": 2,
+        "to_roster_id": 3,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2024",
+        "round": 1,
+        "original_roster_id": 3,
+        "to_roster_id": 2,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 1,
+        "original_roster_id": 3,
+        "to_roster_id": 2,
+        "from_roster_id": 3
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 2,
+    "transaction_id": "1008577459542978560",
+    "created": 1694826114119,
+    "created_local": "2023-09-15 21:01:54 EDT",
+    "roster_ids": [
+      2,
+      3
+    ],
+    "parties": [
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "First Take"
+      },
+      {
+        "roster_id": 3,
+        "display_name": "JofaGarv77",
+        "team_name": "Breecetie Boys"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "8132",
+        "player_name": "Tyler Allgeier",
+        "position": "RB",
+        "to_roster_id": 2,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2024",
+        "round": 3,
+        "original_roster_id": 2,
+        "to_roster_id": 3,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 4,
+        "original_roster_id": 2,
+        "to_roster_id": 3,
+        "from_roster_id": 2
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 2,
+    "transaction_id": "1009992528222941184",
+    "created": 1695163492783,
+    "created_local": "2023-09-19 18:44:52 EDT",
+    "roster_ids": [
+      1,
+      8
+    ],
+    "parties": [
+      {
+        "roster_id": 1,
+        "display_name": "Rostradamus",
+        "team_name": null
+      },
+      {
+        "roster_id": 8,
+        "display_name": "KalCraig",
+        "team_name": "O-Bijan Kenobi"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "7543",
+        "player_name": "Travis Etienne Jr.",
+        "position": "RB",
+        "to_roster_id": 1,
+        "from_roster_id": 8
+      },
+      {
+        "kind": "player",
+        "player_id": "8144",
+        "player_name": "Chris Olave",
+        "position": "WR",
+        "to_roster_id": 8,
+        "from_roster_id": 1
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 2,
+    "transaction_id": "1009995585165824000",
+    "created": 1695164221615,
+    "created_local": "2023-09-19 18:57:01 EDT",
+    "roster_ids": [
+      6,
+      8
+    ],
+    "parties": [
+      {
+        "roster_id": 6,
+        "display_name": "KcBlaze7",
+        "team_name": "Blaze World"
+      },
+      {
+        "roster_id": 8,
+        "display_name": "KalCraig",
+        "team_name": "O-Bijan Kenobi"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "4035",
+        "player_name": "Alvin Kamara",
+        "position": "RB",
+        "to_roster_id": 8,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "player",
+        "player_id": "4981",
+        "player_name": "Calvin Ridley",
+        "position": "WR",
+        "to_roster_id": 6,
+        "from_roster_id": 8
+      },
+      {
+        "kind": "player",
+        "player_id": "7526",
+        "player_name": "Jaylen Waddle",
+        "position": "WR",
+        "to_roster_id": 8,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "player",
+        "player_id": "8135",
+        "player_name": "Treylon Burks",
+        "position": "WR",
+        "to_roster_id": 6,
+        "from_roster_id": 8
+      },
+      {
+        "kind": "player",
+        "player_id": "8150",
+        "player_name": "Kyren Williams",
+        "position": "RB",
+        "to_roster_id": 6,
+        "from_roster_id": 8
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 2,
+    "transaction_id": "1009995646369136640",
+    "created": 1695164236207,
+    "created_local": "2023-09-19 18:57:16 EDT",
+    "roster_ids": [
+      3,
+      10
+    ],
+    "parties": [
+      {
+        "roster_id": 3,
+        "display_name": "JofaGarv77",
+        "team_name": "Breecetie Boys"
+      },
+      {
+        "roster_id": 10,
+        "display_name": "Amused2death",
+        "team_name": null
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "5846",
+        "player_name": "DK Metcalf",
+        "position": "WR",
+        "to_roster_id": 3,
+        "from_roster_id": 10
+      },
+      {
+        "kind": "player",
+        "player_id": "5870",
+        "player_name": "Daniel Jones",
+        "position": "QB",
+        "to_roster_id": 10,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2024",
+        "round": 4,
+        "original_roster_id": 10,
+        "to_roster_id": 3,
+        "from_roster_id": 10
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 3,
+    "transaction_id": "1010353101511020544",
+    "created": 1695249460154,
+    "created_local": "2023-09-20 18:37:40 EDT",
+    "roster_ids": [
+      3,
+      9
+    ],
+    "parties": [
+      {
+        "roster_id": 3,
+        "display_name": "JofaGarv77",
+        "team_name": "Breecetie Boys"
+      },
+      {
+        "roster_id": 9,
+        "display_name": "BallzDeepnTDs",
+        "team_name": "No Chubb Intended"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "1049",
+        "player_name": "Ryan Tannehill",
+        "position": "QB",
+        "to_roster_id": 9,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "player",
+        "player_id": "2028",
+        "player_name": "Derek Carr",
+        "position": "QB",
+        "to_roster_id": 3,
+        "from_roster_id": 9
+      },
+      {
+        "kind": "player",
+        "player_id": "5248",
+        "player_name": "Gus Edwards",
+        "position": "RB",
+        "to_roster_id": 9,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2024",
+        "round": 3,
+        "original_roster_id": 9,
+        "to_roster_id": 3,
+        "from_roster_id": 9
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 3,
+    "transaction_id": "1012533110640119808",
+    "created": 1695769214833,
+    "created_local": "2023-09-26 19:00:14 EDT",
+    "roster_ids": [
+      3,
+      7
+    ],
+    "parties": [
+      {
+        "roster_id": 3,
+        "display_name": "JofaGarv77",
+        "team_name": "Breecetie Boys"
+      },
+      {
+        "roster_id": 7,
+        "display_name": "Karnak",
+        "team_name": "Joe Buck Yourself"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "8110",
+        "player_name": "Jake Ferguson",
+        "position": "TE",
+        "to_roster_id": 3,
+        "from_roster_id": 7
+      },
+      {
+        "kind": "player",
+        "player_id": "8143",
+        "player_name": "Jerome Ford",
+        "position": "RB",
+        "to_roster_id": 7,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2024",
+        "round": 2,
+        "original_roster_id": 7,
+        "to_roster_id": 3,
+        "from_roster_id": 7
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 2,
+        "original_roster_id": 7,
+        "to_roster_id": 3,
+        "from_roster_id": 7
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 4,
+    "transaction_id": "1013183554936819712",
+    "created": 1695924292838,
+    "created_local": "2023-09-28 14:04:52 EDT",
+    "roster_ids": [
+      2,
+      3
+    ],
+    "parties": [
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "First Take"
+      },
+      {
+        "roster_id": 3,
+        "display_name": "JofaGarv77",
+        "team_name": "Breecetie Boys"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "4179",
+        "player_name": "Joshua Dobbs",
+        "position": "QB",
+        "to_roster_id": 3,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2024",
+        "round": 2,
+        "original_roster_id": 3,
+        "to_roster_id": 2,
+        "from_roster_id": 3
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 4,
+    "transaction_id": "1013199435238637568",
+    "created": 1695928078997,
+    "created_local": "2023-09-28 15:07:58 EDT",
+    "roster_ids": [
+      3,
+      6
+    ],
+    "parties": [
+      {
+        "roster_id": 3,
+        "display_name": "JofaGarv77",
+        "team_name": "Breecetie Boys"
+      },
+      {
+        "roster_id": 6,
+        "display_name": "KcBlaze7",
+        "team_name": "Blaze World"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "8167",
+        "player_name": "Christian Watson",
+        "position": "WR",
+        "to_roster_id": 6,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "player",
+        "player_id": "9225",
+        "player_name": "Tank Bigsby",
+        "position": "RB",
+        "to_roster_id": 3,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2024",
+        "round": 5,
+        "original_roster_id": 3,
+        "to_roster_id": 6,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2024",
+        "round": 3,
+        "original_roster_id": 6,
+        "to_roster_id": 3,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 2,
+        "original_roster_id": 6,
+        "to_roster_id": 3,
+        "from_roster_id": 6
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 4,
+    "transaction_id": "1013627642643402752",
+    "created": 1696030171598,
+    "created_local": "2023-09-29 19:29:31 EDT",
+    "roster_ids": [
+      5,
+      8
+    ],
+    "parties": [
+      {
+        "roster_id": 5,
+        "display_name": "OwenK15",
+        "team_name": "Cinderella"
+      },
+      {
+        "roster_id": 8,
+        "display_name": "KalCraig",
+        "team_name": "O-Bijan Kenobi"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "7538",
+        "player_name": "Zach Wilson",
+        "position": "QB",
+        "to_roster_id": 5,
+        "from_roster_id": 8
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2024",
+        "round": 3,
+        "original_roster_id": 5,
+        "to_roster_id": 8,
+        "from_roster_id": 5
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2024",
+        "round": 4,
+        "original_roster_id": 8,
+        "to_roster_id": 5,
+        "from_roster_id": 8
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 4,
+    "transaction_id": "1014729953075949568",
+    "created": 1696292982885,
+    "created_local": "2023-10-02 20:29:42 EDT",
+    "roster_ids": [
+      2,
+      7
+    ],
+    "parties": [
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "First Take"
+      },
+      {
+        "roster_id": 7,
+        "display_name": "Karnak",
+        "team_name": "Joe Buck Yourself"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "1476",
+        "player_name": "Latavius Murray",
+        "position": "RB",
+        "to_roster_id": 7,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "player",
+        "player_id": "8230",
+        "player_name": "Ty Chandler",
+        "position": "RB",
+        "to_roster_id": 2,
+        "from_roster_id": 7
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2024",
+        "round": 5,
+        "original_roster_id": 7,
+        "to_roster_id": 2,
+        "from_roster_id": 7
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 5,
+    "transaction_id": "1016605261190049792",
+    "created": 1696740091181,
+    "created_local": "2023-10-08 00:41:31 EDT",
+    "roster_ids": [
+      2,
+      5
+    ],
+    "parties": [
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "First Take"
+      },
+      {
+        "roster_id": 5,
+        "display_name": "OwenK15",
+        "team_name": "Cinderella"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "8112",
+        "player_name": "Drake London",
+        "position": "WR",
+        "to_roster_id": 2,
+        "from_roster_id": 5
+      },
+      {
+        "kind": "player",
+        "player_id": "8148",
+        "player_name": "Jameson Williams",
+        "position": "WR",
+        "to_roster_id": 5,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2024",
+        "round": 2,
+        "original_roster_id": 5,
+        "to_roster_id": 2,
+        "from_roster_id": 5
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 6,
+    "transaction_id": "1018191337847398400",
+    "created": 1697118241324,
+    "created_local": "2023-10-12 09:44:01 EDT",
+    "roster_ids": [
+      1,
+      2
+    ],
+    "parties": [
+      {
+        "roster_id": 1,
+        "display_name": "Rostradamus",
+        "team_name": null
+      },
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "First Take"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "6783",
+        "player_name": "Jerry Jeudy",
+        "position": "WR",
+        "to_roster_id": 1,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "player",
+        "player_id": "9488",
+        "player_name": "Jaxon Smith-Njigba",
+        "position": "WR",
+        "to_roster_id": 2,
+        "from_roster_id": 1
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2024",
+        "round": 4,
+        "original_roster_id": 2,
+        "to_roster_id": 1,
+        "from_roster_id": 2
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 6,
+    "transaction_id": "1018223764724686848",
+    "created": 1697125972494,
+    "created_local": "2023-10-12 11:52:52 EDT",
+    "roster_ids": [
+      2,
+      10
+    ],
+    "parties": [
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "First Take"
+      },
+      {
+        "roster_id": 10,
+        "display_name": "Amused2death",
+        "team_name": null
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "5870",
+        "player_name": "Daniel Jones",
+        "position": "QB",
+        "to_roster_id": 2,
+        "from_roster_id": 10
+      },
+      {
+        "kind": "player",
+        "player_id": "7591",
+        "player_name": "Justin Fields",
+        "position": "QB",
+        "to_roster_id": 10,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "player",
+        "player_id": "9757",
+        "player_name": "Kendre Miller",
+        "position": "RB",
+        "to_roster_id": 2,
+        "from_roster_id": 10
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2024",
+        "round": 1,
+        "original_roster_id": 10,
+        "to_roster_id": 2,
+        "from_roster_id": 10
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 1,
+        "original_roster_id": 10,
+        "to_roster_id": 2,
+        "from_roster_id": 10
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 3,
+        "original_roster_id": 2,
+        "to_roster_id": 10,
+        "from_roster_id": 2
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 6,
+    "transaction_id": "1020037779364909056",
+    "created": 1697558467287,
+    "created_local": "2023-10-17 12:01:07 EDT",
+    "roster_ids": [
+      9,
+      12
+    ],
+    "parties": [
+      {
+        "roster_id": 9,
+        "display_name": "BallzDeepnTDs",
+        "team_name": "No Chubb Intended"
+      },
+      {
+        "roster_id": 12,
+        "display_name": "hillzi420",
+        "team_name": "WatsOn Whacks Off"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "1166",
+        "player_name": "Kirk Cousins",
+        "position": "QB",
+        "to_roster_id": 12,
+        "from_roster_id": 9
+      },
+      {
+        "kind": "player",
+        "player_id": "4098",
+        "player_name": "Kareem Hunt",
+        "position": "RB",
+        "to_roster_id": 9,
+        "from_roster_id": 12
+      },
+      {
+        "kind": "player",
+        "player_id": "8162",
+        "player_name": "Sam Howell",
+        "position": "QB",
+        "to_roster_id": 9,
+        "from_roster_id": 12
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 7,
+    "transaction_id": "1022628080503955456",
+    "created": 1698176043204,
+    "created_local": "2023-10-24 15:34:03 EDT",
+    "roster_ids": [
+      1,
+      6
+    ],
+    "parties": [
+      {
+        "roster_id": 1,
+        "display_name": "Rostradamus",
+        "team_name": null
+      },
+      {
+        "roster_id": 6,
+        "display_name": "KcBlaze7",
+        "team_name": "Blaze World"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "10235",
+        "player_name": "Roschon Johnson",
+        "position": "RB",
+        "to_roster_id": 6,
+        "from_roster_id": 1
+      },
+      {
+        "kind": "player",
+        "player_id": "2749",
+        "player_name": "Raheem Mostert",
+        "position": "RB",
+        "to_roster_id": 1,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "player",
+        "player_id": "5876",
+        "player_name": "Julian Love",
+        "position": "DB",
+        "to_roster_id": 6,
+        "from_roster_id": 1
+      },
+      {
+        "kind": "player",
+        "player_id": "7553",
+        "player_name": "Kyle Pitts Sr.",
+        "position": "TE",
+        "to_roster_id": 1,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "player",
+        "player_id": "8228",
+        "player_name": "Jaylen Warren",
+        "position": "RB",
+        "to_roster_id": 6,
+        "from_roster_id": 1
+      },
+      {
+        "kind": "player",
+        "player_id": "8314",
+        "player_name": "Jalen Pitre",
+        "position": "DB",
+        "to_roster_id": 1,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "player",
+        "player_id": "9482",
+        "player_name": "Michael Mayer",
+        "position": "TE",
+        "to_roster_id": 6,
+        "from_roster_id": 1
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 8,
+    "transaction_id": "1023087635067142144",
+    "created": 1698285609550,
+    "created_local": "2023-10-25 22:00:09 EDT",
+    "roster_ids": [
+      2,
+      5
+    ],
+    "parties": [
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "First Take"
+      },
+      {
+        "roster_id": 5,
+        "display_name": "OwenK15",
+        "team_name": "Cinderella"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "4943",
+        "player_name": "Sam Darnold",
+        "position": "QB",
+        "to_roster_id": 5,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "player",
+        "player_id": "4951",
+        "player_name": "DJ Chark",
+        "position": "WR",
+        "to_roster_id": 5,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "player",
+        "player_id": "5017",
+        "player_name": "Jessie Bates III",
+        "position": "DB",
+        "to_roster_id": 2,
+        "from_roster_id": 5
+      },
+      {
+        "kind": "player",
+        "player_id": "8148",
+        "player_name": "Jameson Williams",
+        "position": "WR",
+        "to_roster_id": 2,
+        "from_roster_id": 5
+      },
+      {
+        "kind": "player",
+        "player_id": "8408",
+        "player_name": "Jordan Mason",
+        "position": "RB",
+        "to_roster_id": 5,
+        "from_roster_id": 2
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 8,
+    "transaction_id": "1024533839559139328",
+    "created": 1698630411570,
+    "created_local": "2023-10-29 21:46:51 EDT",
+    "roster_ids": [
+      1,
+      9
+    ],
+    "parties": [
+      {
+        "roster_id": 1,
+        "display_name": "Rostradamus",
+        "team_name": null
+      },
+      {
+        "roster_id": 9,
+        "display_name": "BallzDeepnTDs",
+        "team_name": "No Chubb Intended"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "2307",
+        "player_name": "Marcus Mariota",
+        "position": "QB",
+        "to_roster_id": 9,
+        "from_roster_id": 1
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 2,
+        "original_roster_id": 9,
+        "to_roster_id": 1,
+        "from_roster_id": 9
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 8,
+    "transaction_id": "1024830692376616960",
+    "created": 1698701186797,
+    "created_local": "2023-10-30 17:26:26 EDT",
+    "roster_ids": [
+      6,
+      8
+    ],
+    "parties": [
+      {
+        "roster_id": 6,
+        "display_name": "KcBlaze7",
+        "team_name": "Blaze World"
+      },
+      {
+        "roster_id": 8,
+        "display_name": "KalCraig",
+        "team_name": "O-Bijan Kenobi"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "1373",
+        "player_name": "Geno Smith",
+        "position": "QB",
+        "to_roster_id": 8,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "player",
+        "player_id": "4199",
+        "player_name": "Aaron Jones Sr.",
+        "position": "RB",
+        "to_roster_id": 8,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "player",
+        "player_id": "4981",
+        "player_name": "Calvin Ridley",
+        "position": "WR",
+        "to_roster_id": 8,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "player",
+        "player_id": "8137",
+        "player_name": "George Pickens",
+        "position": "WR",
+        "to_roster_id": 6,
+        "from_roster_id": 8
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2024",
+        "round": 2,
+        "original_roster_id": 8,
+        "to_roster_id": 6,
+        "from_roster_id": 8
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 8,
+    "transaction_id": "1024928673348616192",
+    "created": 1698724547281,
+    "created_local": "2023-10-30 23:55:47 EDT",
+    "roster_ids": [
+      9,
+      12
+    ],
+    "parties": [
+      {
+        "roster_id": 9,
+        "display_name": "BallzDeepnTDs",
+        "team_name": "No Chubb Intended"
+      },
+      {
+        "roster_id": 12,
+        "display_name": "hillzi420",
+        "team_name": "WatsOn Whacks Off"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "1166",
+        "player_name": "Kirk Cousins",
+        "position": "QB",
+        "to_roster_id": 9,
+        "from_roster_id": 12
+      },
+      {
+        "kind": "player",
+        "player_id": "4098",
+        "player_name": "Kareem Hunt",
+        "position": "RB",
+        "to_roster_id": 12,
+        "from_roster_id": 9
+      },
+      {
+        "kind": "player",
+        "player_id": "8162",
+        "player_name": "Sam Howell",
+        "position": "QB",
+        "to_roster_id": 12,
+        "from_roster_id": 9
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 8,
+    "transaction_id": "1025241840976543744",
+    "created": 1698799212262,
+    "created_local": "2023-10-31 20:40:12 EDT",
+    "roster_ids": [
+      2,
+      8
+    ],
+    "parties": [
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "First Take"
+      },
+      {
+        "roster_id": 8,
+        "display_name": "KalCraig",
+        "team_name": "O-Bijan Kenobi"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "5854",
+        "player_name": "Drew Lock",
+        "position": "QB",
+        "to_roster_id": 8,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "player",
+        "player_id": "8154",
+        "player_name": "Brian Robinson Jr.",
+        "position": "RB",
+        "to_roster_id": 2,
+        "from_roster_id": 8
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 3,
+        "original_roster_id": 1,
+        "to_roster_id": 8,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2024",
+        "round": 5,
+        "original_roster_id": 7,
+        "to_roster_id": 8,
+        "from_roster_id": 2
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 9,
+    "transaction_id": "1025481017995476992",
+    "created": 1698856236507,
+    "created_local": "2023-11-01 12:30:36 EDT",
+    "roster_ids": [
+      4,
+      5
+    ],
+    "parties": [
+      {
+        "roster_id": 4,
+        "display_name": "amygedden",
+        "team_name": null
+      },
+      {
+        "roster_id": 5,
+        "display_name": "OwenK15",
+        "team_name": "Cinderella"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "8159",
+        "player_name": "Desmond Ridder",
+        "position": "QB",
+        "to_roster_id": 4,
+        "from_roster_id": 5
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2024",
+        "round": 2,
+        "original_roster_id": 4,
+        "to_roster_id": 5,
+        "from_roster_id": 4
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 9,
+    "transaction_id": "1025578711095025664",
+    "created": 1698879528357,
+    "created_local": "2023-11-01 18:58:48 EDT",
+    "roster_ids": [
+      2,
+      9
+    ],
+    "parties": [
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "First Take"
+      },
+      {
+        "roster_id": 9,
+        "display_name": "BallzDeepnTDs",
+        "team_name": "No Chubb Intended"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "6130",
+        "player_name": "Devin Singletary",
+        "position": "RB",
+        "to_roster_id": 9,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "player",
+        "player_id": "8116",
+        "player_name": "Pierre Strong Jr.",
+        "position": "RB",
+        "to_roster_id": 2,
+        "from_roster_id": 9
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 3,
+        "original_roster_id": 9,
+        "to_roster_id": 2,
+        "from_roster_id": 9
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 9,
+    "transaction_id": "1027773226564395008",
+    "created": 1699402741617,
+    "created_local": "2023-11-07 19:19:01 EST",
+    "roster_ids": [
+      6,
+      9
+    ],
+    "parties": [
+      {
+        "roster_id": 6,
+        "display_name": "KcBlaze7",
+        "team_name": "Blaze World"
+      },
+      {
+        "roster_id": 9,
+        "display_name": "BallzDeepnTDs",
+        "team_name": "No Chubb Intended"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "6011",
+        "player_name": "Gardner Minshew II",
+        "position": "QB",
+        "to_roster_id": 9,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "player",
+        "player_id": "7002",
+        "player_name": "Juwan Johnson",
+        "position": "TE",
+        "to_roster_id": 9,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "player",
+        "player_id": "9481",
+        "player_name": "Luke Musgrave",
+        "position": "TE",
+        "to_roster_id": 6,
+        "from_roster_id": 9
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2024",
+        "round": 4,
+        "original_roster_id": 9,
+        "to_roster_id": 6,
+        "from_roster_id": 9
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 11,
+    "transaction_id": "1031028675803938816",
+    "created": 1700178901199,
+    "created_local": "2023-11-16 18:55:01 EST",
+    "roster_ids": [
+      5,
+      6
+    ],
+    "parties": [
+      {
+        "roster_id": 5,
+        "display_name": "OwenK15",
+        "team_name": "Cinderella"
+      },
+      {
+        "roster_id": 6,
+        "display_name": "KcBlaze7",
+        "team_name": "Blaze World"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "8119",
+        "player_name": "Jahan Dotson",
+        "position": "WR",
+        "to_roster_id": 5,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2024",
+        "round": 2,
+        "original_roster_id": 6,
+        "to_roster_id": 6,
+        "from_roster_id": 5
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 11,
+    "transaction_id": "1031266794532700160",
+    "created": 1700235673128,
+    "created_local": "2023-11-17 10:41:13 EST",
+    "roster_ids": [
+      2,
+      7
+    ],
+    "parties": [
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "First Take"
+      },
+      {
+        "roster_id": 7,
+        "display_name": "Karnak",
+        "team_name": "Joe Buck Yourself"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "4381",
+        "player_name": "Taysom Hill",
+        "position": "TE",
+        "to_roster_id": 7,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "player",
+        "player_id": "6144",
+        "player_name": "Trayveon Williams",
+        "position": "RB",
+        "to_roster_id": 2,
+        "from_roster_id": 7
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 5,
+        "original_roster_id": 7,
+        "to_roster_id": 2,
+        "from_roster_id": 7
+      }
+    ]
+  },
+  {
+    "season": "2023",
+    "week": 11,
+    "transaction_id": "1032464445374566400",
+    "created": 1700521215340,
+    "created_local": "2023-11-20 18:00:15 EST",
+    "roster_ids": [
+      6,
+      9
+    ],
+    "parties": [
+      {
+        "roster_id": 6,
+        "display_name": "KcBlaze7",
+        "team_name": "Blaze World"
+      },
+      {
+        "roster_id": 9,
+        "display_name": "BallzDeepnTDs",
+        "team_name": "No Chubb Intended"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "3969",
+        "player_name": "Leonard Fournette",
+        "position": "RB",
+        "to_roster_id": 6,
+        "from_roster_id": 9
+      },
+      {
+        "kind": "player",
+        "player_id": "6828",
+        "player_name": "A.J. Dillon",
+        "position": "RB",
+        "to_roster_id": 9,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2024",
+        "round": 5,
+        "original_roster_id": 3,
+        "to_roster_id": 9,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 2,
+        "original_roster_id": 9,
+        "to_roster_id": 6,
+        "from_roster_id": 9
+      }
+    ]
+  }
+]

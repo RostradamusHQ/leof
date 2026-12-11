@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-base="{{ base }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ league_name }}{% endblock %}</title>
+  <meta name="description" content="{% block description %}Official historical archive of the League of Extraordinary Footballers, a 12-team dynasty fantasy football league.{% endblock %}">
+  <meta property="og:title" content="{{ self.title() }}">
+  <meta property="og:description" content="{{ self.description() }}">
+  <meta property="og:image" content="{{ abs_base }}assets/brand/og-share.png">
+  <meta name="theme-color" content="#0a0610">
+  <link rel="icon" href="{{ base }}assets/brand/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="{{ base }}assets/brand/leof-crest-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="{{ base }}assets/brand/apple-touch-icon.png">
+  <script>document.documentElement.className+=" js";</script>
+  <link rel="preload" href="{{ base }}assets/fonts/Inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ base }}assets/css/fonts.css">
+  <link rel="stylesheet" href="{{ base }}assets/css/leof.css">
+</head>
+<body class="{% block body_class %}{% endblock %}">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="{{ base }}index.html">
+        <img src="{{ base }}assets/brand/leof-crest-128.png" width="52" height="52" alt="LOEF crest">
+        <span class="brand-name">L.O.E.F.<span>League Archive</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span class="bars" aria-hidden="true"></span><span class="nav-toggle-text">Menu</span></button>
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a class="nav-top" href="{{ base }}index.html">Home</a>
+        {%- set ns = nav_season or '2026' %}
+        {%- macro group(gid, label, links) %}
+        <div class="nav-group">
+          <button class="nav-btn" type="button" aria-expanded="false" aria-controls="menu-{{ gid }}">{{ label }}<span class="caret" aria-hidden="true"></span></button>
+          <ul class="nav-menu" id="menu-{{ gid }}" aria-label="{{ label }}">
+          {%- for text, url in links %}<li><a href="{{ base }}{{ url }}">{{ text }}</a></li>{% endfor %}
+          </ul>
+        </div>
+        {%- endmacro %}
+        {{ group('season', ns ~ ' Season', [(ns ~ ' standings', 'seasons/' ~ ns ~ '.html#standings'), ('This week’s results', nav_week_path or ('seasons/' ~ ns ~ '.html')), ('Playoff Watch', 'index.html#watch'), ('Schedule of weeks', 'seasons/' ~ ns ~ '.html#weeks')]) }}
+        {{ group('history', 'History', [('Championships', 'championships.html'), ('All seasons', 'seasons/index.html'), ('Records', 'records.html'), ('Rivalries', 'rivalries.html')]) }}
+        {{ group('teams', 'Teams &amp; Players'|safe, [('Franchises', 'franchises/index.html'), ('Players', 'players/index.html'), ('Scoring leaders', 'players/leaders.html')]) }}
+        {{ group('moves', 'Drafts &amp; Trades'|safe, [('Drafts', 'drafts/index.html'), ('Trades', 'trades.html')]) }}
+        {{ group('about', 'League', [('Rules and settings', 'rules.html'), ('Data and downloads', 'data/index.html')]) }}
+      </nav>
+      <form class="nav-search" role="search" aria-label="Site search" action="{{ base }}search.html" method="get">
+          <label for="site-search" class="sr-only">Search players, franchises and records</label>
+          <input id="site-search" type="search" name="q" placeholder="Search" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list">
+          <ul id="search-results" class="search-dropdown" role="listbox" aria-label="Search results" hidden></ul>
+        </form>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    {% block main %}{% endblock %}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="motto-foot">{{ motto }}</p>
+      <p>Official archive of the League of Extraordinary Footballers. Statistics come from the public Sleeper API. Players are shown by initials and position; the site uses no player photographs. Not affiliated with the National Football League.</p>
+      {% if refresh %}<p class="refresh-stamp">Data last refreshed from Sleeper: <time datetime="{{ refresh.fetched_at_utc }}"><strong>{{ refresh.display_toronto }}</strong></time></p>{% endif %}
+      <p><a href="{{ base }}search.html">Search</a> · <a href="{{ base }}recaps.html">Recaps</a> · <a href="{{ base }}power-rankings.html">Power Rankings</a> · <a href="{{ base }}announcements.html">Announcements</a> · <a href="{{ base }}data/index.html">Downloads</a></p>
+    </div>
+  </footer>
+  <script src="{{ base }}assets/js/site.js" defer></script>
+</body>
+</html>

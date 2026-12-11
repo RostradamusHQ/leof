@@ -1,0 +1,1436 @@
+[
+  {
+    "season": "2025",
+    "week": 1,
+    "transaction_id": "1181102332296663040",
+    "created": 1735959249140,
+    "created_local": "2025-01-03 21:54:09 EST",
+    "roster_ids": [
+      3,
+      6
+    ],
+    "parties": [
+      {
+        "roster_id": 3,
+        "display_name": "JofaGarv77",
+        "team_name": "Starvin Marvin"
+      },
+      {
+        "roster_id": 6,
+        "display_name": "KcBlaze7",
+        "team_name": "Blaze World"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "4144",
+        "player_name": "Jonnu Smith",
+        "position": "TE",
+        "to_roster_id": 6,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 3,
+        "original_roster_id": 6,
+        "to_roster_id": 3,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 5,
+        "original_roster_id": 6,
+        "to_roster_id": 3,
+        "from_roster_id": 6
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 1,
+    "transaction_id": "1206998554149658624",
+    "created": 1742133389560,
+    "created_local": "2025-03-16 09:56:29 EDT",
+    "roster_ids": [
+      2,
+      10
+    ],
+    "parties": [
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "The WR Whisperer"
+      },
+      {
+        "roster_id": 10,
+        "display_name": "Amused2death",
+        "team_name": null
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "10232",
+        "player_name": "Michael Wilson",
+        "position": "WR",
+        "to_roster_id": 10,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 5,
+        "original_roster_id": 10,
+        "to_roster_id": 2,
+        "from_roster_id": 10
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 1,
+    "transaction_id": "1223785201696505856",
+    "created": 1746135638215,
+    "created_local": "2025-05-01 17:40:38 EDT",
+    "roster_ids": [
+      5,
+      9
+    ],
+    "parties": [
+      {
+        "roster_id": 5,
+        "display_name": "OwenK15",
+        "team_name": "The Good Guys"
+      },
+      {
+        "roster_id": 9,
+        "display_name": "BallzDeepnTDs",
+        "team_name": "GraveDiggers"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "7090",
+        "player_name": "Darnell Mooney",
+        "position": "WR",
+        "to_roster_id": 9,
+        "from_roster_id": 5
+      },
+      {
+        "kind": "player",
+        "player_id": "8142",
+        "player_name": "Alec Pierce",
+        "position": "WR",
+        "to_roster_id": 5,
+        "from_roster_id": 9
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 1,
+    "transaction_id": "1232776420711727104",
+    "created": 1748279311878,
+    "created_local": "2025-05-26 13:08:31 EDT",
+    "roster_ids": [
+      2,
+      6
+    ],
+    "parties": [
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "The WR Whisperer"
+      },
+      {
+        "roster_id": 6,
+        "display_name": "KcBlaze7",
+        "team_name": "Blaze World"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "11576",
+        "player_name": "Braelon Allen",
+        "position": "RB",
+        "to_roster_id": 6,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "player",
+        "player_id": "5870",
+        "player_name": "Daniel Jones",
+        "position": "QB",
+        "to_roster_id": 2,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 2,
+        "original_roster_id": 2,
+        "to_roster_id": 6,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 1,
+        "original_roster_id": 3,
+        "to_roster_id": 6,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 1,
+        "original_roster_id": 8,
+        "to_roster_id": 2,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 2,
+        "original_roster_id": 9,
+        "to_roster_id": 2,
+        "from_roster_id": 6
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 1,
+    "transaction_id": "1241524507391311872",
+    "created": 1750365018274,
+    "created_local": "2025-06-19 16:30:18 EDT",
+    "roster_ids": [
+      2,
+      5
+    ],
+    "parties": [
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "The WR Whisperer"
+      },
+      {
+        "roster_id": 5,
+        "display_name": "OwenK15",
+        "team_name": "The Good Guys"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "draft_pick",
+        "season": "2027",
+        "round": 3,
+        "original_roster_id": 3,
+        "to_roster_id": 5,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 2,
+        "original_roster_id": 5,
+        "to_roster_id": 2,
+        "from_roster_id": 5
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 2,
+        "original_roster_id": 9,
+        "to_roster_id": 5,
+        "from_roster_id": 2
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 1,
+    "transaction_id": "1250605525930876928",
+    "created": 1752530101810,
+    "created_local": "2025-07-14 17:55:01 EDT",
+    "roster_ids": [
+      6,
+      11
+    ],
+    "parties": [
+      {
+        "roster_id": 6,
+        "display_name": "KcBlaze7",
+        "team_name": "Blaze World"
+      },
+      {
+        "roster_id": 11,
+        "display_name": "jasonsmith6",
+        "team_name": "In it tua win it"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "10235",
+        "player_name": "Roschon Johnson",
+        "position": "RB",
+        "to_roster_id": 11,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "player",
+        "player_id": "11643",
+        "player_name": "Jaylen Wright",
+        "position": "RB",
+        "to_roster_id": 11,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "player",
+        "player_id": "9500",
+        "player_name": "Josh Downs",
+        "position": "WR",
+        "to_roster_id": 6,
+        "from_roster_id": 11
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 2,
+        "original_roster_id": 6,
+        "to_roster_id": 11,
+        "from_roster_id": 6
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 1,
+    "transaction_id": "1263621095919996928",
+    "created": 1755633255514,
+    "created_local": "2025-08-19 15:54:15 EDT",
+    "roster_ids": [
+      2,
+      6
+    ],
+    "parties": [
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "The WR Whisperer"
+      },
+      {
+        "roster_id": 6,
+        "display_name": "KcBlaze7",
+        "team_name": "Blaze World"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "draft_pick",
+        "season": "2025",
+        "round": 4,
+        "original_roster_id": 2,
+        "to_roster_id": 2,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 2,
+        "original_roster_id": 2,
+        "to_roster_id": 6,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 5,
+        "original_roster_id": 6,
+        "to_roster_id": 2,
+        "from_roster_id": 6
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 1,
+    "transaction_id": "1264274092987527168",
+    "created": 1755788942147,
+    "created_local": "2025-08-21 11:09:02 EDT",
+    "roster_ids": [
+      8,
+      11
+    ],
+    "parties": [
+      {
+        "roster_id": 8,
+        "display_name": "KalCraig",
+        "team_name": "Forgot About Trey"
+      },
+      {
+        "roster_id": 11,
+        "display_name": "jasonsmith6",
+        "team_name": "In it tua win it"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "4035",
+        "player_name": "Alvin Kamara",
+        "position": "RB",
+        "to_roster_id": 11,
+        "from_roster_id": 8
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 2,
+        "original_roster_id": 6,
+        "to_roster_id": 8,
+        "from_roster_id": 11
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 1,
+    "transaction_id": "1265395902055469056",
+    "created": 1756056402270,
+    "created_local": "2025-08-24 13:26:42 EDT",
+    "roster_ids": [
+      3,
+      7
+    ],
+    "parties": [
+      {
+        "roster_id": 3,
+        "display_name": "JofaGarv77",
+        "team_name": "Starvin Marvin"
+      },
+      {
+        "roster_id": 7,
+        "display_name": "Karnak",
+        "team_name": "Joe Buck Yourself"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "11600",
+        "player_name": "Ja'Tavion Sanders",
+        "position": "TE",
+        "to_roster_id": 7,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "player",
+        "player_id": "8121",
+        "player_name": "Romeo Doubs",
+        "position": "WR",
+        "to_roster_id": 3,
+        "from_roster_id": 7
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 1,
+    "transaction_id": "1267544979815800832",
+    "created": 1756568782337,
+    "created_local": "2025-08-30 11:46:22 EDT",
+    "roster_ids": [
+      7,
+      9
+    ],
+    "parties": [
+      {
+        "roster_id": 7,
+        "display_name": "Karnak",
+        "team_name": "Joe Buck Yourself"
+      },
+      {
+        "roster_id": 9,
+        "display_name": "BallzDeepnTDs",
+        "team_name": "GraveDiggers"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "11563",
+        "player_name": "Bo Nix",
+        "position": "QB",
+        "to_roster_id": 9,
+        "from_roster_id": 7
+      },
+      {
+        "kind": "player",
+        "player_id": "6806",
+        "player_name": "J.K. Dobbins",
+        "position": "RB",
+        "to_roster_id": 9,
+        "from_roster_id": 7
+      },
+      {
+        "kind": "player",
+        "player_id": "6904",
+        "player_name": "Jalen Hurts",
+        "position": "QB",
+        "to_roster_id": 7,
+        "from_roster_id": 9
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 1,
+    "transaction_id": "1270454414984871936",
+    "created": 1757262445736,
+    "created_local": "2025-09-07 12:27:25 EDT",
+    "roster_ids": [
+      3,
+      10
+    ],
+    "parties": [
+      {
+        "roster_id": 3,
+        "display_name": "JofaGarv77",
+        "team_name": "Starvin Marvin"
+      },
+      {
+        "roster_id": 10,
+        "display_name": "Amused2death",
+        "team_name": null
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "12495",
+        "player_name": "Ollie Gordon II",
+        "position": "RB",
+        "to_roster_id": 10,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "player",
+        "player_id": "96",
+        "player_name": "Aaron Rodgers",
+        "position": "QB",
+        "to_roster_id": 3,
+        "from_roster_id": 10
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 4,
+        "original_roster_id": 10,
+        "to_roster_id": 3,
+        "from_roster_id": 10
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 1,
+    "transaction_id": "1271336012655661056",
+    "created": 1757472635000,
+    "created_local": "2025-09-09 22:50:35 EDT",
+    "roster_ids": [
+      6,
+      9
+    ],
+    "parties": [
+      {
+        "roster_id": 6,
+        "display_name": "KcBlaze7",
+        "team_name": "Blaze World"
+      },
+      {
+        "roster_id": 9,
+        "display_name": "BallzDeepnTDs",
+        "team_name": "GraveDiggers"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "12504",
+        "player_name": "Kaleb Johnson",
+        "position": "RB",
+        "to_roster_id": 6,
+        "from_roster_id": 9
+      },
+      {
+        "kind": "player",
+        "player_id": "12533",
+        "player_name": "Jacory Croskey-Merritt",
+        "position": "RB",
+        "to_roster_id": 9,
+        "from_roster_id": 6
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 2,
+    "transaction_id": "1271859633656446976",
+    "created": 1757597475975,
+    "created_local": "2025-09-11 09:31:15 EDT",
+    "roster_ids": [
+      5,
+      12
+    ],
+    "parties": [
+      {
+        "roster_id": 5,
+        "display_name": "OwenK15",
+        "team_name": "The Good Guys"
+      },
+      {
+        "roster_id": 12,
+        "display_name": "hillzi420",
+        "team_name": "WatsOn Whacks Off"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "12509",
+        "player_name": "Tre' Harris",
+        "position": "WR",
+        "to_roster_id": 5,
+        "from_roster_id": 12
+      },
+      {
+        "kind": "player",
+        "player_id": "3161",
+        "player_name": "Carson Wentz",
+        "position": "QB",
+        "to_roster_id": 5,
+        "from_roster_id": 12
+      },
+      {
+        "kind": "player",
+        "player_id": "4943",
+        "player_name": "Sam Darnold",
+        "position": "QB",
+        "to_roster_id": 12,
+        "from_roster_id": 5
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 2,
+        "original_roster_id": 12,
+        "to_roster_id": 5,
+        "from_roster_id": 12
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2027",
+        "round": 2,
+        "original_roster_id": 12,
+        "to_roster_id": 5,
+        "from_roster_id": 12
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 6,
+    "transaction_id": "1282151628559876096",
+    "created": 1760051278776,
+    "created_local": "2025-10-09 19:07:58 EDT",
+    "roster_ids": [
+      5,
+      10
+    ],
+    "parties": [
+      {
+        "roster_id": 5,
+        "display_name": "OwenK15",
+        "team_name": "The Good Guys"
+      },
+      {
+        "roster_id": 10,
+        "display_name": "Amused2death",
+        "team_name": null
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "3257",
+        "player_name": "Jacoby Brissett",
+        "position": "QB",
+        "to_roster_id": 5,
+        "from_roster_id": 10
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 3,
+        "original_roster_id": 5,
+        "to_roster_id": 10,
+        "from_roster_id": 5
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 6,
+    "transaction_id": "1283938653621477376",
+    "created": 1760477338751,
+    "created_local": "2025-10-14 17:28:58 EDT",
+    "roster_ids": [
+      5,
+      11
+    ],
+    "parties": [
+      {
+        "roster_id": 5,
+        "display_name": "OwenK15",
+        "team_name": "The Good Guys"
+      },
+      {
+        "roster_id": 11,
+        "display_name": "jasonsmith6",
+        "team_name": "In it tua win it"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "3163",
+        "player_name": "Jared Goff",
+        "position": "QB",
+        "to_roster_id": 5,
+        "from_roster_id": 11
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 2,
+        "original_roster_id": 12,
+        "to_roster_id": 11,
+        "from_roster_id": 5
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 1,
+        "original_roster_id": 5,
+        "to_roster_id": 11,
+        "from_roster_id": 5
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 4,
+        "original_roster_id": 5,
+        "to_roster_id": 11,
+        "from_roster_id": 5
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 7,
+    "transaction_id": "1286383225626705920",
+    "created": 1761060170135,
+    "created_local": "2025-10-21 11:22:50 EDT",
+    "roster_ids": [
+      2,
+      5
+    ],
+    "parties": [
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "The WR Whisperer"
+      },
+      {
+        "roster_id": 5,
+        "display_name": "OwenK15",
+        "team_name": "The Good Guys"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "7611",
+        "player_name": "Rhamondre Stevenson",
+        "position": "RB",
+        "to_roster_id": 2,
+        "from_roster_id": 5
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2027",
+        "round": 2,
+        "original_roster_id": 2,
+        "to_roster_id": 5,
+        "from_roster_id": 2
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 8,
+    "transaction_id": "1288259729935581184",
+    "created": 1761507563626,
+    "created_local": "2025-10-26 15:39:23 EDT",
+    "roster_ids": [
+      3,
+      10
+    ],
+    "parties": [
+      {
+        "roster_id": 3,
+        "display_name": "JofaGarv77",
+        "team_name": "Starvin Marvin"
+      },
+      {
+        "roster_id": 10,
+        "display_name": "Amused2death",
+        "team_name": null
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "5967",
+        "player_name": "Tony Pollard",
+        "position": "RB",
+        "to_roster_id": 3,
+        "from_roster_id": 10
+      },
+      {
+        "kind": "player",
+        "player_id": "6803",
+        "player_name": "Brandon Aiyuk",
+        "position": "WR",
+        "to_roster_id": 10,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2027",
+        "round": 1,
+        "original_roster_id": 3,
+        "to_roster_id": 10,
+        "from_roster_id": 3
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 8,
+    "transaction_id": "1289082029085839360",
+    "created": 1761703615022,
+    "created_local": "2025-10-28 22:06:55 EDT",
+    "roster_ids": [
+      6,
+      7
+    ],
+    "parties": [
+      {
+        "roster_id": 6,
+        "display_name": "KcBlaze7",
+        "team_name": "Blaze World"
+      },
+      {
+        "roster_id": 7,
+        "display_name": "Karnak",
+        "team_name": "Joe Buck Yourself"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "11610",
+        "player_name": "Malik Washington",
+        "position": "WR",
+        "to_roster_id": 7,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "player",
+        "player_id": "7588",
+        "player_name": "Javonte Williams",
+        "position": "RB",
+        "to_roster_id": 6,
+        "from_roster_id": 7
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 1,
+        "original_roster_id": 6,
+        "to_roster_id": 7,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 2,
+        "original_roster_id": 7,
+        "to_roster_id": 7,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 5,
+        "original_roster_id": 9,
+        "to_roster_id": 6,
+        "from_roster_id": 7
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 9,
+    "transaction_id": "1290713903411511296",
+    "created": 1762092684180,
+    "created_local": "2025-11-02 09:11:24 EST",
+    "roster_ids": [
+      2,
+      7
+    ],
+    "parties": [
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "The WR Whisperer"
+      },
+      {
+        "roster_id": 7,
+        "display_name": "Karnak",
+        "team_name": "Joe Buck Yourself"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "10219",
+        "player_name": "Chris Rodriguez Jr.",
+        "position": "RB",
+        "to_roster_id": 7,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "player",
+        "player_id": "7607",
+        "player_name": "Michael Carter",
+        "position": "RB",
+        "to_roster_id": 2,
+        "from_roster_id": 7
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 3,
+        "original_roster_id": 2,
+        "to_roster_id": 7,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 5,
+        "original_roster_id": 6,
+        "to_roster_id": 7,
+        "from_roster_id": 2
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 10,
+    "transaction_id": "1291840424729661440",
+    "created": 1762361267792,
+    "created_local": "2025-11-05 11:47:47 EST",
+    "roster_ids": [
+      2,
+      5
+    ],
+    "parties": [
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "The WR Whisperer"
+      },
+      {
+        "roster_id": 5,
+        "display_name": "OwenK15",
+        "team_name": "The Good Guys"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "8172",
+        "player_name": "Greg Dulcich",
+        "position": "TE",
+        "to_roster_id": 5,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2027",
+        "round": 4,
+        "original_roster_id": 5,
+        "to_roster_id": 2,
+        "from_roster_id": 5
+      },
+      {
+        "kind": "faab",
+        "amount": 5,
+        "sender": 5,
+        "receiver": 2
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 12,
+    "transaction_id": "1297076860978462720",
+    "created": 1763609731482,
+    "created_local": "2025-11-19 22:35:31 EST",
+    "roster_ids": [
+      2,
+      9
+    ],
+    "parties": [
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "The WR Whisperer"
+      },
+      {
+        "roster_id": 9,
+        "display_name": "BallzDeepnTDs",
+        "team_name": "GraveDiggers"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "11563",
+        "player_name": "Bo Nix",
+        "position": "QB",
+        "to_roster_id": 2,
+        "from_roster_id": 9
+      },
+      {
+        "kind": "player",
+        "player_id": "5870",
+        "player_name": "Daniel Jones",
+        "position": "QB",
+        "to_roster_id": 9,
+        "from_roster_id": 2
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 12,
+    "transaction_id": "1297269672793616384",
+    "created": 1763655701401,
+    "created_local": "2025-11-20 11:21:41 EST",
+    "roster_ids": [
+      2,
+      6
+    ],
+    "parties": [
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "The WR Whisperer"
+      },
+      {
+        "roster_id": 6,
+        "display_name": "KcBlaze7",
+        "team_name": "Blaze World"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "11563",
+        "player_name": "Bo Nix",
+        "position": "QB",
+        "to_roster_id": 6,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "player",
+        "player_id": "6804",
+        "player_name": "Jordan Love",
+        "position": "QB",
+        "to_roster_id": 2,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2027",
+        "round": 5,
+        "original_roster_id": 6,
+        "to_roster_id": 2,
+        "from_roster_id": 6
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 5,
+        "original_roster_id": 9,
+        "to_roster_id": 2,
+        "from_roster_id": 6
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 12,
+    "transaction_id": "1297574178458701824",
+    "created": 1763728301208,
+    "created_local": "2025-11-21 07:31:41 EST",
+    "roster_ids": [
+      7,
+      9
+    ],
+    "parties": [
+      {
+        "roster_id": 7,
+        "display_name": "Karnak",
+        "team_name": "Joe Buck Yourself"
+      },
+      {
+        "roster_id": 9,
+        "display_name": "BallzDeepnTDs",
+        "team_name": "GraveDiggers"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "10219",
+        "player_name": "Chris Rodriguez Jr.",
+        "position": "RB",
+        "to_roster_id": 9,
+        "from_roster_id": 7
+      },
+      {
+        "kind": "player",
+        "player_id": "11630",
+        "player_name": "Roman Wilson",
+        "position": "WR",
+        "to_roster_id": 7,
+        "from_roster_id": 9
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 12,
+    "transaction_id": "1298372538568548352",
+    "created": 1763918645092,
+    "created_local": "2025-11-23 12:24:05 EST",
+    "roster_ids": [
+      3,
+      8
+    ],
+    "parties": [
+      {
+        "roster_id": 3,
+        "display_name": "JofaGarv77",
+        "team_name": "Starvin Marvin"
+      },
+      {
+        "roster_id": 8,
+        "display_name": "KalCraig",
+        "team_name": "Forgot About Trey"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "8121",
+        "player_name": "Romeo Doubs",
+        "position": "WR",
+        "to_roster_id": 8,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 2,
+        "original_roster_id": 1,
+        "to_roster_id": 3,
+        "from_roster_id": 8
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 5,
+        "original_roster_id": 8,
+        "to_roster_id": 3,
+        "from_roster_id": 8
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 14,
+    "transaction_id": "1303901622455246848",
+    "created": 1765236881415,
+    "created_local": "2025-12-08 18:34:41 EST",
+    "roster_ids": [
+      3,
+      9
+    ],
+    "parties": [
+      {
+        "roster_id": 3,
+        "display_name": "JofaGarv77",
+        "team_name": "Starvin Marvin"
+      },
+      {
+        "roster_id": 9,
+        "display_name": "BallzDeepnTDs",
+        "team_name": "GraveDiggers"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "1166",
+        "player_name": "Kirk Cousins",
+        "position": "QB",
+        "to_roster_id": 9,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 3,
+        "original_roster_id": 9,
+        "to_roster_id": 3,
+        "from_roster_id": 9
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 14,
+    "transaction_id": "1304228027986644992",
+    "created": 1765314702559,
+    "created_local": "2025-12-09 16:11:42 EST",
+    "roster_ids": [
+      2,
+      3
+    ],
+    "parties": [
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "The WR Whisperer"
+      },
+      {
+        "roster_id": 3,
+        "display_name": "JofaGarv77",
+        "team_name": "Starvin Marvin"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "11581",
+        "player_name": "MarShawn Lloyd",
+        "position": "RB",
+        "to_roster_id": 3,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "player",
+        "player_id": "3198",
+        "player_name": "Derrick Henry",
+        "position": "RB",
+        "to_roster_id": 2,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "player",
+        "player_id": "4881",
+        "player_name": "Lamar Jackson",
+        "position": "QB",
+        "to_roster_id": 2,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "player",
+        "player_id": "6804",
+        "player_name": "Jordan Love",
+        "position": "QB",
+        "to_roster_id": 3,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "player",
+        "player_id": "8132",
+        "player_name": "Tyler Allgeier",
+        "position": "RB",
+        "to_roster_id": 3,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2028",
+        "round": 1,
+        "original_roster_id": 3,
+        "to_roster_id": 2,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 1,
+        "original_roster_id": 8,
+        "to_roster_id": 3,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 1,
+        "original_roster_id": 9,
+        "to_roster_id": 3,
+        "from_roster_id": 2
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 14,
+    "transaction_id": "1304248943634313216",
+    "created": 1765319689238,
+    "created_local": "2025-12-09 17:34:49 EST",
+    "roster_ids": [
+      3,
+      12
+    ],
+    "parties": [
+      {
+        "roster_id": 3,
+        "display_name": "JofaGarv77",
+        "team_name": "Starvin Marvin"
+      },
+      {
+        "roster_id": 12,
+        "display_name": "hillzi420",
+        "team_name": "WatsOn Whacks Off"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "7049",
+        "player_name": "Jauan Jennings",
+        "position": "WR",
+        "to_roster_id": 12,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "player",
+        "player_id": "7607",
+        "player_name": "Michael Carter",
+        "position": "RB",
+        "to_roster_id": 3,
+        "from_roster_id": 12
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 3,
+        "original_roster_id": 12,
+        "to_roster_id": 3,
+        "from_roster_id": 12
+      }
+    ]
+  },
+  {
+    "season": "2025",
+    "week": 16,
+    "transaction_id": "1307146542196469760",
+    "created": 1766010530569,
+    "created_local": "2025-12-17 17:28:50 EST",
+    "roster_ids": [
+      2,
+      8
+    ],
+    "parties": [
+      {
+        "roster_id": 2,
+        "display_name": "Odog689",
+        "team_name": "The WR Whisperer"
+      },
+      {
+        "roster_id": 8,
+        "display_name": "KalCraig",
+        "team_name": "Forgot About Trey"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "11632",
+        "player_name": "Malik Nabers",
+        "position": "WR",
+        "to_roster_id": 2,
+        "from_roster_id": 8
+      },
+      {
+        "kind": "player",
+        "player_id": "6801",
+        "player_name": "Tee Higgins",
+        "position": "WR",
+        "to_roster_id": 8,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "player",
+        "player_id": "7569",
+        "player_name": "Nico Collins",
+        "position": "WR",
+        "to_roster_id": 8,
+        "from_roster_id": 2
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 3,
+        "original_roster_id": 8,
+        "to_roster_id": 2,
+        "from_roster_id": 8
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2026",
+        "round": 4,
+        "original_roster_id": 8,
+        "to_roster_id": 2,
+        "from_roster_id": 8
+      }
+    ]
+  }
+]

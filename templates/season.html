@@ -1,0 +1,49 @@
+{% extends "page.html" %}
+{% from "macros.html" import team, playoff_tree %}
+{% from "components.html" import chip, stat_card, method_note, crumbs, prev_next, scoreboard, achievement_cards %}
+{% from "_standings.html" import standings_table %}
+{% block crumbs %}{{ crumbs([('Home', base ~ 'index.html'), ('Seasons', base ~ 'seasons/index.html'), (season.season ~ ' season', None)]) }}{% endblock %}
+{% block page %}
+{{ prev_next((prev_season ~ ' season', base ~ 'seasons/' ~ prev_season ~ '.html') if prev_season else None, (next_season ~ ' season', base ~ 'seasons/' ~ next_season ~ '.html') if next_season else None, 'season') }}
+<div class="page-top tier-ceremonial-lite">
+  {% if champion and champion.status == 'complete' %}
+  <p>{{ chip('champ', season.season ~ ' champion') }}
+    <a href="{{ base }}franchises/{{ champion.champion.roster_id }}.html"><strong>{{ champion.champion.team_name or champion.champion.display_name }}</strong></a>
+    ({{ champion.champion.display_name }})
+    {% if champion.championship_matchup_path %} · <a href="{{ base }}{{ champion.championship_matchup_path }}">Championship box score</a>{% endif %}</p>
+  {% else %}
+  <p>{{ chip('muted', 'Season in progress') }}</p>
+  {% endif %}
+</div>
+{% if champion and champion.tree %}
+<section class="section tier-competitive" id="bracket">
+  <h2>Playoff bracket</h2>
+  {{ playoff_tree(champion.tree, franchises, base) }}
+</section>
+{% endif %}
+<section class="section tier-analytical" id="standings">
+  <h2>Regular-season standings</h2>
+  <p class="lede">Weeks 1–14. The top {{ season.playoff_teams or 6 }} reach the winners bracket. Column headings sort the table.</p>
+  {{ standings_table(standings, franchises, base, season.playoff_teams or 6, outcomes, season.status == 'in_season') }}
+  {% call method_note('About these numbers') %}
+    <p>Wins, losses and official points for cover the 14-game regular season (weeks 1–14). Playoff games appear in the bracket above and on the week pages. Only scored paired games have box-score pages.</p>
+  {% endcall %}
+</section>
+{% if week_items %}
+<section class="section tier-competitive" id="weeks">
+  <h2>Weekly results</h2>
+  <ul class="week-chips week-chips-lg">
+  {% for w in week_items %}
+    <li><a href="{{ base }}seasons/{{ season.season }}/week-{{ w.week }}.html">Week {{ w.week }}{% if w.title %}<small>Championship</small>{% elif w.kind == 'playoff' %}<small>Playoffs</small>{% endif %}</a></li>
+  {% endfor %}
+  </ul>
+  <div class="sec-head"><h3>Latest scored week · Week {{ latest_wk }}</h3><a class="sec-link" href="{{ base }}seasons/{{ season.season }}/week-{{ latest_wk }}.html">Week page →</a></div>
+  {{ scoreboard(season_games, franchises, base) }}
+  {% if latest_story %}
+  <div class="sec-head"><h3>Week {{ latest_wk }} highlights</h3><span class="label-calc">Calculated by LOEF</span></div>
+  {{ achievement_cards(latest_story, franchises, base) }}
+  {% endif %}
+  <p class="sec-link-row"><a href="{{ base }}drafts/{{ season.season }}.html">{{ season.season }} draft board →</a> · <a href="{{ base }}trades.html?season={{ season.season }}">{{ season.season }} trades</a> · <a href="{{ base }}records.html">Records</a> · <a href="{{ base }}championships.html#season-{{ season.season }}">Championship history</a></p>
+</section>
+{% endif %}
+{% endblock %}

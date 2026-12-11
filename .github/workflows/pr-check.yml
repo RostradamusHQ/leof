@@ -1,0 +1,74 @@
+# Required status check for the branch ruleset on main.
+# After this has run once, add the check name "Validate and build" to the ruleset.
+# Runs the same seven gates as the deploy workflow, in the same order, plus the unit tests.
+# Does not deploy and does not request Pages permissions.
+
+name: Validate and build
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-and-build:
+    name: Validate and build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # full history, so the secret scan covers every commit in the pull request
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install build dependencies (pinned)
+        run: pip install -r requirements.txt
+
+      - name: "Gate 1: validate public data"
+        run: python scripts/validate.py
+
+      - name: "Gate 2: repository guard"
+        run: python scripts/repo_guard.py
+
+      - name: "Gate 3: public-data allowlist"
+        run: python scripts/public_allowlist.py --check
+
+      - name: "Gate 4: secret scan (gitleaks, full git history)"
+        env:
+          GITLEAKS_VERSION: "8.30.1"
+          GITLEAKS_SHA256: "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb"
+        run: |
+          set -euo pipefail
+          curl -sSfL -o /tmp/gitleaks.tgz "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz"
+          echo "${GITLEAKS_SHA256}  /tmp/gitleaks.tgz" | sha256sum -c -
+          tar -xzf /tmp/gitleaks.tgz -C /tmp gitleaks
+          /tmp/gitleaks git . --no-banner --redact
+
+      - name: "Gate 5: approved images"
+        run: python scripts/approved_images_check.py
+
+      - name: "Gate 5b: branding lock (owner-approved logos, colours and league branding)"
+        run: python scripts/branding_lock.py --check
+
+      - name: "Gate 6: build static site"
+        env:
+          SITE_BASE_PATH: /leof/
+        run: python scripts/build_site.py
+
+      - name: "Gate 7: internal links (production base path)"
+        run: python scripts/check_links.py _site /leof/
+
+      - name: Built-site guard
+        run: python scripts/repo_guard.py --site _site
+
+      - name: Unit tests (logo blocklist, refresh guard)
+        run: |
+          python scripts/tests/test_logo_blocklist.py
+          python scripts/tests/test_refresh_guard.py

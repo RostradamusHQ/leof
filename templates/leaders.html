@@ -1,0 +1,49 @@
+{% extends "page.html" %}
+{% from "components.html" import player_link, chip %}
+{% block body_class %}tier-analytical{% endblock %}
+{% block page %}
+<section class="section">
+<p class="lede">{{ leaders.scope }}</p>
+{% if leaders.scoring_notes %}
+<ul class="headlines">
+  {% for season, note in leaders.scoring_notes.items() %}
+  <li>{{ note }}</li>
+  {% endfor %}
+</ul>
+{% endif %}
+<h2>Career points in listed weeks</h2>
+<div class="table-wrap" tabindex="0"><table class="data sortable">
+  <thead><tr><th class="num">Rk</th><th>Player</th><th>Pos</th><th class="num">Pts</th><th class="num">Starter pts</th><th class="num">Weeks</th></tr></thead>
+  <tbody>
+  {% for p in leaders.career[:50] %}
+    <tr>
+      <td class="num">{{ loop.index }}</td>
+      <td>{{ player_link(p.player_id, p.full_name, base, position=p.position) }}</td>
+      <td>{{ p.position or '—' }}</td>
+      <td class="num">{{ '%.2f'|format(p.career_points) }}</td>
+      <td class="num">{{ '%.2f'|format(p.career_starter_points) }}</td>
+      <td class="num">{{ p.listed_weeks }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table></div>
+{% for season, rows in leaders.by_season.items()|sort(reverse=True) %}
+<h2>{{ season }}</h2>
+<p class="caveat">{{ leaders.scoring_notes[season] if leaders.scoring_notes and season in leaders.scoring_notes else '' }}</p>
+<div class="table-wrap" tabindex="0"><table class="data sortable">
+  <thead><tr><th class="num">Rk</th><th>Player</th><th>Pos</th><th class="num">Pts</th><th class="num">Starter pts</th></tr></thead>
+  <tbody>
+  {% for p in rows[:25] %}
+    <tr>
+      <td class="num">{{ loop.index }}</td>
+      <td>{{ player_link(p.player_id, p.full_name, base, position=p.position) }}</td>
+      <td>{{ p.position or '—' }}</td>
+      <td class="num">{{ '%.2f'|format(p.points) }}</td>
+      <td class="num">{{ '%.2f'|format(p.starter_points) }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table></div>
+{% endfor %}
+</section>
+{% endblock %}

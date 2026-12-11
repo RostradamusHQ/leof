@@ -1,0 +1,1022 @@
+[
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 1,
+    "round": 1,
+    "draft_slot": 1,
+    "roster_id": 7,
+    "player_id": "12527",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Ashton",
+      "last_name": "Jeanty",
+      "position": "RB",
+      "team": "LV",
+      "player_id": "12527",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 2,
+    "round": 1,
+    "draft_slot": 2,
+    "roster_id": 10,
+    "player_id": "12522",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Cameron",
+      "last_name": "Ward",
+      "position": "QB",
+      "team": "TEN",
+      "player_id": "12522",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 3,
+    "round": 1,
+    "draft_slot": 3,
+    "roster_id": 4,
+    "player_id": "12530",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Travis",
+      "last_name": "Hunter",
+      "position": "WR",
+      "team": "JAX",
+      "player_id": "12530",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 4,
+    "round": 1,
+    "draft_slot": 4,
+    "roster_id": 2,
+    "player_id": "12507",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Omarion",
+      "last_name": "Hampton",
+      "position": "RB",
+      "team": "LAC",
+      "player_id": "12507",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 5,
+    "round": 1,
+    "draft_slot": 5,
+    "roster_id": 5,
+    "player_id": "12512",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Quinshon",
+      "last_name": "Judkins",
+      "position": "RB",
+      "team": "CLE",
+      "player_id": "12512",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 6,
+    "round": 1,
+    "draft_slot": 6,
+    "roster_id": 2,
+    "player_id": "12529",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "TreVeyon",
+      "last_name": "Henderson",
+      "position": "RB",
+      "team": "NE",
+      "player_id": "12529",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 7,
+    "round": 1,
+    "draft_slot": 7,
+    "roster_id": 11,
+    "player_id": "12489",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "RJ",
+      "last_name": "Harvey",
+      "position": "RB",
+      "team": "DEN",
+      "player_id": "12489",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 8,
+    "round": 1,
+    "draft_slot": 8,
+    "roster_id": 9,
+    "player_id": "12504",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Kaleb",
+      "last_name": "Johnson",
+      "position": "RB",
+      "team": "PIT",
+      "player_id": "12504",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 9,
+    "round": 1,
+    "draft_slot": 9,
+    "roster_id": 6,
+    "player_id": "12526",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Tetairoa",
+      "last_name": "McMillan",
+      "position": "WR",
+      "team": "CAR",
+      "player_id": "12526",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 10,
+    "round": 1,
+    "draft_slot": 10,
+    "roster_id": 2,
+    "player_id": "12508",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Jaxson",
+      "last_name": "Dart",
+      "position": "QB",
+      "team": "NYG",
+      "player_id": "12508",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 11,
+    "round": 1,
+    "draft_slot": 11,
+    "roster_id": 10,
+    "player_id": "12518",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Tyler",
+      "last_name": "Warren",
+      "position": "TE",
+      "team": "IND",
+      "player_id": "12518",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 12,
+    "round": 1,
+    "draft_slot": 12,
+    "roster_id": 1,
+    "player_id": "12514",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Emeka",
+      "last_name": "Egbuka",
+      "position": "WR",
+      "team": "TB",
+      "player_id": "12514",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 13,
+    "round": 2,
+    "draft_slot": 1,
+    "roster_id": 8,
+    "player_id": "12517",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Colston",
+      "last_name": "Loveland",
+      "position": "TE",
+      "team": "CHI",
+      "player_id": "12517",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 14,
+    "round": 2,
+    "draft_slot": 2,
+    "roster_id": 8,
+    "player_id": "12501",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Matthew",
+      "last_name": "Golden",
+      "position": "WR",
+      "team": "GB",
+      "player_id": "12501",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 15,
+    "round": 2,
+    "draft_slot": 3,
+    "roster_id": 4,
+    "player_id": "12524",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Shedeur",
+      "last_name": "Sanders",
+      "position": "QB",
+      "team": "CLE",
+      "player_id": "12524",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 16,
+    "round": 2,
+    "draft_slot": 4,
+    "roster_id": 8,
+    "player_id": "12484",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Jayden",
+      "last_name": "Higgins",
+      "position": "WR",
+      "team": "HOU",
+      "player_id": "12484",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 17,
+    "round": 2,
+    "draft_slot": 5,
+    "roster_id": 2,
+    "player_id": "12510",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Jalen",
+      "last_name": "Milroe",
+      "position": "QB",
+      "team": "SEA",
+      "player_id": "12510",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 18,
+    "round": 2,
+    "draft_slot": 6,
+    "roster_id": 6,
+    "player_id": "12519",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Luther",
+      "last_name": "Burden",
+      "position": "WR",
+      "team": "CHI",
+      "player_id": "12519",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 19,
+    "round": 2,
+    "draft_slot": 7,
+    "roster_id": 11,
+    "player_id": "12481",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Cam",
+      "last_name": "Skattebo",
+      "position": "RB",
+      "team": "NYG",
+      "player_id": "12481",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 20,
+    "round": 2,
+    "draft_slot": 8,
+    "roster_id": 5,
+    "player_id": "12498",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Mason",
+      "last_name": "Taylor",
+      "position": "TE",
+      "team": "NYJ",
+      "player_id": "12498",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 21,
+    "round": 2,
+    "draft_slot": 9,
+    "roster_id": 9,
+    "player_id": "12457",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Jaydon",
+      "last_name": "Blue",
+      "position": "RB",
+      "team": "DAL",
+      "player_id": "12457",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 22,
+    "round": 2,
+    "draft_slot": 10,
+    "roster_id": 6,
+    "player_id": "12533",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Jacory",
+      "last_name": "Croskey-Merritt",
+      "position": "RB",
+      "team": "WAS",
+      "player_id": "12533",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 23,
+    "round": 2,
+    "draft_slot": 11,
+    "roster_id": 12,
+    "player_id": "12509",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Tre'",
+      "last_name": "Harris",
+      "position": "WR",
+      "team": "LAC",
+      "player_id": "12509",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 24,
+    "round": 2,
+    "draft_slot": 12,
+    "roster_id": 1,
+    "player_id": "12483",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Jack",
+      "last_name": "Bech",
+      "position": "WR",
+      "team": "LV",
+      "player_id": "12483",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 25,
+    "round": 3,
+    "draft_slot": 1,
+    "roster_id": 6,
+    "player_id": "12490",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Bhayshul",
+      "last_name": "Tuten",
+      "position": "RB",
+      "team": "JAX",
+      "player_id": "12490",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 26,
+    "round": 3,
+    "draft_slot": 2,
+    "roster_id": 3,
+    "player_id": "12495",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Ollie",
+      "last_name": "Gordon",
+      "position": "RB",
+      "team": "MIA",
+      "player_id": "12495",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 27,
+    "round": 3,
+    "draft_slot": 3,
+    "roster_id": 4,
+    "player_id": "12521",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Elijah",
+      "last_name": "Arroyo",
+      "position": "TE",
+      "team": "SEA",
+      "player_id": "12521",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 28,
+    "round": 3,
+    "draft_slot": 4,
+    "roster_id": 10,
+    "player_id": "12476",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Devin",
+      "last_name": "Neal",
+      "position": "RB",
+      "team": "NO",
+      "player_id": "12476",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 29,
+    "round": 3,
+    "draft_slot": 5,
+    "roster_id": 5,
+    "player_id": "12541",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Dont'e",
+      "last_name": "Thornton",
+      "position": "WR",
+      "team": "LV",
+      "player_id": "12541",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 30,
+    "round": 3,
+    "draft_slot": 6,
+    "roster_id": 10,
+    "player_id": "12499",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Elic",
+      "last_name": "Ayomanor",
+      "position": "WR",
+      "team": "TEN",
+      "player_id": "12499",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 31,
+    "round": 3,
+    "draft_slot": 7,
+    "roster_id": 11,
+    "player_id": "12547",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Kyle",
+      "last_name": "Williams",
+      "position": "WR",
+      "team": "NE",
+      "player_id": "12547",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 32,
+    "round": 3,
+    "draft_slot": 8,
+    "roster_id": 8,
+    "player_id": "12545",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Tyler",
+      "last_name": "Shough",
+      "position": "QB",
+      "team": "NO",
+      "player_id": "12545",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 33,
+    "round": 3,
+    "draft_slot": 9,
+    "roster_id": 5,
+    "player_id": "12535",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Isaac",
+      "last_name": "TeSlaa",
+      "position": "WR",
+      "team": "DET",
+      "player_id": "12535",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 34,
+    "round": 3,
+    "draft_slot": 10,
+    "roster_id": 11,
+    "player_id": "12469",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Dylan",
+      "last_name": "Sampson",
+      "position": "RB",
+      "team": "CLE",
+      "player_id": "12469",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 35,
+    "round": 3,
+    "draft_slot": 11,
+    "roster_id": 8,
+    "player_id": "12487",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Terrance",
+      "last_name": "Ferguson",
+      "position": "TE",
+      "team": "LAR",
+      "player_id": "12487",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 36,
+    "round": 3,
+    "draft_slot": 12,
+    "roster_id": 4,
+    "player_id": "12467",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Jordan",
+      "last_name": "James",
+      "position": "RB",
+      "team": "SF",
+      "player_id": "12467",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 37,
+    "round": 4,
+    "draft_slot": 1,
+    "roster_id": 7,
+    "player_id": "12536",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Jaylin",
+      "last_name": "Noel",
+      "position": "WR",
+      "team": "HOU",
+      "player_id": "12536",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 38,
+    "round": 4,
+    "draft_slot": 2,
+    "roster_id": 6,
+    "player_id": "12471",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "DJ",
+      "last_name": "Giddens",
+      "position": "RB",
+      "team": "IND",
+      "player_id": "12471",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 39,
+    "round": 4,
+    "draft_slot": 3,
+    "roster_id": 4,
+    "player_id": "13065",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Ben",
+      "last_name": "Wooldridge",
+      "position": "QB",
+      "team": "NE",
+      "player_id": "13065",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 40,
+    "round": 4,
+    "draft_slot": 4,
+    "roster_id": 10,
+    "player_id": "12500",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Quinn",
+      "last_name": "Ewers",
+      "position": "QB",
+      "team": "MIA",
+      "player_id": "12500",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 41,
+    "round": 4,
+    "draft_slot": 5,
+    "roster_id": 5,
+    "player_id": "12470",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Riley",
+      "last_name": "Leonard",
+      "position": "QB",
+      "team": "IND",
+      "player_id": "12470",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 42,
+    "round": 4,
+    "draft_slot": 6,
+    "roster_id": 2,
+    "player_id": "12506",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Harold",
+      "last_name": "Fannin",
+      "position": "TE",
+      "team": "CLE",
+      "player_id": "12506",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 43,
+    "round": 4,
+    "draft_slot": 7,
+    "roster_id": 11,
+    "player_id": "12511",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Will",
+      "last_name": "Howard",
+      "position": "QB",
+      "team": "PIT",
+      "player_id": "12511",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 44,
+    "round": 4,
+    "draft_slot": 8,
+    "roster_id": 9,
+    "player_id": "12543",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Tahj",
+      "last_name": "Brooks",
+      "position": "RB",
+      "team": "CIN",
+      "player_id": "12543",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 45,
+    "round": 4,
+    "draft_slot": 9,
+    "roster_id": 7,
+    "player_id": "12492",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Pat",
+      "last_name": "Bryant",
+      "position": "WR",
+      "team": "DEN",
+      "player_id": "12492",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 46,
+    "round": 4,
+    "draft_slot": 10,
+    "roster_id": 10,
+    "player_id": "12497",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Tory",
+      "last_name": "Horton",
+      "position": "WR",
+      "team": "SEA",
+      "player_id": "12497",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 47,
+    "round": 4,
+    "draft_slot": 11,
+    "roster_id": 11,
+    "player_id": "12486",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Dillon",
+      "last_name": "Gabriel",
+      "position": "QB",
+      "team": "CLE",
+      "player_id": "12486",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 48,
+    "round": 4,
+    "draft_slot": 12,
+    "roster_id": 1,
+    "player_id": "12474",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Woody",
+      "last_name": "Marks",
+      "position": "RB",
+      "team": "HOU",
+      "player_id": "12474",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 49,
+    "round": 5,
+    "draft_slot": 1,
+    "roster_id": 12,
+    "player_id": "12496",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Tai",
+      "last_name": "Felton",
+      "position": "WR",
+      "team": "MIN",
+      "player_id": "12496",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 50,
+    "round": 5,
+    "draft_slot": 2,
+    "roster_id": 3,
+    "player_id": "11569",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Jarquez",
+      "last_name": "Hunter",
+      "position": "RB",
+      "team": "LAR",
+      "player_id": "11569",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 51,
+    "round": 5,
+    "draft_slot": 3,
+    "roster_id": 4,
+    "player_id": "12531",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Trevor",
+      "last_name": "Etienne",
+      "position": "RB",
+      "team": "CAR",
+      "player_id": "12531",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 52,
+    "round": 5,
+    "draft_slot": 4,
+    "roster_id": 2,
+    "player_id": "12503",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Isaiah",
+      "last_name": "Bond",
+      "position": "WR",
+      "team": "CLE",
+      "player_id": "12503",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 53,
+    "round": 5,
+    "draft_slot": 5,
+    "roster_id": 3,
+    "player_id": "12540",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Chimere",
+      "last_name": "Dike",
+      "position": "WR",
+      "team": "TEN",
+      "player_id": "12540",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 54,
+    "round": 5,
+    "draft_slot": 6,
+    "roster_id": 3,
+    "player_id": "12455",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Brashard",
+      "last_name": "Smith",
+      "position": "RB",
+      "team": "KC",
+      "player_id": "12455",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 55,
+    "round": 5,
+    "draft_slot": 7,
+    "roster_id": 11,
+    "player_id": "12574",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Abdul",
+      "last_name": "Carter",
+      "position": "DL",
+      "team": "NYG",
+      "player_id": "12574",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 56,
+    "round": 5,
+    "draft_slot": 8,
+    "roster_id": 9,
+    "player_id": "12534",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Kyle",
+      "last_name": "Monangai",
+      "position": "RB",
+      "team": "CHI",
+      "player_id": "12534",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 57,
+    "round": 5,
+    "draft_slot": 9,
+    "roster_id": 3,
+    "player_id": "12502",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Gunnar",
+      "last_name": "Helm",
+      "position": "TE",
+      "team": "TEN",
+      "player_id": "12502",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 58,
+    "round": 5,
+    "draft_slot": 10,
+    "roster_id": 3,
+    "player_id": "12494",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Kyle",
+      "last_name": "McCord",
+      "position": "QB",
+      "team": "PHI",
+      "player_id": "12494",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 59,
+    "round": 5,
+    "draft_slot": 11,
+    "roster_id": 12,
+    "player_id": "12568",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Jalon",
+      "last_name": "Walker",
+      "position": "DL",
+      "team": "ATL",
+      "player_id": "12568",
+      "status": "Active"
+    }
+  },
+  {
+    "draft_id": "1181074642106073089",
+    "pick_no": 60,
+    "round": 5,
+    "draft_slot": 12,
+    "roster_id": 1,
+    "player_id": "12505",
+    "is_keeper": null,
+    "metadata": {
+      "first_name": "Jalen",
+      "last_name": "Royals",
+      "position": "WR",
+      "team": "KC",
+      "player_id": "12505",
+      "status": "Active"
+    }
+  }
+]

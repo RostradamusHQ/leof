@@ -1,0 +1,4 @@
+WARNING: 2026 roster 1: known PF discrepancy official=1828.96 sum=1828.46
+WARNING: 2026 roster 2: known PF discrepancy official=1923.35 sum=1924.35
+WARNING: 2026 roster 5: known PF discrepancy official=1816.03 sum=1815.53
+OK: validation passed with 3 warning(s)
