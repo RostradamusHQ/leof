@@ -2524,7 +2524,7 @@
           "player_id": "10897",
           "player_name": "Tyrique Stevenson Sr.",
           "position": "CB",
-          "nfl_team": null,
+          "nfl_team": "MIA",
           "points": 4.5,
           "empty": false,
           "path": "players/10897.html"
@@ -4686,7 +4686,7 @@
           "player_id": "7496",
           "player_name": "Nick Westbrook-Ikhine",
           "position": "WR",
-          "nfl_team": null,
+          "nfl_team": "IND",
           "points": 9.7,
           "empty": false,
           "path": "players/7496.html"

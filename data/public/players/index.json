@@ -705,7 +705,7 @@
     "stats_are_partial": true,
     "completeness_status": "incomplete",
     "career_points": 26.5,
-    "current_franchise": "Get ARich or Die Trying"
+    "current_franchise": null
   },
   {
     "player_id": "12889",
@@ -951,7 +951,7 @@
     "player_id": "12269",
     "full_name": "Brandon Codrington",
     "position": "DB",
-    "nfl_team": "SF",
+    "nfl_team": null,
     "path": "players/12269.html",
     "proven_appearance_count": 8,
     "stats_are_partial": true,
@@ -3273,7 +3273,7 @@
     "stats_are_partial": true,
     "completeness_status": "incomplete",
     "career_points": 45.0,
-    "current_franchise": "Joe Buck Yourself"
+    "current_franchise": null
   },
   {
     "player_id": "13427",
@@ -3669,7 +3669,7 @@
     "stats_are_partial": true,
     "completeness_status": "incomplete",
     "career_points": 22.0,
-    "current_franchise": null
+    "current_franchise": "Get ARich or Die Trying"
   },
   {
     "player_id": "5008",
@@ -8775,7 +8775,7 @@
     "player_id": "7496",
     "full_name": "Nick Westbrook-Ikhine",
     "position": "WR",
-    "nfl_team": null,
+    "nfl_team": "IND",
     "path": "players/7496.html",
     "proven_appearance_count": 40,
     "stats_are_partial": true,
@@ -11199,7 +11199,7 @@
     "player_id": "10897",
     "full_name": "Tyrique Stevenson Sr.",
     "position": "CB",
-    "nfl_team": null,
+    "nfl_team": "MIA",
     "path": "players/10897.html",
     "proven_appearance_count": 4,
     "stats_are_partial": true,

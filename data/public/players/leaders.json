@@ -6572,7 +6572,7 @@
       "career_starter_points": 40.5,
       "listed_weeks": 18,
       "starts": 11,
-      "current_franchise": "Joe Buck Yourself"
+      "current_franchise": null
     },
     {
       "player_id": "8123",
@@ -7386,7 +7386,7 @@
       "career_starter_points": 20.0,
       "listed_weeks": 5,
       "starts": 4,
-      "current_franchise": "Get ARich or Die Trying"
+      "current_franchise": null
     },
     {
       "player_id": "12523",
@@ -7672,7 +7672,7 @@
       "career_starter_points": 13.0,
       "listed_weeks": 4,
       "starts": 2,
-      "current_franchise": null
+      "current_franchise": "Get ARich or Die Trying"
     },
     {
       "player_id": "11701",

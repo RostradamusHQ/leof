@@ -1079,7 +1079,7 @@
     "label": "Dike Dynasty",
     "on_taxi": false,
     "on_reserve": false,
-    "on_current_starters": true,
+    "on_current_starters": false,
     "snapshot": "2026 Sleeper roster file"
   },
   "original_draft": {

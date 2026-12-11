@@ -1273,7 +1273,7 @@
           "player_id": "12269",
           "player_name": "Brandon Codrington",
           "position": "DB",
-          "nfl_team": "SF",
+          "nfl_team": null,
           "points": 0.0,
           "empty": false,
           "path": "players/12269.html"
@@ -3409,7 +3409,7 @@
           "player_id": "10897",
           "player_name": "Tyrique Stevenson Sr.",
           "position": "CB",
-          "nfl_team": null,
+          "nfl_team": "MIA",
           "points": 5.5,
           "empty": false,
           "path": "players/10897.html"
