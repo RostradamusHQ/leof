@@ -1092,3 +1092,23 @@ a.mcard-link .mc-score, a.mcard-link:hover .mc-score { text-decoration: none; }
   .mc-score.side-b { justify-content: flex-start; }
 }
 .update-flag { margin-inline-start: .4rem; padding: .16rem .48rem; border-radius: 1rem; background: #f3d38b; color: #191725; font-size: .75rem; vertical-align: middle; }
+.hon-years,.hon-leaders a,.hon-team summary{display:flex;align-items:center;gap:.75rem}
+.hon-years{flex-wrap:wrap;margin:1rem 0 2rem;gap:.4rem}
+.hon-years a{padding:.6rem .8rem;border-radius:.5rem;background:var(--card);font-weight:700;text-decoration:none}
+.hon-years a[aria-current]{background:var(--gold-hi);color:var(--ink)}
+.hon-leaders a{padding:1rem;background:linear-gradient(110deg,var(--card-hi),var(--surface));border-left:4px solid var(--gold);border-radius:.6rem;color:var(--text);margin:.5rem 0;text-decoration:none}
+.hon-leaders b{font:700 2rem Inter,sans-serif;color:var(--gold-hi);margin-left:auto}
+.hon-leaders small{display:block;color:var(--text-2);margin-top:.25rem}
+.hon-team{border-bottom:1px solid var(--card-hi);scroll-margin-top:6rem}
+.hon-team summary{padding:.9rem .5rem;cursor:pointer;font-weight:700}
+.hon-team summary:before{content:'+';color:var(--gold-hi)}
+.hon-team[open] summary:before{content:'−'}
+.hon-team summary span{margin-left:auto;white-space:nowrap}
+.hon-team:target,.hon-team summary:hover,.hon-leaders a:hover{background:var(--card)}
+.hon-place{color:var(--gold-hi)}.hon-place.p2{color:#dce3f0}.hon-place.p3{color:#ffbc94}
+@media(max-width:480px){
+  .hon-years{display:grid;grid-template-columns:repeat(5,1fr);gap:.25rem}
+  .hon-years a{font-size:.86rem;padding:.8rem .12rem;text-align:center;white-space:nowrap}
+  .hon-team summary{gap:.4rem;font-size:.9rem}
+  #podiums th:first-child,#podiums td:first-child,#median-table th:first-child,#median-table td:first-child{position:sticky;left:0;background:var(--surface);max-width:8rem;white-space:normal;z-index:1}
+}
