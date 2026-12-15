@@ -1091,3 +1091,4 @@ a.mcard-link .mc-score, a.mcard-link:hover .mc-score { text-decoration: none; }
   .mc-score.side-a { justify-content: flex-end; }
   .mc-score.side-b { justify-content: flex-start; }
 }
+.update-flag { margin-inline-start: .4rem; padding: .16rem .48rem; border-radius: 1rem; background: #f3d38b; color: #191725; font-size: .75rem; vertical-align: middle; }

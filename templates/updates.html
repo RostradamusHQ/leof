@@ -1,0 +1,13 @@
+{% extends "page.html" %}
+{% block page %}
+<section class="section" data-read-updates>
+  <p class="kicker">December 15, 2026 · Standings</p>
+  <h2>How much did your opponents leave on the bench?</h2>
+  <p class="lede">Compare the points you faced with the points your opponents could have scored. Sort any season by MaxPA or opponent efficiency.</p>
+  <p><a href="{{ base }}seasons/2026.html#standings">View 2026 standings →</a></p>
+  <h3 id="method">Reading the numbers</h3>
+  <p><strong>Max PF</strong> is Sleeper’s potential points for your team. <strong>MaxPA</strong> adds up the best lineup each opponent could field in the regular-season week you played them.</p>
+  <p><strong>Opponent efficiency</strong> is official PA divided by MaxPA. If opponents scored 1,800 out of a possible 2,000 points, you faced 90% of their potential scoring. A higher percentage means they left fewer points on the bench.</p>
+  <p>LOEF calculates MaxPA from weekly player lists and position eligibility. Sleeper’s weekly files don’t identify taxi and IR players separately, so the calculation may include unavailable players. Sleeper calculates Max PF separately. Small scoring corrections can also affect official PA.</p>
+</section>
+{% endblock %}

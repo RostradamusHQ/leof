@@ -138,6 +138,16 @@
     }
   });
 
+  function showUpdates() {
+    try {
+      var version = doc.body.dataset.update;
+      if (doc.querySelector("[data-read-updates]")) localStorage.setItem("loef:last-update", version);
+      var badge = doc.querySelector(".update-flag");
+      if (badge) badge.hidden = localStorage.getItem("loef:last-update") === version;
+    } catch (_) { /* Storage is optional. */ }
+  }
+  showUpdates();
+  window.addEventListener("pageshow", showUpdates);
   /* ---------- Sortable tables (button headers, aria-sort) ---------- */
   function cellValue(td, numeric) {
     var v = td ? (td.getAttribute("data-v") || td.textContent).trim() : "";
