@@ -151,6 +151,7 @@ def build_search(ctx, franchise_list, seasons, champions, records, trades, draft
             if c.get("championship_matchup_path"):
                 add("Box score", f"{c['season']} championship game", c["championship_matchup_path"], "Winners-bracket final")
     for s in seasons:
+        add("Season", f"{s['season']} Weekly Honours", f"honours/{s['season']}.html", "Podiums and median records", "medals weekly honours median")
         add("Season", f"{s['season']} season", f"seasons/{s['season']}.html", str(s.get("status", "")).replace("_", " "), "standings playoffs")
     for d in drafts:
         add("Draft", f"{d['season']} draft", f"drafts/{d['season']}.html", f"{d.get('rounds')} rounds")
@@ -192,6 +193,7 @@ def build_search(ctx, franchise_list, seasons, champions, records, trades, draft
 
 
 from opposition import enrich
+from honours import read_season, summarize
 
 def main():
     base = base_path()
@@ -286,6 +288,18 @@ def main():
     import hashlib
     ctx["update_id"] = hashlib.sha256((TEMPLATES / "updates.html").read_bytes()).hexdigest()[:12]
     render("updates.html", "updates.html", page_title="What’s New", lede="Website changes and new features")
+    periods = [str(s["season"]) for s in reversed(seasons)] + ["all"]
+    history = []
+    for season_info in seasons:
+        names, entries = read_season(PUB, season_info)
+        history.extend(entries)
+        year = str(season_info["season"])
+        render("honours.html", f"honours/{year}.html", page_title=f"{year} Weekly Honours",
+               lede="Podium finishes and records against the median", rows=summarize(names, entries),
+               period=year, periods=periods)
+    render("honours.html", "honours/all.html", page_title="All-time Weekly Honours",
+           lede="Every regular season on Sleeper", rows=summarize(names, history),
+           period="all", periods=periods)
     season_outcomes = {}
     for c in champions:
         if c.get("status") != "complete":

@@ -247,3 +247,16 @@
     } catch (err) { /* storage unavailable: browser default applies */ }
   })();
 })();
+
+(function () {
+  function showTeam() {
+    var el = document.getElementById(location.hash.slice(1));
+    if (el && el.matches('details.hon-team')) el.open = true;
+  }
+  window.addEventListener('hashchange', showTeam);
+  document.addEventListener("click", function (e) {
+    var link = e.target.closest('a[href^="#team-"]');
+    if (link && link.hash === location.hash) showTeam();
+  });
+  showTeam();
+})();

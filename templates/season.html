@@ -23,6 +23,7 @@
 {% endif %}
 <section class="section tier-analytical" id="standings">
   <h2>Regular-season standings</h2>
+  <p><a href="{{ base }}honours/{{ season.season }}.html">Weekly Honours</a> · <a href="{{ base }}honours/{{ season.season }}.html#median">Median Records</a></p>
   <p class="lede">Weeks 1–14. The top {{ season.playoff_teams or 6 }} reach the winners bracket. Column headings sort the table.</p>
   {{ standings_table(standings, franchises, base, season.playoff_teams or 6, outcomes, season.status == 'in_season') }}
   {% call method_note('About these numbers') %}

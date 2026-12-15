@@ -14,7 +14,7 @@
     <div class="season-flag">
       {% if in_season %}{{ current.season }} season in progress · through week {{ current.last_scored_leg }}{% else %}{{ current.season }} · {{ current.status | replace('_', ' ') }}{% endif %}
     </div>
-    <p><a href="{{ base }}updates.html">What’s New <strong class="update-flag" hidden>New</strong></a></p>
+    <p><a href="{{ base }}honours/{{ current.season }}.html">Weekly Honours</a> · <a href="{{ base }}honours/{{ current.season }}.html#median">Median Records</a> · <a href="{{ base }}updates.html">What’s New <strong class="update-flag" hidden>New</strong></a></p>
     {% if refresh %}<p class="refresh-stamp">Data last refreshed from Sleeper: <time datetime="{{ refresh.fetched_at_utc }}"><strong>{{ refresh.display_toronto }}</strong></time></p>{% endif %}
     <div class="stat-grid stat-strip">
       {{ stat_card('Seasons on record', n_seasons, '2023 to ' ~ current.season, '') }}

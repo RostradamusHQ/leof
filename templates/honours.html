@@ -1,0 +1,41 @@
+{% extends "page.html" %}
+{% from "macros.html" import logo %}
+{% block page %}
+<nav class="hon-years" aria-label="Honours by season">
+{% for year in periods %}<a href="{{ base }}honours/{{ year }}.html"{% if period == year %} aria-current="page"{% endif %}>{{ 'All-time' if year == 'all' else year }}</a>{% endfor %}
+</nav>
+{% if rows and rows[0].games %}
+{% if period == 'all' %}<p>Franchise totals follow the roster across manager and name changes. Streaks span regular seasons.</p>{% endif %}
+<p class="kicker">{{ rows[0].games|length }} regular-season weeks · Most podiums</p>
+<div class="hon-leaders">
+{% for r in rows if r.total == rows[0].total %}
+<a href="#team-{{ r.rid }}">{{ logo(franchises[r.rid],48,base) }}<span><strong>{{ r.name }}</strong><small>{{ r.medals[0] }} first · {{ r.medals[1] }} second · {{ r.medals[2] }} third</small></span><b>{{ r.total }}</b></a>
+{% endfor %}
+</div>
+<section class="section" id="medals">
+<h2>Podium table</h2>
+<p>Each week’s three highest scores earn a podium finish, even in a loss. Tied scores share a place and skip the next occupied rank.</p>
+<p class="scroll-hint">Swipe for medals and streaks.</p>
+<div class="table-wrap" tabindex="0"><table class="data sortable" id="podiums">
+<thead><tr><th>Franchise</th>{% for h in ['Total','1st','2nd','3rd','Best streak','Longest drought'] %}<th class="num">{{ h }}</th>{% endfor %}</tr></thead>
+<tbody>{% for r in rows %}<tr><td><a href="#team-{{ r.rid }}">{{ r.name }}</a></td><td class="num"><strong>{{ r.total }}</strong></td>{% for n in r.medals + [r.best,r.longest] %}<td class="num">{{ n }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+</table></div>
+<p class="refresh-stamp">Streaks count consecutive weeks on the podium. Droughts count consecutive weeks off it.</p>
+</section>
+<section class="section" id="median">
+<h2>Record against the median</h2>
+<p>What if you played the middle score every week? With 12 teams, the median is halfway between sixth and seventh. Beat it for a win, match it for a tie. The difference compares wins with your actual record. Official standings stay unchanged.</p>
+<div class="table-wrap" tabindex="0"><table class="data sortable" id="median-table">
+<thead><tr><th>Franchise</th><th class="num">Actual</th><th class="num">Median</th><th class="num">Win diff.</th></tr></thead>
+<tbody>{% for r in rows|sort(attribute='wins',reverse=true) %}<tr><td><a href="#team-{{ r.rid }}">{{ r.name }}</a></td><td class="num">{{ r.record }}</td><td class="num">{{ r.against }}</td><td class="num">{{ '%+d'|format(r.diff) if r.diff else '0' }}</td></tr>{% endfor %}</tbody>
+</table></div>
+</section>
+<section class="section"><h2>Week by week</h2>
+<p>Choose a franchise, then select any score to open its box score.</p>
+{% for r in rows %}
+<details class="hon-team" id="team-{{ r.rid }}"><summary>{{ logo(franchises[r.rid],28,base) }} {{ r.name }} <span>{{ r.against }}</span></summary>
+<div class="table-wrap" tabindex="0"><table class="data"><thead><tr><th>Week</th><th>Place</th><th>Score</th><th>Median</th><th>vs. median</th><th>Actual</th></tr></thead>
+<tbody>{% for g in r.games %}<tr><td>{{ g.year ~ ' · ' if period == 'all' else '' }}{{ g.week }}</td><td>{% if g.place <= 3 %}<strong class="hon-place p{{ g.place }}">{{ ['','1st','2nd','3rd'][g.place] }}</strong>{% else %}{{ g.place }}{% endif %}</td><td><a href="{{ base }}{{ g.path }}">{{ '%.2f'|format(g.points) }}</a></td><td>{{ g.middle }}</td><td>{{ g.result }}</td><td>{{ g.actual }}</td></tr>{% endfor %}</tbody></table></div>
+</details>{% endfor %}</section>
+{% else %}<p>Weekly results will appear after the first regular-season games are scored.</p>{% endif %}
+{% endblock %}
