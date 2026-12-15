@@ -1004,6 +1004,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 6,
+      "team_name": "Blaze World",
+      "display_name": "KcBlaze7",
+      "points": 6.1,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2026/week-14/roster-2-vs-roster-6.html",
+      "opponent_roster_id": 2,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -1046,8 +1062,8 @@
     ]
   },
   "proven_start_count": 7,
-  "proven_appearance_count": 62,
-  "proven_points_in_listed_weeks": 509.9,
+  "proven_appearance_count": 63,
+  "proven_points_in_listed_weeks": 516.0,
   "proven_points_as_starter": 63.5,
   "stats_are_partial": true,
   "current_franchise": {
@@ -1418,11 +1434,11 @@
       "roster_id": 6,
       "team_name": "Blaze World",
       "display_name": "KcBlaze7",
-      "points": 96.7,
+      "points": 102.8,
       "starter_points": 41.1,
-      "games_listed": 13,
+      "games_listed": 14,
       "starts": 3,
-      "regular_points": 96.7,
+      "regular_points": 102.8,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -1431,7 +1447,7 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 509.9,
+  "career_points_listed_weeks": 516.0,
   "career_starter_points": 63.5,
   "top_performances": [
     {
@@ -1514,9 +1530,9 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 418.2,
+      "points": 424.3,
       "starter_points": 63.5,
-      "games_listed": 53,
+      "games_listed": 54,
       "starts": 7,
       "has_points": true
     },

@@ -1032,6 +1032,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 6,
+      "team_name": "Blaze World",
+      "display_name": "KcBlaze7",
+      "points": 0.0,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2026/week-14/roster-2-vs-roster-6.html",
+      "opponent_roster_id": 2,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -1074,7 +1090,7 @@
     ]
   },
   "proven_start_count": 9,
-  "proven_appearance_count": 64,
+  "proven_appearance_count": 65,
   "proven_points_in_listed_weeks": 338.24,
   "proven_points_as_starter": 140.62,
   "stats_are_partial": true,
@@ -1330,7 +1346,7 @@
       "display_name": "KcBlaze7",
       "points": 17.4,
       "starter_points": 0.0,
-      "games_listed": 2,
+      "games_listed": 3,
       "starts": 0,
       "regular_points": 17.4,
       "winners_bracket_points": 0.0,
@@ -1443,7 +1459,7 @@
       "label": "Regular season",
       "points": 338.24,
       "starter_points": 140.62,
-      "games_listed": 55,
+      "games_listed": 56,
       "starts": 9,
       "has_points": true
     },

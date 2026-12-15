@@ -1032,6 +1032,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 3,
+      "team_name": "Dike Dynasty",
+      "display_name": "JofaGarv77",
+      "points": 6.1,
+      "started": true,
+      "slot": "SUPER_FLEX",
+      "matchup_path": "seasons/2026/week-14/roster-1-vs-roster-3.html",
+      "opponent_roster_id": 1,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -1045,7 +1061,17 @@
       "draft_path": "drafts/2023.html"
     }
   ],
-  "trades": [],
+  "trades": [
+    {
+      "season": "2026",
+      "week": 14,
+      "transaction_id": "1437634771311157248",
+      "to_roster_id": 3,
+      "from_roster_id": 12,
+      "trade_path": "trades/1437634771311157248.html",
+      "created_local": "2026-12-12 19:22:28 EST"
+    }
+  ],
   "completeness": {
     "status": "incomplete",
     "notes": [
@@ -1063,16 +1089,16 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 55,
-  "proven_appearance_count": 64,
-  "proven_points_in_listed_weeks": 900.8,
-  "proven_points_as_starter": 900.8,
+  "proven_start_count": 56,
+  "proven_appearance_count": 65,
+  "proven_points_in_listed_weeks": 906.9,
+  "proven_points_as_starter": 906.9,
   "stats_are_partial": true,
   "current_franchise": {
-    "roster_id": 12,
-    "display_name": "hillzi420",
-    "team_name": "WatsOn Whacks Off",
-    "label": "WatsOn Whacks Off",
+    "roster_id": 3,
+    "display_name": "JofaGarv77",
+    "team_name": "Dike Dynasty",
+    "label": "Dike Dynasty",
     "on_taxi": false,
     "on_reserve": false,
     "on_current_starters": true,
@@ -1119,6 +1145,123 @@
         "label": "WatsOn Whacks Off"
       },
       "label": "Drafted by WatsOn Whacks Off in 2023, round 2, pick 19."
+    },
+    {
+      "kind": "traded",
+      "txn_type": "trade",
+      "role": "add",
+      "season": "2026",
+      "week": 14,
+      "created_local": "2026-12-12 19:22:28 EST",
+      "roster_id": 3,
+      "from_roster_id": 12,
+      "to_roster_id": 3,
+      "transaction_id": "1437634771311157248",
+      "trade_path": "trades/1437634771311157248.html",
+      "draft_path": null,
+      "pick_no": null,
+      "round": null,
+      "waiver_budget": null,
+      "trade": {
+        "transaction_id": "1437634771311157248",
+        "season": "2026",
+        "week": 14,
+        "path": "trades/1437634771311157248.html",
+        "parties": [
+          {
+            "roster_id": 3,
+            "display_name": "JofaGarv77",
+            "team_name": "Dike Dynasty"
+          },
+          {
+            "roster_id": 12,
+            "display_name": "hillzi420",
+            "team_name": "WatsOn Whacks Off"
+          }
+        ],
+        "other_assets": [
+          {
+            "kind": "player",
+            "player_id": "13337",
+            "player_name": "Emmett Johnson",
+            "position": "RB",
+            "to_roster_id": 12,
+            "from_roster_id": 3,
+            "path": "players/13337.html"
+          },
+          {
+            "kind": "player",
+            "player_id": "13417",
+            "player_name": "De'Zhaun Stribling",
+            "position": "WR",
+            "to_roster_id": 12,
+            "from_roster_id": 3,
+            "path": "players/13417.html"
+          },
+          {
+            "kind": "player",
+            "player_id": "1466",
+            "player_name": "Travis Kelce",
+            "position": "TE",
+            "to_roster_id": 3,
+            "from_roster_id": 12,
+            "path": "players/1466.html"
+          },
+          {
+            "kind": "player",
+            "player_id": "1479",
+            "player_name": "Keenan Allen",
+            "position": "WR",
+            "to_roster_id": 3,
+            "from_roster_id": 12,
+            "path": "players/1479.html"
+          },
+          {
+            "kind": "draft_pick",
+            "season": "2028",
+            "round": 3,
+            "original_roster_id": 3,
+            "to_roster_id": 12,
+            "from_roster_id": 3
+          },
+          {
+            "kind": "draft_pick",
+            "season": "2029",
+            "round": 1,
+            "original_roster_id": 3,
+            "to_roster_id": 12,
+            "from_roster_id": 3
+          },
+          {
+            "kind": "draft_pick",
+            "season": "2029",
+            "round": 2,
+            "original_roster_id": 3,
+            "to_roster_id": 12,
+            "from_roster_id": 3
+          }
+        ],
+        "created_local": "2026-12-12 19:22:28 EST"
+      },
+      "franchise": {
+        "roster_id": 3,
+        "display_name": "JofaGarv77",
+        "team_name": "Dike Dynasty",
+        "label": "Dike Dynasty"
+      },
+      "from_franchise": {
+        "roster_id": 12,
+        "display_name": "hillzi420",
+        "team_name": "WatsOn Whacks Off",
+        "label": "WatsOn Whacks Off"
+      },
+      "to_franchise": {
+        "roster_id": 3,
+        "display_name": "JofaGarv77",
+        "team_name": "Dike Dynasty",
+        "label": "Dike Dynasty"
+      },
+      "label": "Traded from WatsOn Whacks Off to Dike Dynasty in 2026 week 14 (2026-12-12 19:22:28 EST)."
     }
   ],
   "ownership": [
@@ -1131,16 +1274,14 @@
       "from_week": null,
       "from_local": "2023-07-30 18:00:13 EDT",
       "to_season": "2026",
-      "to_week": null,
-      "to_local": null,
+      "to_week": 14,
+      "to_local": "2026-12-12 19:22:28 EST",
       "how_acquired": "Drafted (round 2, pick 19)",
-      "how_departed": "Still on the current (2026) Sleeper roster file",
+      "how_departed": "Unproven departure (a later acquisition was recorded without a completed drop)",
       "acquired_unproven": false,
-      "departed_unproven": false,
-      "is_current": true,
-      "notes": [
-        "Offseason continuity between seasons is inferred from consecutive appearances and the absence of a completed drop; Sleeper files do not record an offseason roster snapshot for each week."
-      ],
+      "departed_unproven": true,
+      "is_current": null,
+      "notes": [],
       "team_names_seen": [
         {
           "season": "2023",
@@ -1157,6 +1298,33 @@
         {
           "season": "2026",
           "name": "WatsOn Whacks Off"
+        }
+      ],
+      "unproven": true
+    },
+    {
+      "roster_id": 3,
+      "display_name": "JofaGarv77",
+      "team_name": "Dike Dynasty",
+      "label": "Dike Dynasty",
+      "from_season": "2026",
+      "from_week": 14,
+      "from_local": "2026-12-12 19:22:28 EST",
+      "to_season": "2026",
+      "to_week": null,
+      "to_local": null,
+      "how_acquired": "Trade",
+      "how_departed": "Still on the current (2026) Sleeper roster file",
+      "acquired_unproven": false,
+      "departed_unproven": false,
+      "is_current": true,
+      "notes": [
+        "Offseason continuity between seasons is inferred from consecutive appearances and the absence of a completed drop; Sleeper files do not record an offseason roster snapshot for each week."
+      ],
+      "team_names_seen": [
+        {
+          "season": "2026",
+          "name": "Dike Dynasty"
         }
       ],
       "unproven": false
@@ -1216,6 +1384,23 @@
     },
     {
       "season": "2026",
+      "roster_id": 3,
+      "team_name": "Dike Dynasty",
+      "display_name": "JofaGarv77",
+      "points": 6.1,
+      "starter_points": 6.1,
+      "games_listed": 1,
+      "starts": 1,
+      "regular_points": 6.1,
+      "winners_bracket_points": 0.0,
+      "consolation_points": 0.0,
+      "unpaired_playoff_points": 0.0,
+      "other_playoff_points": 0.0,
+      "has_any_points": true,
+      "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
+    },
+    {
+      "season": "2026",
       "roster_id": 12,
       "team_name": "WatsOn Whacks Off",
       "display_name": "hillzi420",
@@ -1232,8 +1417,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 900.8,
-  "career_starter_points": 900.8,
+  "career_points_listed_weeks": 906.9,
+  "career_starter_points": 906.9,
   "top_performances": [
     {
       "season": "2024",
@@ -1315,10 +1500,10 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 764.4,
-      "starter_points": 764.4,
-      "games_listed": 55,
-      "starts": 46,
+      "points": 770.5,
+      "starter_points": 770.5,
+      "games_listed": 56,
+      "starts": 47,
       "has_points": true
     },
     {

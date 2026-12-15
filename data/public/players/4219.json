@@ -700,6 +700,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 12,
+      "team_name": "WatsOn Whacks Off",
+      "display_name": "hillzi420",
+      "points": 0.0,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2026/week-14/roster-4-vs-roster-12.html",
+      "opponent_roster_id": 4,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [],
@@ -722,7 +738,7 @@
     ]
   },
   "proven_start_count": 0,
-  "proven_appearance_count": 43,
+  "proven_appearance_count": 44,
   "proven_points_in_listed_weeks": 141.3,
   "proven_points_as_starter": 0.0,
   "stats_are_partial": true,
@@ -1015,7 +1031,7 @@
       "display_name": "hillzi420",
       "points": 5.1,
       "starter_points": 0.0,
-      "games_listed": 13,
+      "games_listed": 14,
       "starts": 0,
       "regular_points": 5.1,
       "winners_bracket_points": 0.0,
@@ -1111,7 +1127,7 @@
       "label": "Regular season",
       "points": 110.2,
       "starter_points": 0.0,
-      "games_listed": 37,
+      "games_listed": 38,
       "starts": 0,
       "has_points": true
     },

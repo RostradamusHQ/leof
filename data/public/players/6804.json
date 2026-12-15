@@ -1034,6 +1034,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 3,
+      "team_name": "Dike Dynasty",
+      "display_name": "JofaGarv77",
+      "points": 29.28,
+      "started": true,
+      "slot": "QB",
+      "matchup_path": "seasons/2026/week-14/roster-1-vs-roster-3.html",
+      "opponent_roster_id": 1,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -1093,10 +1109,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 45,
-  "proven_appearance_count": 64,
-  "proven_points_in_listed_weeks": 1074.96,
-  "proven_points_as_starter": 820.6,
+  "proven_start_count": 46,
+  "proven_appearance_count": 65,
+  "proven_points_in_listed_weeks": 1104.24,
+  "proven_points_as_starter": 849.88,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 3,
@@ -1656,11 +1672,11 @@
       "roster_id": 3,
       "team_name": "Dike Dynasty",
       "display_name": "JofaGarv77",
-      "points": 253.2,
-      "starter_points": 253.2,
-      "games_listed": 13,
-      "starts": 12,
-      "regular_points": 253.2,
+      "points": 282.48,
+      "starter_points": 282.48,
+      "games_listed": 14,
+      "starts": 13,
+      "regular_points": 282.48,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -1669,8 +1685,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 1074.96,
-  "career_starter_points": 820.6,
+  "career_points_listed_weeks": 1104.24,
+  "career_starter_points": 849.88,
   "top_performances": [
     {
       "season": "2026",
@@ -1733,29 +1749,29 @@
       "unpaired": null
     },
     {
-      "season": "2023",
-      "week": 17,
-      "points": 28.44,
+      "season": "2026",
+      "week": 14,
+      "points": 29.28,
       "started": true,
-      "slot": "SUPER_FLEX",
-      "roster_id": 11,
-      "team_name": null,
-      "display_name": "jasonsmith6",
-      "matchup_path": null,
-      "kind": "unpaired_playoff",
-      "kind_label": "Unpaired playoff week (no opponent)",
+      "slot": "QB",
+      "roster_id": 3,
+      "team_name": "Dike Dynasty",
+      "display_name": "JofaGarv77",
+      "matchup_path": "seasons/2026/week-14/roster-1-vs-roster-3.html",
+      "kind": "regular",
+      "kind_label": "Regular season",
       "is_championship": false,
-      "unpaired": true
+      "unpaired": null
     }
   ],
   "splits": [
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 942.34,
-      "starter_points": 687.98,
-      "games_listed": 55,
-      "starts": 36,
+      "points": 971.62,
+      "starter_points": 717.26,
+      "games_listed": 56,
+      "starts": 37,
       "has_points": true
     },
     {

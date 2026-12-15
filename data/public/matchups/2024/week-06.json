@@ -1480,7 +1480,7 @@
           "player_id": "6802",
           "player_name": "A.J. Epenesa",
           "position": "DE",
-          "nfl_team": "PHI",
+          "nfl_team": null,
           "points": 8.5,
           "path": "players/6802.html"
         },

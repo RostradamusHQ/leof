@@ -490,6 +490,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 4,
+      "team_name": "Natrix Reloaded",
+      "display_name": "Natrixxx",
+      "points": 15.7,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2026/week-14/roster-4-vs-roster-12.html",
+      "opponent_roster_id": 12,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -522,8 +538,8 @@
     ]
   },
   "proven_start_count": 1,
-  "proven_appearance_count": 30,
-  "proven_points_in_listed_weeks": 144.98,
+  "proven_appearance_count": 31,
+  "proven_points_in_listed_weeks": 160.68,
   "proven_points_as_starter": 8.48,
   "stats_are_partial": true,
   "current_franchise": {
@@ -635,11 +651,11 @@
       "roster_id": 4,
       "team_name": "Natrix Reloaded",
       "display_name": "Natrixxx",
-      "points": 47.62,
+      "points": 63.32,
       "starter_points": 0.0,
-      "games_listed": 13,
+      "games_listed": 14,
       "starts": 0,
-      "regular_points": 47.62,
+      "regular_points": 63.32,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -648,7 +664,7 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 144.98,
+  "career_points_listed_weeks": 160.68,
   "career_starter_points": 8.48,
   "top_performances": [
     {
@@ -697,6 +713,21 @@
       "unpaired": null
     },
     {
+      "season": "2026",
+      "week": 14,
+      "points": 15.7,
+      "started": false,
+      "slot": null,
+      "roster_id": 4,
+      "team_name": "Natrix Reloaded",
+      "display_name": "Natrixxx",
+      "matchup_path": "seasons/2026/week-14/roster-4-vs-roster-12.html",
+      "kind": "regular",
+      "kind_label": "Regular season",
+      "is_championship": false,
+      "unpaired": null
+    },
+    {
       "season": "2025",
       "week": 12,
       "points": 13.76,
@@ -710,30 +741,15 @@
       "kind_label": "Regular season",
       "is_championship": false,
       "unpaired": null
-    },
-    {
-      "season": "2025",
-      "week": 16,
-      "points": 13.18,
-      "started": false,
-      "slot": null,
-      "roster_id": 4,
-      "team_name": "amygedden",
-      "display_name": "amygedden",
-      "matchup_path": "seasons/2025/week-16/roster-4-vs-roster-9.html",
-      "kind": "consolation",
-      "kind_label": "Consolation (losers bracket)",
-      "is_championship": false,
-      "unpaired": null
     }
   ],
   "splits": [
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 110.88,
+      "points": 126.58,
       "starter_points": 0.0,
-      "games_listed": 27,
+      "games_listed": 28,
       "starts": 0,
       "has_points": true
     },

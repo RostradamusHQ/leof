@@ -908,6 +908,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 3,
+      "team_name": "Dike Dynasty",
+      "display_name": "JofaGarv77",
+      "points": 22.3,
+      "started": true,
+      "slot": "FLEX",
+      "matchup_path": "seasons/2026/week-14/roster-1-vs-roster-3.html",
+      "opponent_roster_id": 1,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -949,10 +965,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 26,
-  "proven_appearance_count": 56,
-  "proven_points_in_listed_weeks": 557.94,
-  "proven_points_as_starter": 287.14,
+  "proven_start_count": 27,
+  "proven_appearance_count": 57,
+  "proven_points_in_listed_weeks": 580.24,
+  "proven_points_as_starter": 309.44,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 3,
@@ -1426,11 +1442,11 @@
       "roster_id": 3,
       "team_name": "Dike Dynasty",
       "display_name": "JofaGarv77",
-      "points": 128.74,
-      "starter_points": 98.14,
-      "games_listed": 13,
-      "starts": 9,
-      "regular_points": 128.74,
+      "points": 151.04,
+      "starter_points": 120.44,
+      "games_listed": 14,
+      "starts": 10,
+      "regular_points": 151.04,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -1439,8 +1455,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 557.94,
-  "career_starter_points": 287.14,
+  "career_points_listed_weeks": 580.24,
+  "career_starter_points": 309.44,
   "top_performances": [
     {
       "season": "2024",
@@ -1467,6 +1483,21 @@
       "team_name": "Starvin Marvin",
       "display_name": "JofaGarv77",
       "matchup_path": "seasons/2025/week-8/roster-3-vs-roster-11.html",
+      "kind": "regular",
+      "kind_label": "Regular season",
+      "is_championship": false,
+      "unpaired": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "points": 22.3,
+      "started": true,
+      "slot": "FLEX",
+      "roster_id": 3,
+      "team_name": "Dike Dynasty",
+      "display_name": "JofaGarv77",
+      "matchup_path": "seasons/2026/week-14/roster-1-vs-roster-3.html",
       "kind": "regular",
       "kind_label": "Regular season",
       "is_championship": false,
@@ -1501,31 +1532,16 @@
       "kind_label": "Regular season",
       "is_championship": false,
       "unpaired": null
-    },
-    {
-      "season": "2024",
-      "week": 8,
-      "points": 19.9,
-      "started": false,
-      "slot": null,
-      "roster_id": 3,
-      "team_name": "Starvin Marvin",
-      "display_name": "JofaGarv77",
-      "matchup_path": "seasons/2024/week-8/roster-3-vs-roster-8.html",
-      "kind": "regular",
-      "kind_label": "Regular season",
-      "is_championship": false,
-      "unpaired": null
     }
   ],
   "splits": [
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 481.04,
-      "starter_points": 277.44,
-      "games_listed": 47,
-      "starts": 23,
+      "points": 503.34,
+      "starter_points": 299.74,
+      "games_listed": 48,
+      "starts": 24,
       "has_points": true
     },
     {

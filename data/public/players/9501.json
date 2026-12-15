@@ -986,6 +986,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 4,
+      "team_name": "Natrix Reloaded",
+      "display_name": "Natrixxx",
+      "points": 8.1,
+      "started": true,
+      "slot": "WR",
+      "matchup_path": "seasons/2026/week-14/roster-4-vs-roster-12.html",
+      "opponent_roster_id": 12,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [],
@@ -1007,10 +1023,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 6,
-  "proven_appearance_count": 61,
-  "proven_points_in_listed_weeks": 441.1,
-  "proven_points_as_starter": 46.3,
+  "proven_start_count": 7,
+  "proven_appearance_count": 62,
+  "proven_points_in_listed_weeks": 449.2,
+  "proven_points_as_starter": 54.4,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 4,
@@ -1341,11 +1357,11 @@
       "roster_id": 4,
       "team_name": "Natrix Reloaded",
       "display_name": "Natrixxx",
-      "points": 117.4,
-      "starter_points": 6.7,
-      "games_listed": 13,
-      "starts": 2,
-      "regular_points": 117.4,
+      "points": 125.5,
+      "starter_points": 14.8,
+      "games_listed": 14,
+      "starts": 3,
+      "regular_points": 125.5,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -1354,8 +1370,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 441.1,
-  "career_starter_points": 46.3,
+  "career_points_listed_weeks": 449.2,
+  "career_starter_points": 54.4,
   "top_performances": [
     {
       "season": "2026",
@@ -1437,10 +1453,10 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 376.4,
-      "starter_points": 46.3,
-      "games_listed": 52,
-      "starts": 6,
+      "points": 384.5,
+      "starter_points": 54.4,
+      "games_listed": 53,
+      "starts": 7,
       "has_points": true
     },
     {

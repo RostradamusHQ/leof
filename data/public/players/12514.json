@@ -490,6 +490,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 1,
+      "team_name": "Rostradamus",
+      "display_name": "Rostradamus",
+      "points": 8.9,
+      "started": true,
+      "slot": "WR",
+      "matchup_path": "seasons/2026/week-14/roster-1-vs-roster-3.html",
+      "opponent_roster_id": 3,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -521,10 +537,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 23,
-  "proven_appearance_count": 30,
-  "proven_points_in_listed_weeks": 309.8,
-  "proven_points_as_starter": 288.1,
+  "proven_start_count": 24,
+  "proven_appearance_count": 31,
+  "proven_points_in_listed_weeks": 318.7,
+  "proven_points_as_starter": 297.0,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 1,
@@ -635,11 +651,11 @@
       "roster_id": 1,
       "team_name": "Rostradamus",
       "display_name": "Rostradamus",
-      "points": 112.9,
-      "starter_points": 106.0,
-      "games_listed": 13,
-      "starts": 9,
-      "regular_points": 112.9,
+      "points": 121.8,
+      "starter_points": 114.9,
+      "games_listed": 14,
+      "starts": 10,
+      "regular_points": 121.8,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -648,8 +664,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 309.8,
-  "career_starter_points": 288.1,
+  "career_points_listed_weeks": 318.7,
+  "career_starter_points": 297.0,
   "top_performances": [
     {
       "season": "2025",
@@ -731,10 +747,10 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 288.4,
-      "starter_points": 271.7,
-      "games_listed": 27,
-      "starts": 21,
+      "points": 297.3,
+      "starter_points": 280.6,
+      "games_listed": 28,
+      "starts": 22,
       "has_points": true
     },
     {

@@ -1038,6 +1038,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 2,
+      "team_name": "Get ARich or Die Trying",
+      "display_name": "Odog689",
+      "points": 27.5,
+      "started": true,
+      "slot": "SUPER_FLEX",
+      "matchup_path": "seasons/2026/week-14/roster-2-vs-roster-6.html",
+      "opponent_roster_id": 6,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -1079,10 +1095,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 15,
-  "proven_appearance_count": 64,
-  "proven_points_in_listed_weeks": 278.54,
-  "proven_points_as_starter": 270.22,
+  "proven_start_count": 16,
+  "proven_appearance_count": 65,
+  "proven_points_in_listed_weeks": 306.04,
+  "proven_points_as_starter": 297.72,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 2,
@@ -1347,11 +1363,11 @@
       "roster_id": 2,
       "team_name": "Get ARich or Die Trying",
       "display_name": "Odog689",
-      "points": 20.34,
-      "starter_points": 19.42,
-      "games_listed": 13,
-      "starts": 1,
-      "regular_points": 20.34,
+      "points": 47.84,
+      "starter_points": 46.92,
+      "games_listed": 14,
+      "starts": 2,
+      "regular_points": 47.84,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -1360,8 +1376,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 278.54,
-  "career_starter_points": 270.22,
+  "career_points_listed_weeks": 306.04,
+  "career_starter_points": 297.72,
   "top_performances": [
     {
       "season": "2024",
@@ -1409,6 +1425,21 @@
       "unpaired": null
     },
     {
+      "season": "2026",
+      "week": 14,
+      "points": 27.5,
+      "started": true,
+      "slot": "SUPER_FLEX",
+      "roster_id": 2,
+      "team_name": "Get ARich or Die Trying",
+      "display_name": "Odog689",
+      "matchup_path": "seasons/2026/week-14/roster-2-vs-roster-6.html",
+      "kind": "regular",
+      "kind_label": "Regular season",
+      "is_championship": false,
+      "unpaired": null
+    },
+    {
       "season": "2024",
       "week": 13,
       "points": 23.16,
@@ -1422,31 +1453,16 @@
       "kind_label": "Regular season",
       "is_championship": false,
       "unpaired": null
-    },
-    {
-      "season": "2023",
-      "week": 1,
-      "points": 21.92,
-      "started": true,
-      "slot": "QB",
-      "roster_id": 8,
-      "team_name": "O-Bijan Kenobi",
-      "display_name": "KalCraig",
-      "matchup_path": "seasons/2023/week-1/roster-3-vs-roster-8.html",
-      "kind": "regular",
-      "kind_label": "Regular season",
-      "is_championship": false,
-      "unpaired": null
     }
   ],
   "splits": [
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 240.92,
-      "starter_points": 232.6,
-      "games_listed": 55,
-      "starts": 13,
+      "points": 268.42,
+      "starter_points": 260.1,
+      "games_listed": 56,
+      "starts": 14,
       "has_points": true
     },
     {

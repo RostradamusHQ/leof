@@ -146,16 +146,7 @@
   "proven_points_in_listed_weeks": 15.8,
   "proven_points_as_starter": 3.2,
   "stats_are_partial": true,
-  "current_franchise": {
-    "roster_id": 6,
-    "display_name": "KcBlaze7",
-    "team_name": "Blaze World",
-    "label": "Blaze World",
-    "on_taxi": false,
-    "on_reserve": false,
-    "on_current_starters": false,
-    "snapshot": "2026 Sleeper roster file"
-  },
+  "current_franchise": null,
   "original_draft": null,
   "timeline": [
     {
@@ -436,6 +427,37 @@
         "label": "Blaze World"
       },
       "label": "Added on waivers by Blaze World in 2026 week 12 (2026-11-27 00:19:11 EST)."
+    },
+    {
+      "kind": "dropped",
+      "txn_type": "free_agent",
+      "role": "drop",
+      "season": "2026",
+      "week": 14,
+      "created_local": "2026-12-12 16:51:08 EST",
+      "roster_id": 6,
+      "from_roster_id": 6,
+      "to_roster_id": null,
+      "transaction_id": "1437596683960610816",
+      "trade_path": null,
+      "draft_path": null,
+      "pick_no": null,
+      "round": null,
+      "waiver_budget": null,
+      "trade": null,
+      "franchise": {
+        "roster_id": 6,
+        "display_name": "KcBlaze7",
+        "team_name": "Blaze World",
+        "label": "Blaze World"
+      },
+      "from_franchise": {
+        "roster_id": 6,
+        "display_name": "KcBlaze7",
+        "team_name": "Blaze World",
+        "label": "Blaze World"
+      },
+      "label": "Dropped by Blaze World in 2026 week 14 (2026-12-12 16:51:08 EST)."
     }
   ],
   "ownership": [
@@ -543,16 +565,14 @@
       "from_week": 12,
       "from_local": "2026-11-27 00:19:11 EST",
       "to_season": "2026",
-      "to_week": null,
-      "to_local": null,
+      "to_week": 14,
+      "to_local": "2026-12-12 16:51:08 EST",
       "how_acquired": "Waiver claim",
-      "how_departed": "Still on the current (2026) Sleeper roster file",
+      "how_departed": "Dropped (free agent)",
       "acquired_unproven": false,
       "departed_unproven": false,
-      "is_current": true,
-      "notes": [
-        "Offseason continuity between seasons is inferred from consecutive appearances and the absence of a completed drop; Sleeper files do not record an offseason roster snapshot for each week."
-      ],
+      "is_current": null,
+      "notes": [],
       "team_names_seen": [
         {
           "season": "2026",

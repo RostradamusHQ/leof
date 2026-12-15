@@ -762,6 +762,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 7,
+      "team_name": "Joe Buck Yourself",
+      "display_name": "Karnak",
+      "points": 1.88,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2026/week-14/roster-7-vs-roster-11.html",
+      "opponent_roster_id": 11,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [],
@@ -794,8 +810,8 @@
     ]
   },
   "proven_start_count": 2,
-  "proven_appearance_count": 47,
-  "proven_points_in_listed_weeks": 33.94,
+  "proven_appearance_count": 48,
+  "proven_points_in_listed_weeks": 35.82,
   "proven_points_as_starter": 20.58,
   "stats_are_partial": true,
   "current_franchise": {
@@ -1199,11 +1215,11 @@
       "roster_id": 7,
       "team_name": "Joe Buck Yourself",
       "display_name": "Karnak",
-      "points": 32.12,
+      "points": 34.0,
       "starter_points": 20.58,
-      "games_listed": 8,
+      "games_listed": 9,
       "starts": 2,
-      "regular_points": 32.12,
+      "regular_points": 34.0,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -1212,7 +1228,7 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 33.94,
+  "career_points_listed_weeks": 35.82,
   "career_starter_points": 20.58,
   "top_performances": [
     {
@@ -1276,15 +1292,15 @@
       "unpaired": true
     },
     {
-      "season": "2023",
-      "week": 1,
-      "points": 0.0,
+      "season": "2026",
+      "week": 14,
+      "points": 1.88,
       "started": false,
       "slot": null,
-      "roster_id": 1,
-      "team_name": "Rostradamus",
-      "display_name": "Rostradamus",
-      "matchup_path": "seasons/2023/week-1/roster-1-vs-roster-9.html",
+      "roster_id": 7,
+      "team_name": "Joe Buck Yourself",
+      "display_name": "Karnak",
+      "matchup_path": "seasons/2026/week-14/roster-7-vs-roster-11.html",
       "kind": "regular",
       "kind_label": "Regular season",
       "is_championship": false,
@@ -1295,9 +1311,9 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 31.92,
+      "points": 33.8,
       "starter_points": 20.58,
-      "games_listed": 41,
+      "games_listed": 42,
       "starts": 2,
       "has_points": true
     },

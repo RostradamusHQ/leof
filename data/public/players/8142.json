@@ -1022,6 +1022,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 5,
+      "team_name": "The Good Guys",
+      "display_name": "OwenK15",
+      "points": 0.0,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2026/week-14/roster-5-vs-roster-9.html",
+      "opponent_roster_id": 9,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -1064,7 +1080,7 @@
     ]
   },
   "proven_start_count": 8,
-  "proven_appearance_count": 63,
+  "proven_appearance_count": 64,
   "proven_points_in_listed_weeks": 407.9,
   "proven_points_as_starter": 59.0,
   "stats_are_partial": true,
@@ -1391,7 +1407,7 @@
       "display_name": "OwenK15",
       "points": 12.2,
       "starter_points": 12.2,
-      "games_listed": 13,
+      "games_listed": 14,
       "starts": 2,
       "regular_points": 12.2,
       "winners_bracket_points": 0.0,
@@ -1487,7 +1503,7 @@
       "label": "Regular season",
       "points": 331.4,
       "starter_points": 59.0,
-      "games_listed": 54,
+      "games_listed": 55,
       "starts": 7,
       "has_points": true
     },

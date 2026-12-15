@@ -1036,6 +1036,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 2,
+      "team_name": "Get ARich or Die Trying",
+      "display_name": "Odog689",
+      "points": 6.8,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2026/week-14/roster-2-vs-roster-6.html",
+      "opponent_roster_id": 6,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -1087,8 +1103,8 @@
     ]
   },
   "proven_start_count": 25,
-  "proven_appearance_count": 64,
-  "proven_points_in_listed_weeks": 556.1,
+  "proven_appearance_count": 65,
+  "proven_points_in_listed_weeks": 562.9,
   "proven_points_as_starter": 228.7,
   "stats_are_partial": true,
   "current_franchise": {
@@ -1506,11 +1522,11 @@
       "roster_id": 2,
       "team_name": "Get ARich or Die Trying",
       "display_name": "Odog689",
-      "points": 90.8,
+      "points": 97.6,
       "starter_points": 14.4,
-      "games_listed": 13,
+      "games_listed": 14,
       "starts": 2,
-      "regular_points": 90.8,
+      "regular_points": 97.6,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -1519,7 +1535,7 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 556.1,
+  "career_points_listed_weeks": 562.9,
   "career_starter_points": 228.7,
   "top_performances": [
     {
@@ -1602,9 +1618,9 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 443.2,
+      "points": 450.0,
       "starter_points": 203.2,
-      "games_listed": 55,
+      "games_listed": 56,
       "starts": 23,
       "has_points": true
     },

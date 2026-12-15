@@ -730,6 +730,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 11,
+      "team_name": "In it tua win it",
+      "display_name": "jasonsmith6",
+      "points": 6.0,
+      "started": true,
+      "slot": "DB",
+      "matchup_path": "seasons/2026/week-14/roster-7-vs-roster-11.html",
+      "opponent_roster_id": 7,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [],
@@ -751,10 +767,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 32,
-  "proven_appearance_count": 45,
-  "proven_points_in_listed_weeks": 263.5,
-  "proven_points_as_starter": 216.5,
+  "proven_start_count": 33,
+  "proven_appearance_count": 46,
+  "proven_points_in_listed_weeks": 269.5,
+  "proven_points_as_starter": 222.5,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 11,
@@ -960,11 +976,11 @@
       "roster_id": 11,
       "team_name": "In it tua win it",
       "display_name": "jasonsmith6",
-      "points": 54.0,
-      "starter_points": 7.0,
-      "games_listed": 13,
-      "starts": 2,
-      "regular_points": 54.0,
+      "points": 60.0,
+      "starter_points": 13.0,
+      "games_listed": 14,
+      "starts": 3,
+      "regular_points": 60.0,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -973,8 +989,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 263.5,
-  "career_starter_points": 216.5,
+  "career_points_listed_weeks": 269.5,
+  "career_starter_points": 222.5,
   "top_performances": [
     {
       "season": "2026",
@@ -1056,10 +1072,10 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 228.5,
-      "starter_points": 181.5,
-      "games_listed": 39,
-      "starts": 26,
+      "points": 234.5,
+      "starter_points": 187.5,
+      "games_listed": 40,
+      "starts": 27,
       "has_points": true
     },
     {

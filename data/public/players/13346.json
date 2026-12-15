@@ -216,6 +216,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 12,
+      "team_name": "WatsOn Whacks Off",
+      "display_name": "hillzi420",
+      "points": 3.2,
+      "started": true,
+      "slot": "WR",
+      "matchup_path": "seasons/2026/week-14/roster-4-vs-roster-12.html",
+      "opponent_roster_id": 4,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -247,10 +263,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 9,
-  "proven_appearance_count": 13,
-  "proven_points_in_listed_weeks": 117.0,
-  "proven_points_as_starter": 65.7,
+  "proven_start_count": 10,
+  "proven_appearance_count": 14,
+  "proven_points_in_listed_weeks": 120.2,
+  "proven_points_as_starter": 68.9,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 12,
@@ -259,7 +275,7 @@
     "label": "WatsOn Whacks Off",
     "on_taxi": false,
     "on_reserve": false,
-    "on_current_starters": true,
+    "on_current_starters": false,
     "snapshot": "2026 Sleeper roster file"
   },
   "original_draft": {
@@ -340,11 +356,11 @@
       "roster_id": 12,
       "team_name": "WatsOn Whacks Off",
       "display_name": "hillzi420",
-      "points": 117.0,
-      "starter_points": 65.7,
-      "games_listed": 13,
-      "starts": 9,
-      "regular_points": 117.0,
+      "points": 120.2,
+      "starter_points": 68.9,
+      "games_listed": 14,
+      "starts": 10,
+      "regular_points": 120.2,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -353,8 +369,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 117.0,
-  "career_starter_points": 65.7,
+  "career_points_listed_weeks": 120.2,
+  "career_starter_points": 68.9,
   "top_performances": [
     {
       "season": "2026",
@@ -436,10 +452,10 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 117.0,
-      "starter_points": 65.7,
-      "games_listed": 13,
-      "starts": 9,
+      "points": 120.2,
+      "starter_points": 68.9,
+      "games_listed": 14,
+      "starts": 10,
       "has_points": true
     }
   ],

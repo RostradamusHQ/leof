@@ -490,6 +490,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 7,
+      "team_name": "Joe Buck Yourself",
+      "display_name": "Karnak",
+      "points": 0.0,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2026/week-14/roster-7-vs-roster-11.html",
+      "opponent_roster_id": 11,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -522,7 +538,7 @@
     ]
   },
   "proven_start_count": 2,
-  "proven_appearance_count": 30,
+  "proven_appearance_count": 31,
   "proven_points_in_listed_weeks": 251.11,
   "proven_points_as_starter": 10.3,
   "stats_are_partial": true,
@@ -637,7 +653,7 @@
       "display_name": "Karnak",
       "points": 87.71,
       "starter_points": 10.3,
-      "games_listed": 13,
+      "games_listed": 14,
       "starts": 2,
       "regular_points": 87.71,
       "winners_bracket_points": 0.0,
@@ -733,7 +749,7 @@
       "label": "Regular season",
       "points": 208.21,
       "starter_points": 10.3,
-      "games_listed": 27,
+      "games_listed": 28,
       "starts": 2,
       "has_points": true
     },

@@ -1,5 +1,5 @@
 {
-  "last_scored_leg": 13,
+  "last_scored_leg": 14,
   "weeks": [
     {
       "week": 1,
@@ -1108,7 +1108,7 @@
     },
     {
       "week": 14,
-      "scored_games": 0,
+      "scored_games": 6,
       "is_playoff": false,
       "games": [
         {
@@ -1119,9 +1119,9 @@
           "team_b": "Dike Dynasty",
           "display_a": "Rostradamus",
           "display_b": "JofaGarv77",
-          "points_a": 0.0,
-          "points_b": 0.0,
-          "winner": null,
+          "points_a": 155.26,
+          "points_b": 162.38,
+          "winner": 3,
           "path": "seasons/2026/week-14/roster-1-vs-roster-3.html"
         },
         {
@@ -1132,9 +1132,9 @@
           "team_b": "Blaze World",
           "display_a": "Odog689",
           "display_b": "KcBlaze7",
-          "points_a": 0.0,
-          "points_b": 0.0,
-          "winner": null,
+          "points_a": 248.68,
+          "points_b": 124.96,
+          "winner": 2,
           "path": "seasons/2026/week-14/roster-2-vs-roster-6.html"
         },
         {
@@ -1145,9 +1145,9 @@
           "team_b": "WatsOn Whacks Off",
           "display_a": "Natrixxx",
           "display_b": "hillzi420",
-          "points_a": 0.0,
-          "points_b": 0.0,
-          "winner": null,
+          "points_a": 144.16,
+          "points_b": 138.54,
+          "winner": 4,
           "path": "seasons/2026/week-14/roster-4-vs-roster-12.html"
         },
         {
@@ -1158,9 +1158,9 @@
           "team_b": "GraveDiggers",
           "display_a": "OwenK15",
           "display_b": "BallzDeepnTDs",
-          "points_a": 0.0,
-          "points_b": 0.0,
-          "winner": null,
+          "points_a": 101.14,
+          "points_b": 171.74,
+          "winner": 9,
           "path": "seasons/2026/week-14/roster-5-vs-roster-9.html"
         },
         {
@@ -1171,9 +1171,9 @@
           "team_b": "In it tua win it",
           "display_a": "Karnak",
           "display_b": "jasonsmith6",
-          "points_a": 0.0,
-          "points_b": 0.0,
-          "winner": null,
+          "points_a": 146.0,
+          "points_b": 155.42,
+          "winner": 11,
           "path": "seasons/2026/week-14/roster-7-vs-roster-11.html"
         },
         {
@@ -1184,9 +1184,9 @@
           "team_b": "Amused2death",
           "display_a": "KalCraig",
           "display_b": "Amused2death",
-          "points_a": 0.0,
-          "points_b": 0.0,
-          "winner": null,
+          "points_a": 164.24,
+          "points_b": 166.17,
+          "winner": 10,
           "path": "seasons/2026/week-14/roster-8-vs-roster-10.html"
         }
       ]

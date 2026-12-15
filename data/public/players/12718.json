@@ -440,6 +440,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 5,
+      "team_name": "The Good Guys",
+      "display_name": "OwenK15",
+      "points": 9.7,
+      "started": true,
+      "slot": "WR",
+      "matchup_path": "seasons/2026/week-14/roster-5-vs-roster-9.html",
+      "opponent_roster_id": 9,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [],
@@ -471,10 +487,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 5,
-  "proven_appearance_count": 27,
-  "proven_points_in_listed_weeks": 69.2,
-  "proven_points_as_starter": 33.8,
+  "proven_start_count": 6,
+  "proven_appearance_count": 28,
+  "proven_points_in_listed_weeks": 78.9,
+  "proven_points_as_starter": 43.5,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 5,
@@ -797,11 +813,11 @@
       "roster_id": 5,
       "team_name": "The Good Guys",
       "display_name": "OwenK15",
-      "points": 43.0,
-      "starter_points": 33.8,
-      "games_listed": 10,
-      "starts": 5,
-      "regular_points": 43.0,
+      "points": 52.7,
+      "starter_points": 43.5,
+      "games_listed": 11,
+      "starts": 6,
+      "regular_points": 52.7,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -810,8 +826,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 69.2,
-  "career_starter_points": 33.8,
+  "career_points_listed_weeks": 78.9,
+  "career_starter_points": 43.5,
   "top_performances": [
     {
       "season": "2026",
@@ -838,6 +854,21 @@
       "team_name": "The Good Guys",
       "display_name": "OwenK15",
       "matchup_path": "seasons/2026/week-12/roster-5-vs-roster-12.html",
+      "kind": "regular",
+      "kind_label": "Regular season",
+      "is_championship": false,
+      "unpaired": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "points": 9.7,
+      "started": true,
+      "slot": "WR",
+      "roster_id": 5,
+      "team_name": "The Good Guys",
+      "display_name": "OwenK15",
+      "matchup_path": "seasons/2026/week-14/roster-5-vs-roster-9.html",
       "kind": "regular",
       "kind_label": "Regular season",
       "is_championship": false,
@@ -872,31 +903,16 @@
       "kind_label": "Playoffs (winners bracket)",
       "is_championship": false,
       "unpaired": null
-    },
-    {
-      "season": "2026",
-      "week": 13,
-      "points": 6.3,
-      "started": true,
-      "slot": "WR",
-      "roster_id": 5,
-      "team_name": "The Good Guys",
-      "display_name": "OwenK15",
-      "matchup_path": "seasons/2026/week-13/roster-4-vs-roster-5.html",
-      "kind": "regular",
-      "kind_label": "Regular season",
-      "is_championship": false,
-      "unpaired": null
     }
   ],
   "splits": [
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 59.2,
-      "starter_points": 33.8,
-      "games_listed": 24,
-      "starts": 5,
+      "points": 68.9,
+      "starter_points": 43.5,
+      "games_listed": 25,
+      "starts": 6,
       "has_points": true
     },
     {

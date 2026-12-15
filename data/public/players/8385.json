@@ -120,6 +120,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 8,
+      "team_name": "Forgot About Trey",
+      "display_name": "KalCraig",
+      "points": 7.0,
+      "started": true,
+      "slot": "DL",
+      "matchup_path": "seasons/2026/week-14/roster-8-vs-roster-10.html",
+      "opponent_roster_id": 10,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [],
@@ -141,10 +157,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 3,
-  "proven_appearance_count": 7,
-  "proven_points_in_listed_weeks": 40.0,
-  "proven_points_as_starter": 16.0,
+  "proven_start_count": 4,
+  "proven_appearance_count": 8,
+  "proven_points_in_listed_weeks": 47.0,
+  "proven_points_as_starter": 23.0,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 8,
@@ -433,11 +449,11 @@
       "roster_id": 8,
       "team_name": "Forgot About Trey",
       "display_name": "KalCraig",
-      "points": 24.0,
-      "starter_points": 0.0,
-      "games_listed": 4,
-      "starts": 0,
-      "regular_points": 24.0,
+      "points": 31.0,
+      "starter_points": 7.0,
+      "games_listed": 5,
+      "starts": 1,
+      "regular_points": 31.0,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -446,8 +462,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 40.0,
-  "career_starter_points": 16.0,
+  "career_points_listed_weeks": 47.0,
+  "career_starter_points": 23.0,
   "top_performances": [
     {
       "season": "2026",
@@ -474,6 +490,21 @@
       "team_name": "The Good Guys",
       "display_name": "OwenK15",
       "matchup_path": "seasons/2026/week-8/roster-5-vs-roster-8.html",
+      "kind": "regular",
+      "kind_label": "Regular season",
+      "is_championship": false,
+      "unpaired": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "points": 7.0,
+      "started": true,
+      "slot": "DL",
+      "roster_id": 8,
+      "team_name": "Forgot About Trey",
+      "display_name": "KalCraig",
+      "matchup_path": "seasons/2026/week-14/roster-8-vs-roster-10.html",
       "kind": "regular",
       "kind_label": "Regular season",
       "is_championship": false,
@@ -508,31 +539,16 @@
       "kind_label": "Regular season",
       "is_championship": false,
       "unpaired": null
-    },
-    {
-      "season": "2025",
-      "week": 4,
-      "points": 4.5,
-      "started": true,
-      "slot": "DL",
-      "roster_id": 2,
-      "team_name": "The WR Whisperer",
-      "display_name": "Odog689",
-      "matchup_path": "seasons/2025/week-4/roster-2-vs-roster-5.html",
-      "kind": "regular",
-      "kind_label": "Regular season",
-      "is_championship": false,
-      "unpaired": null
     }
   ],
   "splits": [
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 40.0,
-      "starter_points": 16.0,
-      "games_listed": 7,
-      "starts": 3,
+      "points": 47.0,
+      "starter_points": 23.0,
+      "games_listed": 8,
+      "starts": 4,
       "has_points": true
     }
   ],

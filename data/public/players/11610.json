@@ -618,6 +618,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 4,
+      "team_name": "Natrix Reloaded",
+      "display_name": "Natrixxx",
+      "points": 0.0,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2026/week-14/roster-4-vs-roster-12.html",
+      "opponent_roster_id": 12,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -669,7 +685,7 @@
     ]
   },
   "proven_start_count": 17,
-  "proven_appearance_count": 38,
+  "proven_appearance_count": 39,
   "proven_points_in_listed_weeks": 409.21,
   "proven_points_as_starter": 167.61,
   "stats_are_partial": true,
@@ -1127,7 +1143,7 @@
       "display_name": "Natrixxx",
       "points": 115.81,
       "starter_points": 64.61,
-      "games_listed": 13,
+      "games_listed": 14,
       "starts": 7,
       "regular_points": 115.81,
       "winners_bracket_points": 0.0,
@@ -1223,7 +1239,7 @@
       "label": "Regular season",
       "points": 336.81,
       "starter_points": 138.51,
-      "games_listed": 32,
+      "games_listed": 33,
       "starts": 13,
       "has_points": true
     },

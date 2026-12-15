@@ -1036,6 +1036,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 3,
+      "team_name": "Dike Dynasty",
+      "display_name": "JofaGarv77",
+      "points": 0.0,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2026/week-14/roster-1-vs-roster-3.html",
+      "opponent_roster_id": 1,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [],
@@ -1068,7 +1084,7 @@
     ]
   },
   "proven_start_count": 40,
-  "proven_appearance_count": 64,
+  "proven_appearance_count": 65,
   "proven_points_in_listed_weeks": 512.6,
   "proven_points_as_starter": 418.3,
   "stats_are_partial": true,
@@ -1340,7 +1356,7 @@
       "display_name": "JofaGarv77",
       "points": 55.6,
       "starter_points": 45.5,
-      "games_listed": 13,
+      "games_listed": 14,
       "starts": 6,
       "regular_points": 55.6,
       "winners_bracket_points": 0.0,
@@ -1436,7 +1452,7 @@
       "label": "Regular season",
       "points": 453.2,
       "starter_points": 397.9,
-      "games_listed": 55,
+      "games_listed": 56,
       "starts": 36,
       "has_points": true
     },

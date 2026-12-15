@@ -328,6 +328,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 3,
+      "team_name": "Dike Dynasty",
+      "display_name": "JofaGarv77",
+      "points": 9.5,
+      "started": true,
+      "slot": "IDP_FLEX",
+      "matchup_path": "seasons/2026/week-14/roster-1-vs-roster-3.html",
+      "opponent_roster_id": 1,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [],
@@ -349,10 +365,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 16,
-  "proven_appearance_count": 20,
-  "proven_points_in_listed_weeks": 103.5,
-  "proven_points_as_starter": 90.0,
+  "proven_start_count": 17,
+  "proven_appearance_count": 21,
+  "proven_points_in_listed_weeks": 113.0,
+  "proven_points_as_starter": 99.5,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 3,
@@ -728,11 +744,11 @@
       "roster_id": 3,
       "team_name": "Dike Dynasty",
       "display_name": "JofaGarv77",
-      "points": 15.0,
-      "starter_points": 11.0,
-      "games_listed": 5,
-      "starts": 3,
-      "regular_points": 15.0,
+      "points": 24.5,
+      "starter_points": 20.5,
+      "games_listed": 6,
+      "starts": 4,
+      "regular_points": 24.5,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -758,8 +774,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 103.5,
-  "career_starter_points": 90.0,
+  "career_points_listed_weeks": 113.0,
+  "career_starter_points": 99.5,
   "top_performances": [
     {
       "season": "2025",
@@ -786,6 +802,21 @@
       "team_name": "Forgot About Trey",
       "display_name": "KalCraig",
       "matchup_path": "seasons/2025/week-10/roster-4-vs-roster-8.html",
+      "kind": "regular",
+      "kind_label": "Regular season",
+      "is_championship": false,
+      "unpaired": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "points": 9.5,
+      "started": true,
+      "slot": "IDP_FLEX",
+      "roster_id": 3,
+      "team_name": "Dike Dynasty",
+      "display_name": "JofaGarv77",
+      "matchup_path": "seasons/2026/week-14/roster-1-vs-roster-3.html",
       "kind": "regular",
       "kind_label": "Regular season",
       "is_championship": false,
@@ -820,31 +851,16 @@
       "kind_label": "Regular season",
       "is_championship": false,
       "unpaired": null
-    },
-    {
-      "season": "2025",
-      "week": 11,
-      "points": 7.5,
-      "started": true,
-      "slot": "LB",
-      "roster_id": 8,
-      "team_name": "Forgot About Trey",
-      "display_name": "KalCraig",
-      "matchup_path": "seasons/2025/week-11/roster-7-vs-roster-8.html",
-      "kind": "regular",
-      "kind_label": "Regular season",
-      "is_championship": false,
-      "unpaired": null
     }
   ],
   "splits": [
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 84.5,
-      "starter_points": 71.0,
-      "games_listed": 17,
-      "starts": 13,
+      "points": 94.0,
+      "starter_points": 80.5,
+      "games_listed": 18,
+      "starts": 14,
       "has_points": true
     },
     {

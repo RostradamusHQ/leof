@@ -1036,6 +1036,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 8,
+      "team_name": "Forgot About Trey",
+      "display_name": "KalCraig",
+      "points": 0.0,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2026/week-14/roster-8-vs-roster-10.html",
+      "opponent_roster_id": 10,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -1087,7 +1103,7 @@
     ]
   },
   "proven_start_count": 21,
-  "proven_appearance_count": 64,
+  "proven_appearance_count": 65,
   "proven_points_in_listed_weeks": 506.92,
   "proven_points_as_starter": 273.8,
   "stats_are_partial": true,
@@ -1473,7 +1489,7 @@
       "display_name": "KalCraig",
       "points": 60.82,
       "starter_points": 0.0,
-      "games_listed": 13,
+      "games_listed": 14,
       "starts": 0,
       "regular_points": 60.82,
       "winners_bracket_points": 0.0,
@@ -1569,7 +1585,7 @@
       "label": "Regular season",
       "points": 453.92,
       "starter_points": 250.5,
-      "games_listed": 55,
+      "games_listed": 56,
       "starts": 19,
       "has_points": true
     },

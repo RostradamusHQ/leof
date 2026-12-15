@@ -1034,6 +1034,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 1,
+      "team_name": "Rostradamus",
+      "display_name": "Rostradamus",
+      "points": 14.68,
+      "started": true,
+      "slot": "QB",
+      "matchup_path": "seasons/2026/week-14/roster-1-vs-roster-3.html",
+      "opponent_roster_id": 3,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -1065,10 +1081,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 43,
-  "proven_appearance_count": 64,
-  "proven_points_in_listed_weeks": 954.9,
-  "proven_points_as_starter": 928.62,
+  "proven_start_count": 44,
+  "proven_appearance_count": 65,
+  "proven_points_in_listed_weeks": 969.58,
+  "proven_points_as_starter": 943.3,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 1,
@@ -1221,11 +1237,11 @@
       "roster_id": 1,
       "team_name": "Rostradamus",
       "display_name": "Rostradamus",
-      "points": 297.58,
-      "starter_points": 297.58,
-      "games_listed": 13,
-      "starts": 12,
-      "regular_points": 297.58,
+      "points": 312.26,
+      "starter_points": 312.26,
+      "games_listed": 14,
+      "starts": 13,
+      "regular_points": 312.26,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -1234,8 +1250,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 954.9,
-  "career_starter_points": 928.62,
+  "career_points_listed_weeks": 969.58,
+  "career_starter_points": 943.3,
   "top_performances": [
     {
       "season": "2026",
@@ -1317,10 +1333,10 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 820.24,
-      "starter_points": 793.96,
-      "games_listed": 55,
-      "starts": 37,
+      "points": 834.92,
+      "starter_points": 808.64,
+      "games_listed": 56,
+      "starts": 38,
       "has_points": true
     },
     {

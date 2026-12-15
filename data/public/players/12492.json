@@ -490,6 +490,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 7,
+      "team_name": "Joe Buck Yourself",
+      "display_name": "Karnak",
+      "points": 18.9,
+      "started": true,
+      "slot": "WR",
+      "matchup_path": "seasons/2026/week-14/roster-7-vs-roster-11.html",
+      "opponent_roster_id": 11,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -521,10 +537,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 3,
-  "proven_appearance_count": 30,
-  "proven_points_in_listed_weeks": 166.1,
-  "proven_points_as_starter": 29.5,
+  "proven_start_count": 4,
+  "proven_appearance_count": 31,
+  "proven_points_in_listed_weeks": 185.0,
+  "proven_points_as_starter": 48.4,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 7,
@@ -635,11 +651,11 @@
       "roster_id": 7,
       "team_name": "Joe Buck Yourself",
       "display_name": "Karnak",
-      "points": 93.4,
-      "starter_points": 29.5,
-      "games_listed": 13,
-      "starts": 3,
-      "regular_points": 93.4,
+      "points": 112.3,
+      "starter_points": 48.4,
+      "games_listed": 14,
+      "starts": 4,
+      "regular_points": 112.3,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -648,8 +664,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 166.1,
-  "career_starter_points": 29.5,
+  "career_points_listed_weeks": 185.0,
+  "career_starter_points": 48.4,
   "top_performances": [
     {
       "season": "2026",
@@ -661,6 +677,21 @@
       "team_name": "Joe Buck Yourself",
       "display_name": "Karnak",
       "matchup_path": "seasons/2026/week-13/roster-7-vs-roster-9.html",
+      "kind": "regular",
+      "kind_label": "Regular season",
+      "is_championship": false,
+      "unpaired": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "points": 18.9,
+      "started": true,
+      "slot": "WR",
+      "roster_id": 7,
+      "team_name": "Joe Buck Yourself",
+      "display_name": "Karnak",
+      "matchup_path": "seasons/2026/week-14/roster-7-vs-roster-11.html",
       "kind": "regular",
       "kind_label": "Regular season",
       "is_championship": false,
@@ -710,31 +741,16 @@
       "kind_label": "Regular season",
       "is_championship": false,
       "unpaired": null
-    },
-    {
-      "season": "2025",
-      "week": 8,
-      "points": 13.0,
-      "started": false,
-      "slot": null,
-      "roster_id": 7,
-      "team_name": "Joe Buck Yourself",
-      "display_name": "Karnak",
-      "matchup_path": "seasons/2025/week-8/roster-6-vs-roster-7.html",
-      "kind": "regular",
-      "kind_label": "Regular season",
-      "is_championship": false,
-      "unpaired": null
     }
   ],
   "splits": [
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 155.9,
-      "starter_points": 29.5,
-      "games_listed": 27,
-      "starts": 3,
+      "points": 174.8,
+      "starter_points": 48.4,
+      "games_listed": 28,
+      "starts": 4,
       "has_points": true
     },
     {

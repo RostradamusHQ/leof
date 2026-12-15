@@ -6847,5 +6847,94 @@
         "from_roster_id": 2
       }
     ]
+  },
+  {
+    "season": "2026",
+    "week": 14,
+    "transaction_id": "1437634771311157248",
+    "created": 1797121348744,
+    "created_local": "2026-12-12 19:22:28 EST",
+    "roster_ids": [
+      3,
+      12
+    ],
+    "parties": [
+      {
+        "roster_id": 3,
+        "display_name": "JofaGarv77",
+        "team_name": "Dike Dynasty"
+      },
+      {
+        "roster_id": 12,
+        "display_name": "hillzi420",
+        "team_name": "WatsOn Whacks Off"
+      }
+    ],
+    "assets": [
+      {
+        "kind": "player",
+        "player_id": "13337",
+        "player_name": "Emmett Johnson",
+        "position": "RB",
+        "to_roster_id": 12,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "player",
+        "player_id": "13417",
+        "player_name": "De'Zhaun Stribling",
+        "position": "WR",
+        "to_roster_id": 12,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "player",
+        "player_id": "1466",
+        "player_name": "Travis Kelce",
+        "position": "TE",
+        "to_roster_id": 3,
+        "from_roster_id": 12
+      },
+      {
+        "kind": "player",
+        "player_id": "1479",
+        "player_name": "Keenan Allen",
+        "position": "WR",
+        "to_roster_id": 3,
+        "from_roster_id": 12
+      },
+      {
+        "kind": "player",
+        "player_id": "4866",
+        "player_name": "Saquon Barkley",
+        "position": "RB",
+        "to_roster_id": 3,
+        "from_roster_id": 12
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2028",
+        "round": 3,
+        "original_roster_id": 3,
+        "to_roster_id": 12,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2029",
+        "round": 1,
+        "original_roster_id": 3,
+        "to_roster_id": 12,
+        "from_roster_id": 3
+      },
+      {
+        "kind": "draft_pick",
+        "season": "2029",
+        "round": 2,
+        "original_roster_id": 3,
+        "to_roster_id": 12,
+        "from_roster_id": 3
+      }
+    ]
   }
 ]

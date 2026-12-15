@@ -216,6 +216,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 1,
+      "team_name": "Rostradamus",
+      "display_name": "Rostradamus",
+      "points": 4.9,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2026/week-14/roster-1-vs-roster-3.html",
+      "opponent_roster_id": 3,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -248,8 +264,8 @@
     ]
   },
   "proven_start_count": 4,
-  "proven_appearance_count": 13,
-  "proven_points_in_listed_weeks": 65.6,
+  "proven_appearance_count": 14,
+  "proven_points_in_listed_weeks": 70.5,
   "proven_points_as_starter": 38.3,
   "stats_are_partial": true,
   "current_franchise": {
@@ -340,11 +356,11 @@
       "roster_id": 1,
       "team_name": "Rostradamus",
       "display_name": "Rostradamus",
-      "points": 65.6,
+      "points": 70.5,
       "starter_points": 38.3,
-      "games_listed": 13,
+      "games_listed": 14,
       "starts": 4,
-      "regular_points": 65.6,
+      "regular_points": 70.5,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -353,7 +369,7 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 65.6,
+  "career_points_listed_weeks": 70.5,
   "career_starter_points": 38.3,
   "top_performances": [
     {
@@ -403,6 +419,21 @@
     },
     {
       "season": "2026",
+      "week": 14,
+      "points": 4.9,
+      "started": false,
+      "slot": null,
+      "roster_id": 1,
+      "team_name": "Rostradamus",
+      "display_name": "Rostradamus",
+      "matchup_path": "seasons/2026/week-14/roster-1-vs-roster-3.html",
+      "kind": "regular",
+      "kind_label": "Regular season",
+      "is_championship": false,
+      "unpaired": null
+    },
+    {
+      "season": "2026",
       "week": 1,
       "points": 4.0,
       "started": false,
@@ -415,30 +446,15 @@
       "kind_label": "Regular season",
       "is_championship": false,
       "unpaired": null
-    },
-    {
-      "season": "2026",
-      "week": 2,
-      "points": 0.0,
-      "started": false,
-      "slot": null,
-      "roster_id": 1,
-      "team_name": "Rostradamus",
-      "display_name": "Rostradamus",
-      "matchup_path": "seasons/2026/week-2/roster-1-vs-roster-11.html",
-      "kind": "regular",
-      "kind_label": "Regular season",
-      "is_championship": false,
-      "unpaired": null
     }
   ],
   "splits": [
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 65.6,
+      "points": 70.5,
       "starter_points": 38.3,
-      "games_listed": 13,
+      "games_listed": 14,
       "starts": 4,
       "has_points": true
     }

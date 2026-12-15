@@ -476,6 +476,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 5,
+      "team_name": "The Good Guys",
+      "display_name": "OwenK15",
+      "points": 4.0,
+      "started": true,
+      "slot": "LB",
+      "matchup_path": "seasons/2026/week-14/roster-5-vs-roster-9.html",
+      "opponent_roster_id": 9,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [],
@@ -497,10 +513,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 27,
-  "proven_appearance_count": 29,
-  "proven_points_in_listed_weeks": 213.5,
-  "proven_points_as_starter": 201.5,
+  "proven_start_count": 28,
+  "proven_appearance_count": 30,
+  "proven_points_in_listed_weeks": 217.5,
+  "proven_points_as_starter": 205.5,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 5,
@@ -509,7 +525,7 @@
     "label": "The Good Guys",
     "on_taxi": false,
     "on_reserve": false,
-    "on_current_starters": false,
+    "on_current_starters": true,
     "snapshot": "2026 Sleeper roster file"
   },
   "original_draft": null,
@@ -1092,11 +1108,11 @@
       "roster_id": 5,
       "team_name": "The Good Guys",
       "display_name": "OwenK15",
-      "points": 59.5,
-      "starter_points": 59.5,
-      "games_listed": 9,
-      "starts": 8,
-      "regular_points": 59.5,
+      "points": 63.5,
+      "starter_points": 63.5,
+      "games_listed": 10,
+      "starts": 9,
+      "regular_points": 63.5,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -1105,8 +1121,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 213.5,
-  "career_starter_points": 201.5,
+  "career_points_listed_weeks": 217.5,
+  "career_starter_points": 205.5,
   "top_performances": [
     {
       "season": "2025",
@@ -1188,10 +1204,10 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 166.5,
-      "starter_points": 154.5,
-      "games_listed": 23,
-      "starts": 21,
+      "points": 170.5,
+      "starter_points": 158.5,
+      "games_listed": 24,
+      "starts": 22,
       "has_points": true
     },
     {
