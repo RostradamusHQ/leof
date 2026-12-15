@@ -14,6 +14,7 @@
     <div class="season-flag">
       {% if in_season %}{{ current.season }} season in progress · through week {{ current.last_scored_leg }}{% else %}{{ current.season }} · {{ current.status | replace('_', ' ') }}{% endif %}
     </div>
+    <p><a href="{{ base }}updates.html">What’s New <strong class="update-flag" hidden>New</strong></a></p>
     {% if refresh %}<p class="refresh-stamp">Data last refreshed from Sleeper: <time datetime="{{ refresh.fetched_at_utc }}"><strong>{{ refresh.display_toronto }}</strong></time></p>{% endif %}
     <div class="stat-grid stat-strip">
       {{ stat_card('Seasons on record', n_seasons, '2023 to ' ~ current.season, '') }}
@@ -66,7 +67,7 @@
       <p class="kicker">Playoff picture</p>
       <h2>Field of six</h2>
       <div class="playoff-card">
-        <p class="provisional">Provisional: projected from the current winners bracket. Seeds and byes will change. No playoff games have been played.</p>
+        <p class="provisional">Provisional pairings from Sleeper’s championship bracket. Results update after each round is scored.</p>
         {% if bracket_preview %}
           <p class="seed"><strong>Byes.</strong> {{ bracket_preview.byes | join('; ') }}</p>
           <p class="seed"><strong>Opening round.</strong> {{ bracket_preview.round1 | join('; ') }}</p>

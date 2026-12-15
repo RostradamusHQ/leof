@@ -74,7 +74,7 @@
 {% macro playoff_tree(tree, franchises, base) -%}
 <section class="playoff-story{% if tree.provisional %} is-provisional{% endif %}" id="bracket-{{ tree.season }}" aria-label="{{ tree.season }} playoff bracket">
   {% if tree.provisional %}
-  <p class="provisional-banner">Provisional projected bracket — taken from the current Sleeper winners bracket. The regular season is still in progress. No playoff games have been played, and pairings may change.</p>
+  <p class="provisional-banner">Provisional pairings from Sleeper’s championship bracket. Results update after each round is scored.</p>
   {% endif %}
   {% if tree.seeds %}
   <ol class="seed-row">

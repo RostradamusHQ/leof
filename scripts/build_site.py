@@ -191,11 +191,14 @@ def build_search(ctx, franchise_list, seasons, champions, records, trades, draft
     return len(items), len(raw.encode("utf-8"))
 
 
+from opposition import enrich
+
 def main():
     base = base_path()
     env = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=select_autoescape(["html"]))
     env.filters["public_notes"] = public_notes
     current = load_json(PUB / "current.json")
+    enrich(current["standings"], current, PUB)
     champions = load_json(PUB / "champions.json")
     seasons = load_json(PUB / "seasons.json")
     records = load_json(PUB / "records.json")
@@ -280,6 +283,9 @@ def main():
             defending_champ_path = ch_def.get("championship_matchup_path")
     ctx["defending_champ_path"] = defending_champ_path
 
+    import hashlib
+    ctx["update_id"] = hashlib.sha256((TEMPLATES / "updates.html").read_bytes()).hexdigest()[:12]
+    render("updates.html", "updates.html", page_title="What’s New", lede="Website changes and new features")
     season_outcomes = {}
     for c in champions:
         if c.get("status") != "complete":
@@ -301,6 +307,7 @@ def main():
     render("seasons.html", "seasons/index.html", page_title="Seasons", lede="Every Sleeper season on record.")
     for s in seasons:
         st = load_json(PUB / "standings" / f"{s['season']}.json")
+        enrich(st, s, PUB)
         ch = next((c for c in champions if c["season"] == s["season"]), None)
         weekly = load_json(PUB / "weekly" / f"{s['season']}.json") if (PUB / "weekly" / f"{s['season']}.json").exists() else None
         sid = str(s["season"])
