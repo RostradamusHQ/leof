@@ -1,0 +1,33 @@
+{% set games = champion.losers_bracket %}
+{% if games %}
+<section class="section tier-competitive" id="consolation">
+  <p class="kicker">Postseason · {{ season.season }}</p>
+  <h2>Consolation bracket</h2>
+  {% if season.status != 'complete' %}
+  <p>Consolation results affect draft lottery weighting. Later matchups may change with reseeding. Chad and Orien must both approve the draw after the playoffs.</p>
+  {% endif %}
+  {% for round, group in games|groupby('r') %}
+  {% set known = group|selectattr('t1')|selectattr('t2')|list %}
+  {% if known %}
+  <h3>{{ {1:'Opening round',2:'Second round',3:'Final round'}.get(round, 'Round ' ~ round) }}</h3>
+  {% for game in known %}
+  <p>{% if game.p %}<strong>{{ {1:'Consolation final',3:'Third place',5:'Fifth place'}.get(game.p, 'Placement game') }} · </strong>{% endif %}
+  {% for side in ['t1','t2'] %}{% if not loop.first %} vs. {% endif %}<a href="{{ base }}franchises/{{ game[side] }}.html">{{ game[side ~ '_team_name'] or game[side ~ '_display_name'] }}</a>{% if game.w == game[side] %} <strong>(winner)</strong>{% endif %}{% endfor %}</p>
+  {% endfor %}
+  {% endif %}
+  {% endfor %}
+  {% set opening = games|selectattr('r','equalto',1)|list %}
+  {% set played = opening|map(attribute='t1')|list + opening|map(attribute='t2')|list %}
+  {% set field = games|map(attribute='t1')|list + games|map(attribute='t2')|list %}
+  {% set byes = standings|selectattr('roster_id','in',field)|rejectattr('roster_id','in',played)|list %}
+  {% if byes %}<p><strong>First-round byes</strong> · {% for row in byes %}{{ row.team_name or row.display_name }}{% if not loop.last %} and {% endif %}{% endfor %}</p>{% endif %}
+  {% if pick_holders and season.status != 'complete' %}
+  <h3>Who holds the first-round picks?</h3>
+  <p>These {{ season.season|int + 1 }} picks have changed hands. Each pick follows its original franchise’s draft position.</p>
+  {% for row in standings if row.roster_id in field and row.roster_id in pick_holders %}
+  <p>{{ row.team_name or row.display_name }} → <strong>{{ pick_holders[row.roster_id] }}</strong></p>
+  {% endfor %}
+  <p class="refresh-stamp">Ownership at the last Sleeper refresh. Draft slots remain open.</p>
+  {% endif %}
+</section>
+{% endif %}
