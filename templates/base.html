@@ -37,7 +37,7 @@
           </ul>
         </div>
         {%- endmacro %}
-        {{ group('season', ns ~ ' Season', [(ns ~ ' standings', 'seasons/' ~ ns ~ '.html#standings'), ('This week’s results', nav_week_path or ('seasons/' ~ ns ~ '.html')), ('Playoff Watch', 'index.html#watch'), ('Schedule of weeks', 'seasons/' ~ ns ~ '.html#weeks')]) }}
+        {{ group('season', ns ~ ' Season', [(ns ~ ' standings', 'seasons/' ~ ns ~ '.html#standings'), ('Consolation bracket', 'seasons/' ~ ns ~ '.html#consolation'), ('This week’s results', nav_week_path or ('seasons/' ~ ns ~ '.html')), ('Playoff Watch', 'index.html#watch'), ('Schedule of weeks', 'seasons/' ~ ns ~ '.html#weeks')]) }}
         {{ group('history', 'History', [('Championships', 'championships.html'), ('Weekly Honours', 'honours/' ~ ns ~ '.html'), ('Median Records', 'honours/' ~ ns ~ '.html#median'), ('All seasons', 'seasons/index.html'), ('Records', 'records.html'), ('Rivalries', 'rivalries.html')]) }}
         {{ group('teams', 'Teams &amp; Players'|safe, [('Franchises', 'franchises/index.html'), ('Players', 'players/index.html'), ('Scoring leaders', 'players/leaders.html')]) }}
         {{ group('moves', 'Drafts &amp; Trades'|safe, [('Drafts', 'drafts/index.html'), ('Trades', 'trades.html')]) }}

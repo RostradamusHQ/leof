@@ -322,6 +322,13 @@ def main():
     for s in seasons:
         st = load_json(PUB / "standings" / f"{s['season']}.json")
         enrich(st, s, PUB)
+        holders = {}
+        if s["status"] != "complete":
+            picks = load_json(ROOT / "data" / "raw" / str(s["season"]) / "traded_picks.json")
+            names = {row["roster_id"]: row["team_name"] or row["display_name"] for row in st}
+            holders = {p["roster_id"]: names[p["owner_id"]] for p in picks
+                       if int(p["season"]) == int(s["season"]) + 1 and p["round"] == 1
+                       and p["owner_id"] != p["roster_id"]}
         ch = next((c for c in champions if c["season"] == s["season"]), None)
         weekly = load_json(PUB / "weekly" / f"{s['season']}.json") if (PUB / "weekly" / f"{s['season']}.json").exists() else None
         sid = str(s["season"])
@@ -341,7 +348,7 @@ def main():
                prev_season=(str(seasons[idx - 1]["season"]) if idx > 0 else None),
                next_season=(str(seasons[idx + 1]["season"]) if idx + 1 < len(seasons) else None),
                latest_story=next((w for w in ((ctx["story_by_season"].get(sid) or {}).get("weeks") or []) if w["week"] == latest_wk), None),
-               page_title=f"{s['season']} season", lede=None, season=s, standings=st, champion=ch, weekly=weekly,
+               page_title=f"{s['season']} season", lede=None, season=s, standings=st, pick_holders=holders, champion=ch, weekly=weekly,
                story=ctx["story_by_season"].get(str(s["season"])),
                outcomes=season_outcomes.get(str(s["season"])))
     # Week pages: one scoreboard page per scored week, with prev/next week navigation

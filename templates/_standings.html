@@ -2,9 +2,9 @@
 {% from "components.html" import chip %}
 {% from "macros.html" import team %}
 {% macro standings_table(rows, franchises, base, playoff_n=6, outcomes=None, in_season=False) -%}
-<p class="scroll-hint">Swipe the table sideways for points, potential scores and opponent efficiency.</p>
+<p class="scroll-hint">Swipe the table sideways for points, potential scores and both efficiency ratings.</p>
 <div class="table-wrap" tabindex="0"><table class="data sticky-2 sortable">
-  <thead><tr><th class="num">Rk</th><th>Franchise</th><th class="num">W</th><th class="num">L</th><th class="num">T</th><th class="num">PF</th><th class="num">PA</th><th class="num">Max PF</th><th class="num">MaxPA</th><th class="num">Opp. Eff.</th><th>Status</th></tr></thead>
+  <thead><tr><th class="num">Rk</th><th>Franchise</th><th class="num">W</th><th class="num">L</th><th class="num">T</th><th class="num">PF</th><th class="num">PA</th><th class="num">Max PF</th><th class="num">MaxPA</th><th class="num">Opp. Eff.</th><th class="num">Lineup Eff.</th><th>Status</th></tr></thead>
   <tbody>
   {% for row in rows %}
     {% set oc = (outcomes or {}).get(row.roster_id) %}
@@ -18,10 +18,11 @@
       <td class="num">{{ '%.2f'|format(row.fpts_against) }}</td>
       {% for v in [row.ppts, row.maxpa] %}<td class="num">{{ '%.2f'|format(v) if v is not none else '—' }}</td>{% endfor %}
       <td class="num">{{ (row.eff|string ~ '%') if row.eff is not none else '—' }}</td>
+      <td class="num">{{ (row.lineup_eff|string ~ '%') if row.lineup_eff is not none else '—' }}</td>
       <td>{% if oc == 'champ' %}{{ chip('champ') }}{% elif oc == 'runner' %}{{ chip('runner') }}{% elif oc == 'third' %}{{ chip('third') }}{% elif row.rank <= playoff_n %}{{ chip('playoff', 'In playoff position' if in_season else 'Playoffs') }}{% else %}{{ chip('miss', 'Outside playoff line' if in_season else 'Missed playoffs') }}{% endif %}</td>
     </tr>
   {% endfor %}
   </tbody>
 </table></div>
-<p class="refresh-stamp">MaxPA combines opponents’ best weekly lineups. Opp. Eff. = PA ÷ MaxPA. <a href="{{ base }}updates.html#method">How we calculate it</a></p>
+<p class="refresh-stamp">MaxPA combines opponents’ best weekly lineups. Opp. Eff. = PA ÷ MaxPA. Lineup Eff. = PF ÷ Max PF. <a href="{{ base }}updates.html#method">How we calculate it</a></p>
 {%- endmacro %}

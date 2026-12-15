@@ -24,3 +24,6 @@ def enrich(rows, season, public):
         maximum = totals[row['roster_id']]
         row['maxpa'] = maximum if weeks else None
         row['eff'] = (Decimal(str(row['fpts_against'])) * 100 / maximum).quantize(Decimal('0.1'), rounding=ROUND_HALF_UP) if maximum else None
+        potential = Decimal(str(row.get('ppts') or 0))
+        row['lineup_eff'] = (Decimal(str(row['fpts'])) * 100 / potential).quantize(
+            Decimal('0.1'), rounding=ROUND_HALF_UP) if potential > 0 else None
