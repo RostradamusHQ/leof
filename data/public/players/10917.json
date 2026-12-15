@@ -733,6 +733,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 11,
+      "team_name": "In it tua win it",
+      "display_name": "jasonsmith6",
+      "points": 3.0,
+      "started": true,
+      "slot": "DL",
+      "matchup_path": "seasons/2026/week-14/roster-7-vs-roster-11.html",
+      "opponent_roster_id": 7,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [],
@@ -754,10 +770,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 30,
-  "proven_appearance_count": 45,
-  "proven_points_in_listed_weeks": 201.0,
-  "proven_points_as_starter": 132.0,
+  "proven_start_count": 31,
+  "proven_appearance_count": 46,
+  "proven_points_in_listed_weeks": 204.0,
+  "proven_points_as_starter": 135.0,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 11,
@@ -1088,11 +1104,11 @@
       "roster_id": 11,
       "team_name": "In it tua win it",
       "display_name": "jasonsmith6",
-      "points": 54.0,
-      "starter_points": 48.5,
-      "games_listed": 13,
-      "starts": 11,
-      "regular_points": 54.0,
+      "points": 57.0,
+      "starter_points": 51.5,
+      "games_listed": 14,
+      "starts": 12,
+      "regular_points": 57.0,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -1101,8 +1117,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 201.0,
-  "career_starter_points": 132.0,
+  "career_points_listed_weeks": 204.0,
+  "career_starter_points": 135.0,
   "top_performances": [
     {
       "season": "2026",
@@ -1184,10 +1200,10 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 176.0,
-      "starter_points": 107.0,
-      "games_listed": 39,
-      "starts": 24,
+      "points": 179.0,
+      "starter_points": 110.0,
+      "games_listed": 40,
+      "starts": 25,
       "has_points": true
     },
     {

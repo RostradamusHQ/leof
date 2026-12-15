@@ -490,6 +490,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 2,
+      "team_name": "Get ARich or Die Trying",
+      "display_name": "Odog689",
+      "points": 12.9,
+      "started": true,
+      "slot": "RB",
+      "matchup_path": "seasons/2026/week-14/roster-2-vs-roster-6.html",
+      "opponent_roster_id": 6,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -521,10 +537,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 14,
-  "proven_appearance_count": 30,
-  "proven_points_in_listed_weeks": 261.5,
-  "proven_points_as_starter": 179.0,
+  "proven_start_count": 15,
+  "proven_appearance_count": 31,
+  "proven_points_in_listed_weeks": 274.4,
+  "proven_points_as_starter": 191.9,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 2,
@@ -635,11 +651,11 @@
       "roster_id": 2,
       "team_name": "Get ARich or Die Trying",
       "display_name": "Odog689",
-      "points": 120.8,
-      "starter_points": 77.2,
-      "games_listed": 13,
-      "starts": 8,
-      "regular_points": 120.8,
+      "points": 133.7,
+      "starter_points": 90.1,
+      "games_listed": 14,
+      "starts": 9,
+      "regular_points": 133.7,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -648,8 +664,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 261.5,
-  "career_starter_points": 179.0,
+  "career_points_listed_weeks": 274.4,
+  "career_starter_points": 191.9,
   "top_performances": [
     {
       "season": "2025",
@@ -731,10 +747,10 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 217.5,
-      "starter_points": 142.5,
-      "games_listed": 27,
-      "starts": 12,
+      "points": 230.4,
+      "starter_points": 155.4,
+      "games_listed": 28,
+      "starts": 13,
       "has_points": true
     },
     {

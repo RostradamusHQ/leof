@@ -760,6 +760,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 12,
+      "team_name": "WatsOn Whacks Off",
+      "display_name": "hillzi420",
+      "points": 2.96,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2026/week-14/roster-4-vs-roster-12.html",
+      "opponent_roster_id": 4,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -792,8 +808,8 @@
     ]
   },
   "proven_start_count": 1,
-  "proven_appearance_count": 47,
-  "proven_points_in_listed_weeks": 71.14,
+  "proven_appearance_count": 48,
+  "proven_points_in_listed_weeks": 74.1,
   "proven_points_as_starter": 6.34,
   "stats_are_partial": true,
   "current_franchise": {
@@ -926,11 +942,11 @@
       "roster_id": 12,
       "team_name": "WatsOn Whacks Off",
       "display_name": "hillzi420",
-      "points": 65.04,
+      "points": 68.0,
       "starter_points": 6.34,
-      "games_listed": 13,
+      "games_listed": 14,
       "starts": 1,
-      "regular_points": 65.04,
+      "regular_points": 68.0,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -939,7 +955,7 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 71.14,
+  "career_points_listed_weeks": 74.1,
   "career_starter_points": 6.34,
   "top_performances": [
     {
@@ -1022,9 +1038,9 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 72.0,
+      "points": 74.96,
       "starter_points": 6.34,
-      "games_listed": 41,
+      "games_listed": 42,
       "starts": 1,
       "has_points": true
     },

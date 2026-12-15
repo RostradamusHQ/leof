@@ -1004,6 +1004,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 10,
+      "team_name": "Amused2death",
+      "display_name": "Amused2death",
+      "points": 1.3,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2026/week-14/roster-8-vs-roster-10.html",
+      "opponent_roster_id": 8,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -1046,8 +1062,8 @@
     ]
   },
   "proven_start_count": 17,
-  "proven_appearance_count": 62,
-  "proven_points_in_listed_weeks": 436.12,
+  "proven_appearance_count": 63,
+  "proven_points_in_listed_weeks": 437.42,
   "proven_points_as_starter": 173.6,
   "stats_are_partial": true,
   "current_franchise": {
@@ -1504,11 +1520,11 @@
       "roster_id": 10,
       "team_name": "Amused2death",
       "display_name": "Amused2death",
-      "points": 37.68,
+      "points": 38.98,
       "starter_points": 17.1,
-      "games_listed": 7,
+      "games_listed": 8,
       "starts": 2,
-      "regular_points": 37.68,
+      "regular_points": 38.98,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -1517,7 +1533,7 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 436.12,
+  "career_points_listed_weeks": 437.42,
   "career_starter_points": 173.6,
   "top_performances": [
     {
@@ -1600,9 +1616,9 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 347.32,
+      "points": 348.62,
       "starter_points": 125.7,
-      "games_listed": 53,
+      "games_listed": 54,
       "starts": 13,
       "has_points": true
     },

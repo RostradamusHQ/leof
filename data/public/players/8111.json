@@ -1004,6 +1004,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 9,
+      "team_name": "GraveDiggers",
+      "display_name": "BallzDeepnTDs",
+      "points": 21.5,
+      "started": true,
+      "slot": "TE",
+      "matchup_path": "seasons/2026/week-14/roster-5-vs-roster-9.html",
+      "opponent_roster_id": 5,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [],
@@ -1035,10 +1051,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 20,
-  "proven_appearance_count": 62,
-  "proven_points_in_listed_weeks": 416.8,
-  "proven_points_as_starter": 165.9,
+  "proven_start_count": 21,
+  "proven_appearance_count": 63,
+  "proven_points_in_listed_weeks": 438.3,
+  "proven_points_as_starter": 187.4,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 9,
@@ -1047,7 +1063,7 @@
     "label": "GraveDiggers",
     "on_taxi": false,
     "on_reserve": false,
-    "on_current_starters": false,
+    "on_current_starters": true,
     "snapshot": "2026 Sleeper roster file"
   },
   "original_draft": null,
@@ -1489,11 +1505,11 @@
       "roster_id": 9,
       "team_name": "GraveDiggers",
       "display_name": "BallzDeepnTDs",
-      "points": 66.7,
-      "starter_points": 12.1,
-      "games_listed": 13,
-      "starts": 3,
-      "regular_points": 66.7,
+      "points": 88.2,
+      "starter_points": 33.6,
+      "games_listed": 14,
+      "starts": 4,
+      "regular_points": 88.2,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -1502,8 +1518,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 416.8,
-  "career_starter_points": 165.9,
+  "career_points_listed_weeks": 438.3,
+  "career_starter_points": 187.4,
   "top_performances": [
     {
       "season": "2024",
@@ -1551,6 +1567,21 @@
       "unpaired": null
     },
     {
+      "season": "2026",
+      "week": 14,
+      "points": 21.5,
+      "started": true,
+      "slot": "TE",
+      "roster_id": 9,
+      "team_name": "GraveDiggers",
+      "display_name": "BallzDeepnTDs",
+      "matchup_path": "seasons/2026/week-14/roster-5-vs-roster-9.html",
+      "kind": "regular",
+      "kind_label": "Regular season",
+      "is_championship": false,
+      "unpaired": null
+    },
+    {
       "season": "2024",
       "week": 7,
       "points": 18.0,
@@ -1564,31 +1595,16 @@
       "kind_label": "Regular season",
       "is_championship": false,
       "unpaired": null
-    },
-    {
-      "season": "2025",
-      "week": 10,
-      "points": 17.2,
-      "started": true,
-      "slot": "TE",
-      "roster_id": 9,
-      "team_name": "GraveDiggers",
-      "display_name": "BallzDeepnTDs",
-      "matchup_path": "seasons/2025/week-10/roster-9-vs-roster-11.html",
-      "kind": "regular",
-      "kind_label": "Regular season",
-      "is_championship": false,
-      "unpaired": null
     }
   ],
   "splits": [
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 386.5,
-      "starter_points": 159.5,
-      "games_listed": 53,
-      "starts": 19,
+      "points": 408.0,
+      "starter_points": 181.0,
+      "games_listed": 54,
+      "starts": 20,
       "has_points": true
     },
     {

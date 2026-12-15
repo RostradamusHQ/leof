@@ -216,6 +216,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 8,
+      "team_name": "Forgot About Trey",
+      "display_name": "KalCraig",
+      "points": 10.9,
+      "started": true,
+      "slot": "RB",
+      "matchup_path": "seasons/2026/week-14/roster-8-vs-roster-10.html",
+      "opponent_roster_id": 10,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -257,10 +273,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 3,
-  "proven_appearance_count": 13,
-  "proven_points_in_listed_weeks": 131.38,
-  "proven_points_as_starter": 66.4,
+  "proven_start_count": 4,
+  "proven_appearance_count": 14,
+  "proven_points_in_listed_weeks": 142.28,
+  "proven_points_as_starter": 77.3,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 8,
@@ -493,11 +509,11 @@
       "roster_id": 8,
       "team_name": "Forgot About Trey",
       "display_name": "KalCraig",
-      "points": 115.5,
-      "starter_points": 66.4,
-      "games_listed": 11,
-      "starts": 3,
-      "regular_points": 115.5,
+      "points": 126.4,
+      "starter_points": 77.3,
+      "games_listed": 12,
+      "starts": 4,
+      "regular_points": 126.4,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -523,8 +539,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 131.38,
-  "career_starter_points": 66.4,
+  "career_points_listed_weeks": 142.28,
+  "career_starter_points": 77.3,
   "top_performances": [
     {
       "season": "2026",
@@ -606,10 +622,10 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 131.38,
-      "starter_points": 66.4,
-      "games_listed": 13,
-      "starts": 3,
+      "points": 142.28,
+      "starter_points": 77.3,
+      "games_listed": 14,
+      "starts": 4,
       "has_points": true
     }
   ],

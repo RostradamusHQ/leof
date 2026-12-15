@@ -538,6 +538,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 12,
+      "team_name": "WatsOn Whacks Off",
+      "display_name": "hillzi420",
+      "points": 4.0,
+      "started": true,
+      "slot": "IDP_FLEX",
+      "matchup_path": "seasons/2026/week-14/roster-4-vs-roster-12.html",
+      "opponent_roster_id": 4,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -569,10 +585,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 23,
-  "proven_appearance_count": 33,
-  "proven_points_in_listed_weeks": 221.5,
-  "proven_points_as_starter": 149.5,
+  "proven_start_count": 24,
+  "proven_appearance_count": 34,
+  "proven_points_in_listed_weeks": 225.5,
+  "proven_points_as_starter": 153.5,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 12,
@@ -787,11 +803,11 @@
       "roster_id": 12,
       "team_name": "WatsOn Whacks Off",
       "display_name": "hillzi420",
-      "points": 18.0,
-      "starter_points": 18.0,
-      "games_listed": 3,
-      "starts": 3,
-      "regular_points": 18.0,
+      "points": 22.0,
+      "starter_points": 22.0,
+      "games_listed": 4,
+      "starts": 4,
+      "regular_points": 22.0,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -800,8 +816,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 221.5,
-  "career_starter_points": 149.5,
+  "career_points_listed_weeks": 225.5,
+  "career_starter_points": 153.5,
   "top_performances": [
     {
       "season": "2023",
@@ -883,10 +899,10 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 201.0,
-      "starter_points": 129.0,
-      "games_listed": 30,
-      "starts": 20,
+      "points": 205.0,
+      "starter_points": 133.0,
+      "games_listed": 31,
+      "starts": 21,
       "has_points": true
     },
     {

@@ -5,10 +5,26 @@
   "season": "2026",
   "status": "in_season",
   "league_id": "1312484971373412352",
-  "last_scored_leg": 13,
+  "last_scored_leg": 14,
   "playoff_week_start": 15,
   "playoff_teams": 6,
   "standings": [
+    {
+      "season": "2026",
+      "league_id": "1312484971373412352",
+      "roster_id": 2,
+      "owner_id": "986067194054262784",
+      "display_name": "Odog689",
+      "team_name_raw": "Get ARich or Die Trying",
+      "team_name": "Get ARich or Die Trying",
+      "wins": 11,
+      "losses": 3,
+      "ties": 0,
+      "fpts": 2299.19,
+      "fpts_against": 1850.77,
+      "ppts": 2579.89,
+      "rank": 1
+    },
     {
       "season": "2026",
       "league_id": "1312484971373412352",
@@ -18,27 +34,11 @@
       "team_name_raw": "Blaze World ",
       "team_name": "Blaze World",
       "wins": 10,
-      "losses": 3,
+      "losses": 4,
       "ties": 0,
-      "fpts": 2138.8,
-      "fpts_against": 1995.68,
-      "ppts": 2448.16,
-      "rank": 1
-    },
-    {
-      "season": "2026",
-      "league_id": "1312484971373412352",
-      "roster_id": 2,
-      "owner_id": "986067194054262784",
-      "display_name": "Odog689",
-      "team_name_raw": "Get ARich or Die Trying",
-      "team_name": "Get ARich or Die Trying",
-      "wins": 10,
-      "losses": 3,
-      "ties": 0,
-      "fpts": 2050.51,
-      "fpts_against": 1725.81,
-      "ppts": 2326.21,
+      "fpts": 2263.76,
+      "fpts_against": 2244.36,
+      "ppts": 2591.72,
       "rank": 2
     },
     {
@@ -50,11 +50,11 @@
       "team_name_raw": "Forgot About Trey",
       "team_name": "Forgot About Trey",
       "wins": 9,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
-      "fpts": 2234.95,
-      "fpts_against": 1818.12,
-      "ppts": 2678.16,
+      "fpts": 2399.19,
+      "fpts_against": 1984.29,
+      "ppts": 2867.3,
       "rank": 3
     },
     {
@@ -65,13 +65,29 @@
       "display_name": "jasonsmith6",
       "team_name_raw": "In it tua win it ",
       "team_name": "In it tua win it",
-      "wins": 8,
+      "wins": 9,
       "losses": 5,
       "ties": 0,
-      "fpts": 2031.39,
-      "fpts_against": 1925.88,
-      "ppts": 2312.9,
+      "fpts": 2186.81,
+      "fpts_against": 2071.88,
+      "ppts": 2497.68,
       "rank": 4
+    },
+    {
+      "season": "2026",
+      "league_id": "1312484971373412352",
+      "roster_id": 3,
+      "owner_id": "986070388507533312",
+      "display_name": "JofaGarv77",
+      "team_name_raw": "Dike Dynasty ",
+      "team_name": "Dike Dynasty",
+      "wins": 8,
+      "losses": 6,
+      "ties": 0,
+      "fpts": 2241.72,
+      "fpts_against": 2188.67,
+      "ppts": 2604.92,
+      "rank": 5
     },
     {
       "season": "2026",
@@ -82,28 +98,28 @@
       "team_name_raw": "Joe Buck Yourself",
       "team_name": "Joe Buck Yourself",
       "wins": 8,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "fpts": 1905.16,
-      "fpts_against": 1942.52,
-      "ppts": 2276.61,
-      "rank": 5
+      "fpts": 2051.16,
+      "fpts_against": 2097.94,
+      "ppts": 2455.77,
+      "rank": 6
     },
     {
       "season": "2026",
       "league_id": "1312484971373412352",
-      "roster_id": 3,
-      "owner_id": "986070388507533312",
-      "display_name": "JofaGarv77",
-      "team_name_raw": "Dike Dynasty ",
-      "team_name": "Dike Dynasty",
+      "roster_id": 4,
+      "owner_id": "221780437326884864",
+      "display_name": "Natrixxx",
+      "team_name_raw": "Natrix Reloaded",
+      "team_name": "Natrix Reloaded",
       "wins": 7,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "fpts": 2079.34,
-      "fpts_against": 2033.41,
-      "ppts": 2372.51,
-      "rank": 6
+      "fpts": 2051.58,
+      "fpts_against": 2020.28,
+      "ppts": 2520.22,
+      "rank": 7
     },
     {
       "season": "2026",
@@ -114,28 +130,28 @@
       "team_name_raw": "The Good Guys",
       "team_name": "The Good Guys",
       "wins": 6,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "fpts": 1961.35,
-      "fpts_against": 1990.01,
-      "ppts": 2315.14,
-      "rank": 7
+      "fpts": 2062.49,
+      "fpts_against": 2161.75,
+      "ppts": 2459.76,
+      "rank": 8
     },
     {
       "season": "2026",
       "league_id": "1312484971373412352",
-      "roster_id": 4,
-      "owner_id": "221780437326884864",
-      "display_name": "Natrixxx",
-      "team_name_raw": "Natrix Reloaded",
-      "team_name": "Natrix Reloaded",
-      "wins": 6,
-      "losses": 7,
+      "roster_id": 9,
+      "owner_id": "474308601125531648",
+      "display_name": "BallzDeepnTDs",
+      "team_name_raw": "GraveDiggers",
+      "team_name": "GraveDiggers",
+      "wins": 5,
+      "losses": 9,
       "ties": 0,
-      "fpts": 1907.42,
-      "fpts_against": 1881.74,
-      "ppts": 2347.16,
-      "rank": 8
+      "fpts": 1908.68,
+      "fpts_against": 2028.02,
+      "ppts": 2339.04,
+      "rank": 9
     },
     {
       "season": "2026",
@@ -146,27 +162,11 @@
       "team_name_raw": " Rostradamus",
       "team_name": "Rostradamus",
       "wins": 4,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
-      "fpts": 1926.7,
-      "fpts_against": 2164.25,
-      "ppts": 2332.45,
-      "rank": 9
-    },
-    {
-      "season": "2026",
-      "league_id": "1312484971373412352",
-      "roster_id": 9,
-      "owner_id": "474308601125531648",
-      "display_name": "BallzDeepnTDs",
-      "team_name_raw": "GraveDiggers",
-      "team_name": "GraveDiggers",
-      "wins": 4,
-      "losses": 9,
-      "ties": 0,
-      "fpts": 1736.94,
-      "fpts_against": 1926.88,
-      "ppts": 2135.3,
+      "fpts": 2081.96,
+      "fpts_against": 2326.63,
+      "ppts": 2499.21,
       "rank": 10
     },
     {
@@ -177,12 +177,12 @@
       "display_name": "Amused2death",
       "team_name_raw": null,
       "team_name": null,
-      "wins": 3,
+      "wins": 4,
       "losses": 10,
       "ties": 0,
-      "fpts": 1840.53,
-      "fpts_against": 2123.02,
-      "ppts": 2123.58,
+      "fpts": 2006.7,
+      "fpts_against": 2287.26,
+      "ppts": 2297.25,
       "rank": 11
     },
     {
@@ -194,11 +194,11 @@
       "team_name_raw": "WatsOn Whacks Off",
       "team_name": "WatsOn Whacks Off",
       "wins": 3,
-      "losses": 10,
+      "losses": 11,
       "ties": 0,
-      "fpts": 1751.8,
-      "fpts_against": 2037.57,
-      "ppts": 2114.21,
+      "fpts": 1890.34,
+      "fpts_against": 2181.73,
+      "ppts": 2271.57,
       "rank": 12
     }
   ],
@@ -227,7 +227,7 @@
         "l": null,
         "w": null,
         "t1": 11,
-        "t2": 7,
+        "t2": 3,
         "week": 15,
         "played": false,
         "matchup_id": null,
@@ -245,7 +245,7 @@
         "r": 1,
         "l": null,
         "w": null,
-        "t1": 3,
+        "t1": 7,
         "t2": 8,
         "week": 15,
         "played": false,
@@ -264,7 +264,7 @@
         "r": 2,
         "l": null,
         "w": null,
-        "t1": 6,
+        "t1": 2,
         "t2": null,
         "t2_from": {
           "w": 1
@@ -286,7 +286,7 @@
         "r": 2,
         "l": null,
         "w": null,
-        "t1": 2,
+        "t1": 6,
         "t2": null,
         "t2_from": {
           "w": 2
@@ -388,10 +388,10 @@
         "r": 1,
         "l": null,
         "w": null,
-        "t1": 9,
+        "t1": 1,
         "t2": 10,
-        "t1_display_name": "BallzDeepnTDs",
-        "t1_team_name": "GraveDiggers",
+        "t1_display_name": "Rostradamus",
+        "t1_team_name": "Rostradamus",
         "t2_display_name": "Amused2death",
         "t2_team_name": null
       },
@@ -401,37 +401,37 @@
         "l": null,
         "w": null,
         "t1": 12,
-        "t2": 1,
+        "t2": 9,
         "t1_display_name": "hillzi420",
         "t1_team_name": "WatsOn Whacks Off",
-        "t2_display_name": "Rostradamus",
-        "t2_team_name": "Rostradamus"
+        "t2_display_name": "BallzDeepnTDs",
+        "t2_team_name": "GraveDiggers"
       },
       {
         "m": 3,
         "r": 2,
         "l": null,
         "w": null,
-        "t1": 5,
+        "t1": 4,
         "t2": null,
         "t2_from": {
           "w": 1
         },
-        "t1_display_name": "OwenK15",
-        "t1_team_name": "The Good Guys"
+        "t1_display_name": "Natrixxx",
+        "t1_team_name": "Natrix Reloaded"
       },
       {
         "m": 4,
         "r": 2,
         "l": null,
         "w": null,
-        "t1": 4,
+        "t1": 5,
         "t2": null,
         "t2_from": {
           "w": 2
         },
-        "t1_display_name": "Natrixxx",
-        "t1_team_name": "Natrix Reloaded"
+        "t1_display_name": "OwenK15",
+        "t1_team_name": "The Good Guys"
       },
       {
         "p": 5,
@@ -489,7 +489,7 @@
         "playoff_type": 1,
         "playoff_round_type": 0,
         "playoff_seed_type": 0,
-        "last_scored_leg": 13
+        "last_scored_leg": 14
       },
       "derivation": {
         "source": "Sleeper winners_bracket plus league settings and scored week 15–17 pairings.",
@@ -508,20 +508,20 @@
       "seeds": [
         {
           "seed": 1,
-          "roster_id": 6,
-          "display_name": "KcBlaze7",
-          "team_name": "Blaze World",
-          "record": "10-3-0",
-          "fpts": 2138.8,
+          "roster_id": 2,
+          "display_name": "Odog689",
+          "team_name": "Get ARich or Die Trying",
+          "record": "11-3-0",
+          "fpts": 2299.19,
           "bye": true
         },
         {
           "seed": 2,
-          "roster_id": 2,
-          "display_name": "Odog689",
-          "team_name": "Get ARich or Die Trying",
-          "record": "10-3-0",
-          "fpts": 2050.51,
+          "roster_id": 6,
+          "display_name": "KcBlaze7",
+          "team_name": "Blaze World",
+          "record": "10-4-0",
+          "fpts": 2263.76,
           "bye": true
         },
         {
@@ -529,8 +529,8 @@
           "roster_id": 8,
           "display_name": "KalCraig",
           "team_name": "Forgot About Trey",
-          "record": "9-4-0",
-          "fpts": 2234.95,
+          "record": "9-5-0",
+          "fpts": 2399.19,
           "bye": false
         },
         {
@@ -538,26 +538,26 @@
           "roster_id": 11,
           "display_name": "jasonsmith6",
           "team_name": "In it tua win it",
-          "record": "8-5-0",
-          "fpts": 2031.39,
+          "record": "9-5-0",
+          "fpts": 2186.81,
           "bye": false
         },
         {
           "seed": 5,
-          "roster_id": 7,
-          "display_name": "Karnak",
-          "team_name": "Joe Buck Yourself",
-          "record": "8-5-0",
-          "fpts": 1905.16,
+          "roster_id": 3,
+          "display_name": "JofaGarv77",
+          "team_name": "Dike Dynasty",
+          "record": "8-6-0",
+          "fpts": 2241.72,
           "bye": false
         },
         {
           "seed": 6,
-          "roster_id": 3,
-          "display_name": "JofaGarv77",
-          "team_name": "Dike Dynasty",
-          "record": "7-6-0",
-          "fpts": 2079.34,
+          "roster_id": 7,
+          "display_name": "Karnak",
+          "team_name": "Joe Buck Yourself",
+          "record": "8-6-0",
+          "fpts": 2051.16,
           "bye": false
         }
       ],
@@ -589,10 +589,10 @@
                 "from_label": null
               },
               "bottom": {
-                "roster_id": 7,
+                "roster_id": 3,
                 "seed": 5,
-                "display_name": "Karnak",
-                "team_name": "Joe Buck Yourself",
+                "display_name": "JofaGarv77",
+                "team_name": "Dike Dynasty",
                 "points": null,
                 "is_winner": false,
                 "is_loser": false,
@@ -613,10 +613,10 @@
                 "from_label": null
               },
               "t2": {
-                "roster_id": 7,
+                "roster_id": 3,
                 "seed": 5,
-                "display_name": "Karnak",
-                "team_name": "Joe Buck Yourself",
+                "display_name": "JofaGarv77",
+                "team_name": "Dike Dynasty",
                 "points": null,
                 "is_winner": false,
                 "is_loser": false,
@@ -627,7 +627,7 @@
               "winner_roster_id": null,
               "loser_roster_id": null,
               "margin": null,
-              "caption": "Quarterfinals: No. 4 In it tua win it vs No. 5 Joe Buck Yourself (not yet played).",
+              "caption": "Quarterfinals: No. 4 In it tua win it vs No. 5 Dike Dynasty (not yet played).",
               "t1_from": null,
               "t2_from": null,
               "is_championship": false,
@@ -656,10 +656,10 @@
                 "from_label": null
               },
               "bottom": {
-                "roster_id": 3,
+                "roster_id": 7,
                 "seed": 6,
-                "display_name": "JofaGarv77",
-                "team_name": "Dike Dynasty",
+                "display_name": "Karnak",
+                "team_name": "Joe Buck Yourself",
                 "points": null,
                 "is_winner": false,
                 "is_loser": false,
@@ -668,10 +668,10 @@
                 "from_label": null
               },
               "t1": {
-                "roster_id": 3,
+                "roster_id": 7,
                 "seed": 6,
-                "display_name": "JofaGarv77",
-                "team_name": "Dike Dynasty",
+                "display_name": "Karnak",
+                "team_name": "Joe Buck Yourself",
                 "points": null,
                 "is_winner": false,
                 "is_loser": false,
@@ -694,7 +694,7 @@
               "winner_roster_id": null,
               "loser_roster_id": null,
               "margin": null,
-              "caption": "Quarterfinals: No. 6 Dike Dynasty vs No. 3 Forgot About Trey (not yet played).",
+              "caption": "Quarterfinals: No. 6 Joe Buck Yourself vs No. 3 Forgot About Trey (not yet played).",
               "t1_from": null,
               "t2_from": null,
               "is_championship": false,
@@ -718,10 +718,10 @@
               "matchup_id": null,
               "matchup_path": null,
               "top": {
-                "roster_id": 6,
+                "roster_id": 2,
                 "seed": 1,
-                "display_name": "KcBlaze7",
-                "team_name": "Blaze World",
+                "display_name": "Odog689",
+                "team_name": "Get ARich or Die Trying",
                 "points": null,
                 "is_winner": false,
                 "is_loser": false,
@@ -742,10 +742,10 @@
                 "from_label": "Winner of quarterfinals"
               },
               "t1": {
-                "roster_id": 6,
+                "roster_id": 2,
                 "seed": 1,
-                "display_name": "KcBlaze7",
-                "team_name": "Blaze World",
+                "display_name": "Odog689",
+                "team_name": "Get ARich or Die Trying",
                 "points": null,
                 "is_winner": false,
                 "is_loser": false,
@@ -768,7 +768,7 @@
               "winner_roster_id": null,
               "loser_roster_id": null,
               "margin": null,
-              "caption": "No. 1 Blaze World received a first-round bye and awaits Winner of quarterfinals in the semifinals.",
+              "caption": "No. 1 Get ARich or Die Trying received a first-round bye and awaits Winner of quarterfinals in the semifinals.",
               "t1_from": null,
               "t2_from": {
                 "w": 1
@@ -787,10 +787,10 @@
               "matchup_id": null,
               "matchup_path": null,
               "top": {
-                "roster_id": 2,
+                "roster_id": 6,
                 "seed": 2,
-                "display_name": "Odog689",
-                "team_name": "Get ARich or Die Trying",
+                "display_name": "KcBlaze7",
+                "team_name": "Blaze World",
                 "points": null,
                 "is_winner": false,
                 "is_loser": false,
@@ -811,10 +811,10 @@
                 "from_label": "Winner of quarterfinals"
               },
               "t1": {
-                "roster_id": 2,
+                "roster_id": 6,
                 "seed": 2,
-                "display_name": "Odog689",
-                "team_name": "Get ARich or Die Trying",
+                "display_name": "KcBlaze7",
+                "team_name": "Blaze World",
                 "points": null,
                 "is_winner": false,
                 "is_loser": false,
@@ -837,7 +837,7 @@
               "winner_roster_id": null,
               "loser_roster_id": null,
               "margin": null,
-              "caption": "No. 2 Get ARich or Die Trying received a first-round bye and awaits Winner of quarterfinals in the semifinals.",
+              "caption": "No. 2 Blaze World received a first-round bye and awaits Winner of quarterfinals in the semifinals.",
               "t1_from": null,
               "t2_from": {
                 "w": 2
@@ -993,10 +993,10 @@
       },
       "champion": null,
       "captions": [
-        "No. 1 Blaze World received a first-round bye.",
-        "No. 2 Get ARich or Die Trying received a first-round bye.",
-        "Quarterfinals: No. 4 In it tua win it vs No. 5 Joe Buck Yourself (not yet played).",
-        "Quarterfinals: No. 6 Dike Dynasty vs No. 3 Forgot About Trey (not yet played).",
+        "No. 1 Get ARich or Die Trying received a first-round bye.",
+        "No. 2 Blaze World received a first-round bye.",
+        "Quarterfinals: No. 4 In it tua win it vs No. 5 Dike Dynasty (not yet played).",
+        "Quarterfinals: No. 6 Joe Buck Yourself vs No. 3 Forgot About Trey (not yet played).",
         "Third-place game: Loser of semifinals vs Loser of semifinals (not yet played).",
         "Championship: Winner of semifinals vs Winner of semifinals (not yet played)."
       ],
@@ -1007,7 +1007,7 @@
           "l": null,
           "w": null,
           "t1": 11,
-          "t2": 7,
+          "t2": 3,
           "week": 15,
           "played": false,
           "matchup_id": null,
@@ -1025,7 +1025,7 @@
           "r": 1,
           "l": null,
           "w": null,
-          "t1": 3,
+          "t1": 7,
           "t2": 8,
           "week": 15,
           "played": false,
@@ -1044,7 +1044,7 @@
           "r": 2,
           "l": null,
           "w": null,
-          "t1": 6,
+          "t1": 2,
           "t2": null,
           "t2_from": {
             "w": 1
@@ -1066,7 +1066,7 @@
           "r": 2,
           "l": null,
           "w": null,
-          "t1": 2,
+          "t1": 6,
           "t2": null,
           "t2_from": {
             "w": 2
@@ -1166,7 +1166,7 @@
     "provisional": true
   },
   "weekly": {
-    "last_scored_leg": 13,
+    "last_scored_leg": 14,
     "weeks": [
       {
         "week": 1,
@@ -2275,7 +2275,7 @@
       },
       {
         "week": 14,
-        "scored_games": 0,
+        "scored_games": 6,
         "is_playoff": false,
         "games": [
           {
@@ -2286,9 +2286,9 @@
             "team_b": "Dike Dynasty",
             "display_a": "Rostradamus",
             "display_b": "JofaGarv77",
-            "points_a": 0.0,
-            "points_b": 0.0,
-            "winner": null,
+            "points_a": 155.26,
+            "points_b": 162.38,
+            "winner": 3,
             "path": "seasons/2026/week-14/roster-1-vs-roster-3.html"
           },
           {
@@ -2299,9 +2299,9 @@
             "team_b": "Blaze World",
             "display_a": "Odog689",
             "display_b": "KcBlaze7",
-            "points_a": 0.0,
-            "points_b": 0.0,
-            "winner": null,
+            "points_a": 248.68,
+            "points_b": 124.96,
+            "winner": 2,
             "path": "seasons/2026/week-14/roster-2-vs-roster-6.html"
           },
           {
@@ -2312,9 +2312,9 @@
             "team_b": "WatsOn Whacks Off",
             "display_a": "Natrixxx",
             "display_b": "hillzi420",
-            "points_a": 0.0,
-            "points_b": 0.0,
-            "winner": null,
+            "points_a": 144.16,
+            "points_b": 138.54,
+            "winner": 4,
             "path": "seasons/2026/week-14/roster-4-vs-roster-12.html"
           },
           {
@@ -2325,9 +2325,9 @@
             "team_b": "GraveDiggers",
             "display_a": "OwenK15",
             "display_b": "BallzDeepnTDs",
-            "points_a": 0.0,
-            "points_b": 0.0,
-            "winner": null,
+            "points_a": 101.14,
+            "points_b": 171.74,
+            "winner": 9,
             "path": "seasons/2026/week-14/roster-5-vs-roster-9.html"
           },
           {
@@ -2338,9 +2338,9 @@
             "team_b": "In it tua win it",
             "display_a": "Karnak",
             "display_b": "jasonsmith6",
-            "points_a": 0.0,
-            "points_b": 0.0,
-            "winner": null,
+            "points_a": 146.0,
+            "points_b": 155.42,
+            "winner": 11,
             "path": "seasons/2026/week-14/roster-7-vs-roster-11.html"
           },
           {
@@ -2351,9 +2351,9 @@
             "team_b": "Amused2death",
             "display_a": "KalCraig",
             "display_b": "Amused2death",
-            "points_a": 0.0,
-            "points_b": 0.0,
-            "winner": null,
+            "points_a": 164.24,
+            "points_b": 166.17,
+            "winner": 10,
             "path": "seasons/2026/week-14/roster-8-vs-roster-10.html"
           }
         ]
@@ -2703,33 +2703,33 @@
   "headlines_auto": [
     {
       "kind": "result",
-      "week": 13,
-      "text": "Week 13: In it tua win it 189.20 def. Rostradamus 96.74."
+      "week": 14,
+      "text": "Week 14: Dike Dynasty 162.38 def. Rostradamus 155.26."
     },
     {
       "kind": "result",
-      "week": 13,
-      "text": "Week 13: Forgot About Trey 137.66 def. Get ARich or Die Trying 127.16."
+      "week": 14,
+      "text": "Week 14: Get ARich or Die Trying 248.68 def. Blaze World 124.96."
     },
     {
       "kind": "result",
-      "week": 13,
-      "text": "Week 13: Blaze World 167.72 def. Dike Dynasty 154.08."
+      "week": 14,
+      "text": "Week 14: Natrix Reloaded 144.16 def. WatsOn Whacks Off 138.54."
     },
     {
       "kind": "result",
-      "week": 13,
-      "text": "Week 13: Natrix Reloaded 148.86 def. The Good Guys 145.32."
+      "week": 14,
+      "text": "Week 14: GraveDiggers 171.74 def. The Good Guys 101.14."
     },
     {
       "kind": "result",
-      "week": 13,
-      "text": "Week 13: Joe Buck Yourself 156.30 def. GraveDiggers 94.92."
+      "week": 14,
+      "text": "Week 14: In it tua win it 155.42 def. Joe Buck Yourself 146.00."
     },
     {
       "kind": "result",
-      "week": 13,
-      "text": "Week 13: Amused2death 142.82 def. WatsOn Whacks Off 140.76."
+      "week": 14,
+      "text": "Week 14: Amused2death 166.17 def. Forgot About Trey 164.24."
     }
   ],
   "known_pf_warnings": [

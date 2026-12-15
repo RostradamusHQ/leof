@@ -1026,12 +1026,20 @@
             "prev": {
               "path": "seasons/2026/week-12/roster-1-vs-roster-9.html",
               "week": 12
+            },
+            "next": {
+              "path": "seasons/2026/week-14/roster-1-vs-roster-3.html",
+              "week": 14
             }
           },
           "11": {
             "prev": {
               "path": "seasons/2026/week-12/roster-6-vs-roster-11.html",
               "week": 12
+            },
+            "next": {
+              "path": "seasons/2026/week-14/roster-7-vs-roster-11.html",
+              "week": 14
             }
           }
         }
@@ -1722,7 +1730,7 @@
           "player_id": "13603",
           "player_name": "Gregory Desrosiers Jr.",
           "position": "RB",
-          "nfl_team": "NYG",
+          "nfl_team": "LAC",
           "points": 2.58,
           "path": "players/13603.html"
         },
@@ -2137,12 +2145,20 @@
             "prev": {
               "path": "seasons/2026/week-12/roster-2-vs-roster-10.html",
               "week": 12
+            },
+            "next": {
+              "path": "seasons/2026/week-14/roster-2-vs-roster-6.html",
+              "week": 14
             }
           },
           "8": {
             "prev": {
               "path": "seasons/2026/week-12/roster-3-vs-roster-8.html",
               "week": 12
+            },
+            "next": {
+              "path": "seasons/2026/week-14/roster-8-vs-roster-10.html",
+              "week": 14
             }
           }
         }
@@ -3224,12 +3240,20 @@
             "prev": {
               "path": "seasons/2026/week-12/roster-3-vs-roster-8.html",
               "week": 12
+            },
+            "next": {
+              "path": "seasons/2026/week-14/roster-1-vs-roster-3.html",
+              "week": 14
             }
           },
           "6": {
             "prev": {
               "path": "seasons/2026/week-12/roster-6-vs-roster-11.html",
               "week": 12
+            },
+            "next": {
+              "path": "seasons/2026/week-14/roster-2-vs-roster-6.html",
+              "week": 14
             }
           }
         }
@@ -4335,12 +4359,20 @@
             "prev": {
               "path": "seasons/2026/week-12/roster-4-vs-roster-7.html",
               "week": 12
+            },
+            "next": {
+              "path": "seasons/2026/week-14/roster-4-vs-roster-12.html",
+              "week": 14
             }
           },
           "5": {
             "prev": {
               "path": "seasons/2026/week-12/roster-5-vs-roster-12.html",
               "week": 12
+            },
+            "next": {
+              "path": "seasons/2026/week-14/roster-5-vs-roster-9.html",
+              "week": 14
             }
           }
         }
@@ -5414,12 +5446,20 @@
             "prev": {
               "path": "seasons/2026/week-12/roster-1-vs-roster-9.html",
               "week": 12
+            },
+            "next": {
+              "path": "seasons/2026/week-14/roster-5-vs-roster-9.html",
+              "week": 14
             }
           },
           "7": {
             "prev": {
               "path": "seasons/2026/week-12/roster-4-vs-roster-7.html",
               "week": 12
+            },
+            "next": {
+              "path": "seasons/2026/week-14/roster-7-vs-roster-11.html",
+              "week": 14
             }
           }
         }
@@ -6491,17 +6531,30 @@
           "week": 13,
           "label": "Week 13"
         },
+        "season_next": {
+          "path": "seasons/2026/week-14/roster-1-vs-roster-3.html",
+          "week": 14,
+          "label": "Week 14"
+        },
         "franchise": {
           "10": {
             "prev": {
               "path": "seasons/2026/week-12/roster-2-vs-roster-10.html",
               "week": 12
+            },
+            "next": {
+              "path": "seasons/2026/week-14/roster-8-vs-roster-10.html",
+              "week": 14
             }
           },
           "12": {
             "prev": {
               "path": "seasons/2026/week-12/roster-5-vs-roster-12.html",
               "week": 12
+            },
+            "next": {
+              "path": "seasons/2026/week-14/roster-4-vs-roster-12.html",
+              "week": 14
             }
           }
         }

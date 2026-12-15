@@ -1036,6 +1036,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 3,
+      "team_name": "Dike Dynasty",
+      "display_name": "JofaGarv77",
+      "points": 25.2,
+      "started": true,
+      "slot": "WR",
+      "matchup_path": "seasons/2026/week-14/roster-1-vs-roster-3.html",
+      "opponent_roster_id": 1,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -1067,10 +1083,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 59,
-  "proven_appearance_count": 64,
-  "proven_points_in_listed_weeks": 1159.18,
-  "proven_points_as_starter": 1159.18,
+  "proven_start_count": 60,
+  "proven_appearance_count": 65,
+  "proven_points_in_listed_weeks": 1184.38,
+  "proven_points_as_starter": 1184.38,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 3,
@@ -1223,11 +1239,11 @@
       "roster_id": 3,
       "team_name": "Dike Dynasty",
       "display_name": "JofaGarv77",
-      "points": 236.6,
-      "starter_points": 236.6,
-      "games_listed": 13,
-      "starts": 12,
-      "regular_points": 236.6,
+      "points": 261.8,
+      "starter_points": 261.8,
+      "games_listed": 14,
+      "starts": 13,
+      "regular_points": 261.8,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -1236,8 +1252,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 1159.18,
-  "career_starter_points": 1159.18,
+  "career_points_listed_weeks": 1184.38,
+  "career_starter_points": 1184.38,
   "top_performances": [
     {
       "season": "2025",
@@ -1319,10 +1335,10 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 938.88,
-      "starter_points": 938.88,
-      "games_listed": 55,
-      "starts": 50,
+      "points": 964.08,
+      "starter_points": 964.08,
+      "games_listed": 56,
+      "starts": 51,
       "has_points": true
     },
     {

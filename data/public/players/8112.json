@@ -1036,6 +1036,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 2,
+      "team_name": "Get ARich or Die Trying",
+      "display_name": "Odog689",
+      "points": 26.6,
+      "started": true,
+      "slot": "WR",
+      "matchup_path": "seasons/2026/week-14/roster-2-vs-roster-6.html",
+      "opponent_roster_id": 6,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -1077,10 +1093,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 45,
-  "proven_appearance_count": 64,
-  "proven_points_in_listed_weeks": 790.08,
-  "proven_points_as_starter": 669.3,
+  "proven_start_count": 46,
+  "proven_appearance_count": 65,
+  "proven_points_in_listed_weeks": 816.68,
+  "proven_points_as_starter": 695.9,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 2,
@@ -1349,11 +1365,11 @@
       "roster_id": 2,
       "team_name": "Get ARich or Die Trying",
       "display_name": "Odog689",
-      "points": 186.6,
-      "starter_points": 181.1,
-      "games_listed": 13,
-      "starts": 11,
-      "regular_points": 186.6,
+      "points": 213.2,
+      "starter_points": 207.7,
+      "games_listed": 14,
+      "starts": 12,
+      "regular_points": 213.2,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -1362,8 +1378,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 790.08,
-  "career_starter_points": 669.3,
+  "career_points_listed_weeks": 816.68,
+  "career_starter_points": 695.9,
   "top_performances": [
     {
       "season": "2025",
@@ -1445,10 +1461,10 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 715.28,
-      "starter_points": 611.5,
-      "games_listed": 55,
-      "starts": 39,
+      "points": 741.88,
+      "starter_points": 638.1,
+      "games_listed": 56,
+      "starts": 40,
       "has_points": true
     },
     {

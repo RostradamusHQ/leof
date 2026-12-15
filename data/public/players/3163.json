@@ -1036,6 +1036,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 9,
+      "team_name": "GraveDiggers",
+      "display_name": "BallzDeepnTDs",
+      "points": 26.84,
+      "started": true,
+      "slot": "QB",
+      "matchup_path": "seasons/2026/week-14/roster-5-vs-roster-9.html",
+      "opponent_roster_id": 5,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -1104,10 +1120,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 55,
-  "proven_appearance_count": 64,
-  "proven_points_in_listed_weeks": 1156.62,
-  "proven_points_as_starter": 1050.48,
+  "proven_start_count": 56,
+  "proven_appearance_count": 65,
+  "proven_points_in_listed_weeks": 1183.46,
+  "proven_points_as_starter": 1077.32,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 9,
@@ -1753,11 +1769,11 @@
       "roster_id": 9,
       "team_name": "GraveDiggers",
       "display_name": "BallzDeepnTDs",
-      "points": 234.28,
-      "starter_points": 234.28,
-      "games_listed": 13,
-      "starts": 12,
-      "regular_points": 234.28,
+      "points": 261.12,
+      "starter_points": 261.12,
+      "games_listed": 14,
+      "starts": 13,
+      "regular_points": 261.12,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -1766,8 +1782,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 1156.62,
-  "career_starter_points": 1050.48,
+  "career_points_listed_weeks": 1183.46,
+  "career_starter_points": 1077.32,
   "top_performances": [
     {
       "season": "2024",
@@ -1849,10 +1865,10 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 945.1,
-      "starter_points": 838.96,
-      "games_listed": 55,
-      "starts": 46,
+      "points": 971.94,
+      "starter_points": 865.8,
+      "games_listed": 56,
+      "starts": 47,
       "has_points": true
     },
     {

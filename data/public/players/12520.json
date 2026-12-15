@@ -282,6 +282,22 @@
       "unpaired_reason": "No paired matchup_id this week (typical for a first-round bye). Official players_points are listed; there is no opponent box score.",
       "unverified_ownership": true,
       "kind_label": "Unpaired playoff week (no opponent)"
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 2,
+      "team_name": "Get ARich or Die Trying",
+      "display_name": "Odog689",
+      "points": 5.9,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2026/week-14/roster-2-vs-roster-6.html",
+      "opponent_roster_id": 6,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [],
@@ -304,8 +320,8 @@
     ]
   },
   "proven_start_count": 0,
-  "proven_appearance_count": 17,
-  "proven_points_in_listed_weeks": 7.1,
+  "proven_appearance_count": 18,
+  "proven_points_in_listed_weeks": 13.0,
   "proven_points_as_starter": 0.0,
   "stats_are_partial": true,
   "current_franchise": {
@@ -459,7 +475,12 @@
       "notes": [
         "Offseason continuity between seasons is inferred from consecutive appearances and the absence of a completed drop; Sleeper files do not record an offseason roster snapshot for each week."
       ],
-      "team_names_seen": [],
+      "team_names_seen": [
+        {
+          "season": "2026",
+          "name": "Get ARich or Die Trying"
+        }
+      ],
       "unproven": false
     }
   ],
@@ -480,11 +501,43 @@
       "other_playoff_points": 0.0,
       "has_any_points": true,
       "scoring_note": "2025 scoring: kickoff and punt return yards were worth 0.1 points each. Bench was 20 spots."
+    },
+    {
+      "season": "2026",
+      "roster_id": 2,
+      "team_name": "Get ARich or Die Trying",
+      "display_name": "Odog689",
+      "points": 5.9,
+      "starter_points": 0.0,
+      "games_listed": 1,
+      "starts": 0,
+      "regular_points": 5.9,
+      "winners_bracket_points": 0.0,
+      "consolation_points": 0.0,
+      "unpaired_playoff_points": 0.0,
+      "other_playoff_points": 0.0,
+      "has_any_points": true,
+      "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 7.1,
+  "career_points_listed_weeks": 13.0,
   "career_starter_points": 0.0,
   "top_performances": [
+    {
+      "season": "2026",
+      "week": 14,
+      "points": 5.9,
+      "started": false,
+      "slot": null,
+      "roster_id": 2,
+      "team_name": "Get ARich or Die Trying",
+      "display_name": "Odog689",
+      "matchup_path": "seasons/2026/week-14/roster-2-vs-roster-6.html",
+      "kind": "regular",
+      "kind_label": "Regular season",
+      "is_championship": false,
+      "unpaired": null
+    },
     {
       "season": "2025",
       "week": 12,
@@ -544,30 +597,15 @@
       "kind_label": "Regular season",
       "is_championship": false,
       "unpaired": null
-    },
-    {
-      "season": "2025",
-      "week": 3,
-      "points": 0.0,
-      "started": false,
-      "slot": null,
-      "roster_id": 5,
-      "team_name": "The Good Guys",
-      "display_name": "OwenK15",
-      "matchup_path": "seasons/2025/week-3/roster-4-vs-roster-5.html",
-      "kind": "regular",
-      "kind_label": "Regular season",
-      "is_championship": false,
-      "unpaired": null
     }
   ],
   "splits": [
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 7.1,
+      "points": 13.0,
       "starter_points": 0.0,
-      "games_listed": 14,
+      "games_listed": 15,
       "starts": 0,
       "has_points": true
     },

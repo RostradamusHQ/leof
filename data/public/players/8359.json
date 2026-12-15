@@ -362,6 +362,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 6,
+      "team_name": "Blaze World",
+      "display_name": "KcBlaze7",
+      "points": 2.6,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2026/week-14/roster-2-vs-roster-6.html",
+      "opponent_roster_id": 2,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [],
@@ -384,20 +400,11 @@
     ]
   },
   "proven_start_count": 9,
-  "proven_appearance_count": 22,
-  "proven_points_in_listed_weeks": 126.1,
+  "proven_appearance_count": 23,
+  "proven_points_in_listed_weeks": 128.7,
   "proven_points_as_starter": 48.8,
   "stats_are_partial": true,
-  "current_franchise": {
-    "roster_id": 6,
-    "display_name": "KcBlaze7",
-    "team_name": "Blaze World",
-    "label": "Blaze World",
-    "on_taxi": false,
-    "on_reserve": false,
-    "on_current_starters": false,
-    "snapshot": "2026 Sleeper roster file"
-  },
+  "current_franchise": null,
   "original_draft": null,
   "timeline": [
     {
@@ -740,6 +747,37 @@
         "label": "Blaze World"
       },
       "label": "Added on waivers by Blaze World in 2026 week 7 (2026-10-26 17:50:26 EDT)."
+    },
+    {
+      "kind": "dropped",
+      "txn_type": "free_agent",
+      "role": "drop",
+      "season": "2026",
+      "week": 14,
+      "created_local": "2026-12-14 19:36:58 EST",
+      "roster_id": 6,
+      "from_roster_id": 6,
+      "to_roster_id": null,
+      "transaction_id": "1438363193851281408",
+      "trade_path": null,
+      "draft_path": null,
+      "pick_no": null,
+      "round": null,
+      "waiver_budget": null,
+      "trade": null,
+      "franchise": {
+        "roster_id": 6,
+        "display_name": "KcBlaze7",
+        "team_name": "Blaze World",
+        "label": "Blaze World"
+      },
+      "from_franchise": {
+        "roster_id": 6,
+        "display_name": "KcBlaze7",
+        "team_name": "Blaze World",
+        "label": "Blaze World"
+      },
+      "label": "Dropped by Blaze World in 2026 week 14 (2026-12-14 19:36:58 EST)."
     }
   ],
   "ownership": [
@@ -877,16 +915,14 @@
       "from_week": 7,
       "from_local": "2026-10-26 17:50:26 EDT",
       "to_season": "2026",
-      "to_week": null,
-      "to_local": null,
+      "to_week": 14,
+      "to_local": "2026-12-14 19:36:58 EST",
       "how_acquired": "Waiver claim",
-      "how_departed": "Still on the current (2026) Sleeper roster file",
+      "how_departed": "Dropped (free agent)",
       "acquired_unproven": false,
       "departed_unproven": false,
-      "is_current": true,
-      "notes": [
-        "Offseason continuity between seasons is inferred from consecutive appearances and the absence of a completed drop; Sleeper files do not record an offseason roster snapshot for each week."
-      ],
+      "is_current": null,
+      "notes": [],
       "team_names_seen": [
         {
           "season": "2026",
@@ -970,11 +1006,11 @@
       "roster_id": 6,
       "team_name": "Blaze World",
       "display_name": "KcBlaze7",
-      "points": 32.5,
+      "points": 35.1,
       "starter_points": 0.0,
-      "games_listed": 6,
+      "games_listed": 7,
       "starts": 0,
-      "regular_points": 32.5,
+      "regular_points": 35.1,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -983,7 +1019,7 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 126.1,
+  "career_points_listed_weeks": 128.7,
   "career_starter_points": 48.8,
   "top_performances": [
     {
@@ -1066,9 +1102,9 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 103.7,
+      "points": 106.3,
       "starter_points": 26.4,
-      "games_listed": 17,
+      "games_listed": 18,
       "starts": 5,
       "has_points": true
     },

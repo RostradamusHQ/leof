@@ -488,6 +488,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 8,
+      "team_name": "Forgot About Trey",
+      "display_name": "KalCraig",
+      "points": 25.4,
+      "started": true,
+      "slot": "FLEX",
+      "matchup_path": "seasons/2026/week-14/roster-8-vs-roster-10.html",
+      "opponent_roster_id": 10,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -519,10 +535,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 9,
-  "proven_appearance_count": 30,
-  "proven_points_in_listed_weeks": 288.4,
-  "proven_points_as_starter": 140.85,
+  "proven_start_count": 10,
+  "proven_appearance_count": 31,
+  "proven_points_in_listed_weeks": 313.8,
+  "proven_points_as_starter": 166.25,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 8,
@@ -633,11 +649,11 @@
       "roster_id": 8,
       "team_name": "Forgot About Trey",
       "display_name": "KalCraig",
-      "points": 215.4,
-      "starter_points": 132.75,
-      "games_listed": 13,
-      "starts": 7,
-      "regular_points": 215.4,
+      "points": 240.8,
+      "starter_points": 158.15,
+      "games_listed": 14,
+      "starts": 8,
+      "regular_points": 240.8,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -646,8 +662,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 288.4,
-  "career_starter_points": 140.85,
+  "career_points_listed_weeks": 313.8,
+  "career_starter_points": 166.25,
   "top_performances": [
     {
       "season": "2026",
@@ -674,6 +690,21 @@
       "team_name": "Forgot About Trey",
       "display_name": "KalCraig",
       "matchup_path": "seasons/2026/week-13/roster-2-vs-roster-8.html",
+      "kind": "regular",
+      "kind_label": "Regular season",
+      "is_championship": false,
+      "unpaired": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "points": 25.4,
+      "started": true,
+      "slot": "FLEX",
+      "roster_id": 8,
+      "team_name": "Forgot About Trey",
+      "display_name": "KalCraig",
+      "matchup_path": "seasons/2026/week-14/roster-8-vs-roster-10.html",
       "kind": "regular",
       "kind_label": "Regular season",
       "is_championship": false,
@@ -708,31 +739,16 @@
       "kind_label": "Regular season",
       "is_championship": false,
       "unpaired": null
-    },
-    {
-      "season": "2026",
-      "week": 3,
-      "points": 22.0,
-      "started": false,
-      "slot": null,
-      "roster_id": 8,
-      "team_name": "Forgot About Trey",
-      "display_name": "KalCraig",
-      "matchup_path": "seasons/2026/week-3/roster-8-vs-roster-10.html",
-      "kind": "regular",
-      "kind_label": "Regular season",
-      "is_championship": false,
-      "unpaired": null
     }
   ],
   "splits": [
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 276.3,
-      "starter_points": 140.85,
-      "games_listed": 27,
-      "starts": 9,
+      "points": 301.7,
+      "starter_points": 166.25,
+      "games_listed": 28,
+      "starts": 10,
       "has_points": true
     },
     {

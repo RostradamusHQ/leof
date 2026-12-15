@@ -210,16 +210,7 @@
   "proven_points_in_listed_weeks": 42.0,
   "proven_points_as_starter": 0.0,
   "stats_are_partial": true,
-  "current_franchise": {
-    "roster_id": 3,
-    "display_name": "JofaGarv77",
-    "team_name": "Dike Dynasty",
-    "label": "Dike Dynasty",
-    "on_taxi": false,
-    "on_reserve": false,
-    "on_current_starters": false,
-    "snapshot": "2026 Sleeper roster file"
-  },
+  "current_franchise": null,
   "original_draft": null,
   "timeline": [
     {
@@ -252,6 +243,37 @@
         "label": "Dike Dynasty"
       },
       "label": "Added on waivers by Dike Dynasty in 2026 week 3 (2026-09-27 10:14:26 EDT)."
+    },
+    {
+      "kind": "dropped",
+      "txn_type": "free_agent",
+      "role": "drop",
+      "season": "2026",
+      "week": 14,
+      "created_local": "2026-12-13 10:11:07 EST",
+      "roster_id": 3,
+      "from_roster_id": 3,
+      "to_roster_id": null,
+      "transaction_id": "1437858407083171840",
+      "trade_path": null,
+      "draft_path": null,
+      "pick_no": null,
+      "round": null,
+      "waiver_budget": null,
+      "trade": null,
+      "franchise": {
+        "roster_id": 3,
+        "display_name": "JofaGarv77",
+        "team_name": "Dike Dynasty",
+        "label": "Dike Dynasty"
+      },
+      "from_franchise": {
+        "roster_id": 3,
+        "display_name": "JofaGarv77",
+        "team_name": "Dike Dynasty",
+        "label": "Dike Dynasty"
+      },
+      "label": "Dropped by Dike Dynasty in 2026 week 14 (2026-12-13 10:11:07 EST)."
     }
   ],
   "ownership": [
@@ -264,16 +286,14 @@
       "from_week": 3,
       "from_local": "2026-09-27 10:14:26 EDT",
       "to_season": "2026",
-      "to_week": null,
-      "to_local": null,
+      "to_week": 14,
+      "to_local": "2026-12-13 10:11:07 EST",
       "how_acquired": "Waiver claim",
-      "how_departed": "Still on the current (2026) Sleeper roster file",
+      "how_departed": "Dropped (free agent)",
       "acquired_unproven": false,
       "departed_unproven": false,
-      "is_current": true,
-      "notes": [
-        "Offseason continuity between seasons is inferred from consecutive appearances and the absence of a completed drop; Sleeper files do not record an offseason roster snapshot for each week."
-      ],
+      "is_current": null,
+      "notes": [],
       "team_names_seen": [
         {
           "season": "2026",

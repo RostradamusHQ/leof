@@ -71,13 +71,13 @@
     ],
     "keepers": null,
     "settings": {
-      "fpts": 1926,
-      "fpts_against": 2164,
-      "fpts_against_decimal": 25,
-      "fpts_decimal": 70,
-      "losses": 9,
-      "ppts": 2332,
-      "ppts_decimal": 45,
+      "fpts": 2081,
+      "fpts_against": 2326,
+      "fpts_against_decimal": 63,
+      "fpts_decimal": 96,
+      "losses": 10,
+      "ppts": 2499,
+      "ppts_decimal": 21,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 39,
@@ -85,8 +85,8 @@
       "wins": 4
     },
     "metadata": {
-      "record": "LWLWWWLLLLLLL",
-      "streak": "7L"
+      "record": "LWLWWWLLLLLLLL",
+      "streak": "8L"
     }
   },
   {
@@ -96,6 +96,7 @@
     "players": [
       "8155",
       "13350",
+      "11588",
       "7594",
       "12506",
       "12520",
@@ -125,7 +126,6 @@
       "4881",
       "6797",
       "11589",
-      "7812",
       "6214",
       "9488",
       "12517",
@@ -135,18 +135,18 @@
       "12507"
     ],
     "starters": [
-      "9229",
-      "7543",
+      "6797",
+      "12490",
       "7594",
-      "11632",
+      "8112",
       "9488",
       "12506",
-      "8112",
+      "7543",
       "8146",
-      "6797",
+      "9229",
       "6214",
       "6125",
-      "0",
+      "6141",
       "12530"
     ],
     "reserve": [
@@ -161,22 +161,22 @@
     ],
     "keepers": null,
     "settings": {
-      "fpts": 2050,
-      "fpts_against": 1725,
-      "fpts_against_decimal": 81,
-      "fpts_decimal": 51,
+      "fpts": 2299,
+      "fpts_against": 1850,
+      "fpts_against_decimal": 77,
+      "fpts_decimal": 19,
       "losses": 3,
-      "ppts": 2326,
-      "ppts_decimal": 21,
+      "ppts": 2579,
+      "ppts_decimal": 89,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 81,
       "waiver_position": 12,
-      "wins": 10
+      "wins": 11
     },
     "metadata": {
-      "record": "WWWLWWWWLWWWL",
-      "streak": "1L"
+      "record": "WWWLWWWWLWWWLW",
+      "streak": "1W"
     }
   },
   {
@@ -187,27 +187,27 @@
       "13324",
       "8311",
       "10880",
+      "1466",
       "9502",
       "4972",
-      "3155",
       "5816",
       "12494",
       "11562",
       "11729",
       "12502",
       "5892",
-      "13337",
       "13533",
       "9508",
       "6807",
       "7547",
+      "1479",
       "11628",
       "9221",
       "4177",
       "13427",
       "5967",
+      "4866",
       "12540",
-      "13417",
       "11682",
       "13401",
       "13311",
@@ -227,14 +227,14 @@
     ],
     "starters": [
       "6804",
-      "9221",
+      "11729",
       "5967",
       "7547",
-      "8134",
-      "5844",
       "4177",
+      "5844",
+      "8134",
       "6801",
-      "11562",
+      "4866",
       "8659",
       "5816",
       "8311",
@@ -243,7 +243,7 @@
     "reserve": [
       "10880",
       "12455",
-      "13417"
+      "5892"
     ],
     "taxi": [
       "13268",
@@ -253,22 +253,22 @@
     ],
     "keepers": null,
     "settings": {
-      "fpts": 2079,
-      "fpts_against": 2033,
-      "fpts_against_decimal": 41,
-      "fpts_decimal": 34,
+      "fpts": 2241,
+      "fpts_against": 2188,
+      "fpts_against_decimal": 67,
+      "fpts_decimal": 72,
       "losses": 6,
-      "ppts": 2372,
-      "ppts_decimal": 51,
+      "ppts": 2604,
+      "ppts_decimal": 92,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 50,
       "waiver_position": 3,
-      "wins": 7
+      "wins": 8
     },
     "metadata": {
-      "record": "LLWLWLWWWLWWL",
-      "streak": "1L"
+      "record": "LLWLWLWWWLWWLW",
+      "streak": "1W"
     }
   },
   {
@@ -319,17 +319,17 @@
     ],
     "starters": [
       "4046",
-      "2359",
+      "8132",
       "5850",
-      "9487",
+      "9501",
       "13279",
       "7002",
       "11646",
-      "9501",
+      "8135",
       "4892",
       "7016",
-      "4070",
-      "8329",
+      "6118",
+      "12617",
       "11739"
     ],
     "reserve": [
@@ -345,22 +345,22 @@
     ],
     "keepers": null,
     "settings": {
-      "fpts": 1907,
-      "fpts_against": 1881,
-      "fpts_against_decimal": 74,
-      "fpts_decimal": 42,
+      "fpts": 2051,
+      "fpts_against": 2020,
+      "fpts_against_decimal": 28,
+      "fpts_decimal": 58,
       "losses": 7,
-      "ppts": 2347,
-      "ppts_decimal": 16,
+      "ppts": 2520,
+      "ppts_decimal": 22,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 90,
-      "waiver_position": 10,
-      "wins": 6
+      "waiver_position": 9,
+      "wins": 7
     },
     "metadata": {
-      "record": "LLLLLWLWLWWWW",
-      "streak": "4W"
+      "record": "LLLLLWLWLWWWWW",
+      "streak": "5W"
     }
   },
   {
@@ -372,7 +372,6 @@
       "13289",
       "3257",
       "11435",
-      "11470",
       "8172",
       "8330",
       "12467",
@@ -390,6 +389,7 @@
       "10229",
       "11655",
       "8917",
+      "10888",
       "12470",
       "8676",
       "11565",
@@ -411,21 +411,21 @@
     ],
     "starters": [
       "11565",
-      "12512",
+      "4034",
       "7611",
       "12718",
       "10229",
       "3271",
       "12535",
-      "4034",
+      "9511",
       "8408",
       "10927",
-      "7627",
-      "11470",
+      "10888",
+      "7841",
       "8330"
     ],
     "reserve": [
-      "11655",
+      "12512",
       "8142",
       "8161"
     ],
@@ -437,22 +437,22 @@
     ],
     "keepers": null,
     "settings": {
-      "fpts": 1961,
-      "fpts_against": 1990,
-      "fpts_against_decimal": 1,
-      "fpts_decimal": 35,
-      "losses": 7,
-      "ppts": 2315,
-      "ppts_decimal": 14,
+      "fpts": 2062,
+      "fpts_against": 2161,
+      "fpts_against_decimal": 75,
+      "fpts_decimal": 49,
+      "losses": 8,
+      "ppts": 2459,
+      "ppts_decimal": 76,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 34,
-      "waiver_position": 7,
+      "waiver_position": 11,
       "wins": 6
     },
     "metadata": {
-      "record": "WWWWLLLLLWLWL",
-      "streak": "1L"
+      "record": "WWWWLLLLLWLWLL",
+      "streak": "2L"
     }
   },
   {
@@ -467,7 +467,6 @@
       "11604",
       "11256",
       "4017",
-      "10231",
       "9482",
       "13293",
       "9500",
@@ -489,7 +488,6 @@
       "11577",
       "11576",
       "11597",
-      "8359",
       "12519",
       "11620",
       "12529",
@@ -515,21 +513,18 @@
     ],
     "reserve": [
       "11564",
-      "4017",
-      "9225"
+      "4017"
     ],
-    "taxi": [
-      "13413"
-    ],
+    "taxi": null,
     "keepers": null,
     "settings": {
-      "fpts": 2138,
-      "fpts_against": 1995,
-      "fpts_against_decimal": 68,
-      "fpts_decimal": 80,
-      "losses": 3,
-      "ppts": 2448,
-      "ppts_decimal": 16,
+      "fpts": 2263,
+      "fpts_against": 2244,
+      "fpts_against_decimal": 36,
+      "fpts_decimal": 76,
+      "losses": 4,
+      "ppts": 2591,
+      "ppts_decimal": 72,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 88,
@@ -537,8 +532,8 @@
       "wins": 10
     },
     "metadata": {
-      "record": "LWLWWWWWWLWWW",
-      "streak": "3W"
+      "record": "LWLWWWWWWLWWWL",
+      "streak": "1L"
     }
   },
   {
@@ -588,15 +583,15 @@
       "12571"
     ],
     "starters": [
-      "1166",
+      "9758",
       "9753",
       "8151",
       "12492",
-      "2216",
+      "13296",
       "8131",
       "12527",
       "4983",
-      "9758",
+      "1166",
       "13388",
       "12571",
       "11727",
@@ -615,22 +610,22 @@
     ],
     "keepers": null,
     "settings": {
-      "fpts": 1905,
-      "fpts_against": 1942,
-      "fpts_against_decimal": 52,
+      "fpts": 2051,
+      "fpts_against": 2097,
+      "fpts_against_decimal": 94,
       "fpts_decimal": 16,
-      "losses": 5,
-      "ppts": 2276,
-      "ppts_decimal": 61,
+      "losses": 6,
+      "ppts": 2455,
+      "ppts_decimal": 77,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 100,
-      "waiver_position": 11,
+      "waiver_position": 10,
       "wins": 8
     },
     "metadata": {
-      "record": "WWLWLWLLWWWLW",
-      "streak": "1W"
+      "record": "WWLWLWLLWWWLWL",
+      "streak": "1L"
     }
   },
   {
@@ -680,15 +675,15 @@
       "829"
     ],
     "starters": [
-      "1373",
+      "7523",
       "9509",
       "13345",
-      "8144",
-      "7569",
-      "9480",
       "11635",
+      "7569",
+      "8130",
+      "8144",
       "12501",
-      "7523",
+      "1373",
       "5041",
       "8385",
       "13379",
@@ -707,22 +702,22 @@
     ],
     "keepers": null,
     "settings": {
-      "fpts": 2234,
-      "fpts_against": 1818,
-      "fpts_against_decimal": 12,
-      "fpts_decimal": 95,
-      "losses": 4,
-      "ppts": 2678,
-      "ppts_decimal": 16,
+      "fpts": 2399,
+      "fpts_against": 1984,
+      "fpts_against_decimal": 29,
+      "fpts_decimal": 19,
+      "losses": 5,
+      "ppts": 2867,
+      "ppts_decimal": 30,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 85,
-      "waiver_position": 9,
+      "waiver_position": 8,
       "wins": 9
     },
     "metadata": {
-      "record": "WLWWLLWWWWWLW",
-      "streak": "1W"
+      "record": "WLWWLLWWWWWLWL",
+      "streak": "1L"
     }
   },
   {
@@ -769,18 +764,18 @@
     ],
     "starters": [
       "3163",
-      "6790",
-      "12534",
-      "2449",
-      "8148",
-      "2505",
-      "4199",
       "12533",
+      "12534",
       "9997",
+      "8148",
+      "8111",
+      "4199",
+      "10219",
+      "2449",
       "7672",
       "10892",
       "5332",
-      "6788"
+      "5017"
     ],
     "reserve": [
       "4971",
@@ -790,22 +785,22 @@
     "taxi": null,
     "keepers": null,
     "settings": {
-      "fpts": 1736,
-      "fpts_against": 1926,
-      "fpts_against_decimal": 88,
-      "fpts_decimal": 94,
+      "fpts": 1908,
+      "fpts_against": 2028,
+      "fpts_against_decimal": 2,
+      "fpts_decimal": 68,
       "losses": 9,
-      "ppts": 2135,
-      "ppts_decimal": 30,
+      "ppts": 2339,
+      "ppts_decimal": 4,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 90,
       "waiver_position": 4,
-      "wins": 4
+      "wins": 5
     },
     "metadata": {
-      "record": "WLLWWLLLLLLWL",
-      "streak": "1L"
+      "record": "WLLWWLLLLLLWLW",
+      "streak": "1W"
     }
   },
   {
@@ -856,19 +851,20 @@
       "8183",
       "9224",
       "12495",
-      "10213",
+      "8137",
       "13298",
       "12518",
       "3214",
       "12499",
       "12522",
-      "2617",
+      "6217",
       "8343",
-      "5912",
+      "2617",
       "10891"
     ],
     "reserve": [
       "10232",
+      "13277",
       "9486"
     ],
     "taxi": [
@@ -877,22 +873,22 @@
     ],
     "keepers": null,
     "settings": {
-      "fpts": 1840,
-      "fpts_against": 2123,
-      "fpts_against_decimal": 2,
-      "fpts_decimal": 53,
+      "fpts": 2006,
+      "fpts_against": 2287,
+      "fpts_against_decimal": 26,
+      "fpts_decimal": 70,
       "losses": 10,
-      "ppts": 2123,
-      "ppts_decimal": 58,
+      "ppts": 2297,
+      "ppts_decimal": 25,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 46,
-      "waiver_position": 8,
-      "wins": 3
+      "waiver_position": 7,
+      "wins": 4
     },
     "metadata": {
-      "record": "LLLLLLWLWLLLW",
-      "streak": "1W"
+      "record": "LLLLLLWLWLLLWW",
+      "streak": "2W"
     }
   },
   {
@@ -941,15 +937,15 @@
       "8698"
     ],
     "starters": [
-      "421",
-      "8228",
+      "11560",
+      "12481",
       "11586",
       "6794",
       "8167",
       "4217",
       "5947",
-      "13281",
-      "11560",
+      "8228",
+      "421",
       "11678",
       "10917",
       "7648",
@@ -967,22 +963,22 @@
     ],
     "keepers": null,
     "settings": {
-      "fpts": 2031,
-      "fpts_against": 1925,
+      "fpts": 2186,
+      "fpts_against": 2071,
       "fpts_against_decimal": 88,
-      "fpts_decimal": 39,
+      "fpts_decimal": 81,
       "losses": 5,
-      "ppts": 2312,
-      "ppts_decimal": 90,
+      "ppts": 2497,
+      "ppts_decimal": 68,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 14,
       "waiver_position": 2,
-      "wins": 8
+      "wins": 9
     },
     "metadata": {
-      "record": "WLWLWWWLWWLLW",
-      "streak": "1W"
+      "record": "WLWLWWWLWWLLWW",
+      "streak": "2W"
     }
   },
   {
@@ -995,7 +991,6 @@
       "11575",
       "13338",
       "12510",
-      "1466",
       "11783",
       "13319",
       "8800",
@@ -1006,13 +1001,13 @@
       "5580",
       "5927",
       "10914",
+      "13337",
       "6901",
       "13419",
       "10236",
       "4413",
-      "1479",
       "4066",
-      "4866",
+      "13417",
       "4981",
       "12504",
       "13272",
@@ -1032,13 +1027,13 @@
     ],
     "starters": [
       "4984",
-      "4866",
+      "11579",
       "8138",
-      "13346",
-      "1479",
-      "1466",
+      "4981",
       "5846",
       "10236",
+      "4066",
+      "13337",
       "4943",
       "5580",
       "6183",
@@ -1057,13 +1052,13 @@
     ],
     "keepers": null,
     "settings": {
-      "fpts": 1751,
-      "fpts_against": 2037,
-      "fpts_against_decimal": 57,
-      "fpts_decimal": 80,
-      "losses": 10,
-      "ppts": 2114,
-      "ppts_decimal": 21,
+      "fpts": 1890,
+      "fpts_against": 2181,
+      "fpts_against_decimal": 73,
+      "fpts_decimal": 34,
+      "losses": 11,
+      "ppts": 2271,
+      "ppts_decimal": 57,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 50,
@@ -1071,8 +1066,8 @@
       "wins": 3
     },
     "metadata": {
-      "record": "LWWLLLLWLLLLL",
-      "streak": "5L"
+      "record": "LWWLLLLWLLLLLL",
+      "streak": "6L"
     }
   }
 ]

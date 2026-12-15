@@ -1038,6 +1038,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 10,
+      "team_name": "Amused2death",
+      "display_name": "Amused2death",
+      "points": 0.0,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2026/week-14/roster-8-vs-roster-10.html",
+      "opponent_roster_id": 8,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -1089,7 +1105,7 @@
     ]
   },
   "proven_start_count": 55,
-  "proven_appearance_count": 64,
+  "proven_appearance_count": 65,
   "proven_points_in_listed_weeks": 870.0,
   "proven_points_as_starter": 833.4,
   "stats_are_partial": true,
@@ -1100,7 +1116,7 @@
     "label": "Amused2death",
     "on_taxi": false,
     "on_reserve": false,
-    "on_current_starters": false,
+    "on_current_starters": true,
     "snapshot": "2026 Sleeper roster file"
   },
   "original_draft": {
@@ -1492,7 +1508,7 @@
       "display_name": "Amused2death",
       "points": 190.6,
       "starter_points": 190.6,
-      "games_listed": 13,
+      "games_listed": 14,
       "starts": 12,
       "regular_points": 190.6,
       "winners_bracket_points": 0.0,
@@ -1588,7 +1604,7 @@
       "label": "Regular season",
       "points": 749.1,
       "starter_points": 721.5,
-      "games_listed": 55,
+      "games_listed": 56,
       "starts": 49,
       "has_points": true
     },

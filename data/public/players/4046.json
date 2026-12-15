@@ -1038,6 +1038,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 4,
+      "team_name": "Natrix Reloaded",
+      "display_name": "Natrixxx",
+      "points": 15.92,
+      "started": true,
+      "slot": "QB",
+      "matchup_path": "seasons/2026/week-14/roster-4-vs-roster-12.html",
+      "opponent_roster_id": 12,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -1069,10 +1085,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 58,
-  "proven_appearance_count": 64,
-  "proven_points_in_listed_weeks": 1144.64,
-  "proven_points_as_starter": 1144.64,
+  "proven_start_count": 59,
+  "proven_appearance_count": 65,
+  "proven_points_in_listed_weeks": 1160.56,
+  "proven_points_as_starter": 1160.56,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 4,
@@ -1225,11 +1241,11 @@
       "roster_id": 4,
       "team_name": "Natrix Reloaded",
       "display_name": "Natrixxx",
-      "points": 237.72,
-      "starter_points": 237.72,
-      "games_listed": 13,
-      "starts": 12,
-      "regular_points": 237.72,
+      "points": 253.64,
+      "starter_points": 253.64,
+      "games_listed": 14,
+      "starts": 13,
+      "regular_points": 253.64,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -1238,8 +1254,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 1144.64,
-  "career_starter_points": 1144.64,
+  "career_points_listed_weeks": 1160.56,
+  "career_starter_points": 1160.56,
   "top_performances": [
     {
       "season": "2026",
@@ -1321,10 +1337,10 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 1012.72,
-      "starter_points": 1012.72,
-      "games_listed": 55,
-      "starts": 51,
+      "points": 1028.64,
+      "starter_points": 1028.64,
+      "games_listed": 56,
+      "starts": 52,
       "has_points": true
     },
     {

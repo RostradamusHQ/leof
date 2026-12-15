@@ -666,6 +666,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 11,
+      "team_name": "In it tua win it",
+      "display_name": "jasonsmith6",
+      "points": 5.9,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2026/week-14/roster-7-vs-roster-11.html",
+      "opponent_roster_id": 7,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -698,8 +714,8 @@
     ]
   },
   "proven_start_count": 10,
-  "proven_appearance_count": 41,
-  "proven_points_in_listed_weeks": 287.7,
+  "proven_appearance_count": 42,
+  "proven_points_in_listed_weeks": 293.6,
   "proven_points_as_starter": 79.8,
   "stats_are_partial": true,
   "current_franchise": {
@@ -1171,11 +1187,11 @@
       "roster_id": 11,
       "team_name": "In it tua win it",
       "display_name": "jasonsmith6",
-      "points": 99.1,
+      "points": 105.0,
       "starter_points": 46.4,
-      "games_listed": 13,
+      "games_listed": 14,
       "starts": 4,
-      "regular_points": 99.1,
+      "regular_points": 105.0,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -1184,7 +1200,7 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 287.7,
+  "career_points_listed_weeks": 293.6,
   "career_starter_points": 79.8,
   "top_performances": [
     {
@@ -1267,9 +1283,9 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 237.7,
+      "points": 243.6,
       "starter_points": 58.5,
-      "games_listed": 35,
+      "games_listed": 36,
       "starts": 7,
       "has_points": true
     },

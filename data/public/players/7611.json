@@ -1036,6 +1036,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 5,
+      "team_name": "The Good Guys",
+      "display_name": "OwenK15",
+      "points": 7.5,
+      "started": true,
+      "slot": "RB",
+      "matchup_path": "seasons/2026/week-14/roster-5-vs-roster-9.html",
+      "opponent_roster_id": 9,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -1086,10 +1102,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 40,
-  "proven_appearance_count": 64,
-  "proven_points_in_listed_weeks": 645.9,
-  "proven_points_as_starter": 504.1,
+  "proven_start_count": 41,
+  "proven_appearance_count": 65,
+  "proven_points_in_listed_weeks": 653.4,
+  "proven_points_as_starter": 511.6,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 5,
@@ -1509,11 +1525,11 @@
       "roster_id": 5,
       "team_name": "The Good Guys",
       "display_name": "OwenK15",
-      "points": 149.9,
-      "starter_points": 130.9,
-      "games_listed": 10,
-      "starts": 7,
-      "regular_points": 149.9,
+      "points": 157.4,
+      "starter_points": 138.4,
+      "games_listed": 11,
+      "starts": 8,
+      "regular_points": 157.4,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -1522,8 +1538,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 645.9,
-  "career_starter_points": 504.1,
+  "career_points_listed_weeks": 653.4,
+  "career_starter_points": 511.6,
   "top_performances": [
     {
       "season": "2026",
@@ -1605,10 +1621,10 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 568.3,
-      "starter_points": 482.2,
-      "games_listed": 55,
-      "starts": 37,
+      "points": 575.8,
+      "starter_points": 489.7,
+      "games_listed": 56,
+      "starts": 38,
       "has_points": true
     },
     {

@@ -488,6 +488,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 2,
+      "team_name": "Get ARich or Die Trying",
+      "display_name": "Odog689",
+      "points": 0.0,
+      "started": false,
+      "slot": null,
+      "matchup_path": "seasons/2026/week-14/roster-2-vs-roster-6.html",
+      "opponent_roster_id": 6,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -530,7 +546,7 @@
     ]
   },
   "proven_start_count": 7,
-  "proven_appearance_count": 30,
+  "proven_appearance_count": 31,
   "proven_points_in_listed_weeks": 236.7,
   "proven_points_as_starter": 39.4,
   "stats_are_partial": true,
@@ -750,7 +766,7 @@
       "display_name": "Odog689",
       "points": 94.7,
       "starter_points": 22.1,
-      "games_listed": 13,
+      "games_listed": 14,
       "starts": 5,
       "regular_points": 94.7,
       "winners_bracket_points": 0.0,
@@ -846,7 +862,7 @@
       "label": "Regular season",
       "points": 199.2,
       "starter_points": 39.4,
-      "games_listed": 27,
+      "games_listed": 28,
       "starts": 7,
       "has_points": true
     },

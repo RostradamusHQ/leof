@@ -328,6 +328,22 @@
       "unverified_ownership": true,
       "kind_label": "Regular season",
       "is_championship": false
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "roster_id": 11,
+      "team_name": "In it tua win it",
+      "display_name": "jasonsmith6",
+      "points": 7.0,
+      "started": true,
+      "slot": "IDP_FLEX",
+      "matchup_path": "seasons/2026/week-14/roster-7-vs-roster-11.html",
+      "opponent_roster_id": 7,
+      "kind": "regular",
+      "unverified_ownership": true,
+      "kind_label": "Regular season",
+      "is_championship": false
     }
   ],
   "drafts": [
@@ -359,10 +375,10 @@
       "Where a figure cannot be proven, it is omitted rather than estimated."
     ]
   },
-  "proven_start_count": 18,
-  "proven_appearance_count": 20,
-  "proven_points_in_listed_weeks": 97.65,
-  "proven_points_as_starter": 97.65,
+  "proven_start_count": 19,
+  "proven_appearance_count": 21,
+  "proven_points_in_listed_weeks": 104.65,
+  "proven_points_as_starter": 104.65,
   "stats_are_partial": true,
   "current_franchise": {
     "roster_id": 11,
@@ -638,11 +654,11 @@
       "roster_id": 11,
       "team_name": "In it tua win it",
       "display_name": "jasonsmith6",
-      "points": 67.15,
-      "starter_points": 67.15,
-      "games_listed": 13,
-      "starts": 12,
-      "regular_points": 67.15,
+      "points": 74.15,
+      "starter_points": 74.15,
+      "games_listed": 14,
+      "starts": 13,
+      "regular_points": 74.15,
       "winners_bracket_points": 0.0,
       "consolation_points": 0.0,
       "unpaired_playoff_points": 0.0,
@@ -651,8 +667,8 @@
       "scoring_note": "2026 scoring: kickoff return yards 0.04 and punt return yards 0.05. Bench was 20 spots."
     }
   ],
-  "career_points_listed_weeks": 97.65,
-  "career_starter_points": 97.65,
+  "career_points_listed_weeks": 104.65,
+  "career_starter_points": 104.65,
   "top_performances": [
     {
       "season": "2025",
@@ -734,10 +750,10 @@
     {
       "kind": "regular",
       "label": "Regular season",
-      "points": 97.65,
-      "starter_points": 97.65,
-      "games_listed": 20,
-      "starts": 18,
+      "points": 104.65,
+      "starter_points": 104.65,
+      "games_listed": 21,
+      "starts": 19,
       "has_points": true
     }
   ],
