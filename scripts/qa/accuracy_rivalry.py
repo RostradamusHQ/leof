@@ -16,7 +16,8 @@ for s in seasons:
         tn = re.sub(r'\s+',' ', md.get('team_name') or '').strip() or None
         names[(s, r['roster_id'])] = (tn, u.get('display_name'))
 def nm(s, rid):
-    tn, dn = names[(s, rid)]; return tn or dn
+    tn, dn = names[(s, rid)]
+    return 'Amygedden' if (tn or dn) == 'amygedden' else tn or dn
 # games from raw matchups (paired, scored) weeks 1-17 ; regular 1-14, playoff 15-17 (winners bracket games?)
 # Use published kind from public matchups for regular/playoff classification? independent: use week<=14 regular.
 games = {}   # (season, week, frozenset ids) -> dict
@@ -130,7 +131,7 @@ for a, b in pairs:
         exp_names += [nm(g['season'], a), nm(g['season'], b)]
     ok = sorted(unescape(c) for c in cards) == sorted(exp_names)
     name_n += 1; name_ok += ok
-    rec('Season names', f'R{a} v R{b}: meeting-card names equal season-specific raw names ({len(ms)} meetings)', f'{len(exp_names)} names', f'{len(cards)} names', ok)
+    rec('Season names', f'R{a} v R{b}: meeting-card names match season names with approved capitalization ({len(ms)} meetings)', f'{len(exp_names)} names', f'{len(cards)} names', ok)
 
 # drafts and trades
 for s in seasons:

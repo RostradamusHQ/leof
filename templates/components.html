@@ -210,6 +210,3 @@
   </div>
 </article>
 {%- endmacro %}
-
-{# Name as used in a given season. `fallback` true = that season had no team name, manager display name shown. #}
-{% macro sname(name, fallback=false) -%}{{ name }}{% if fallback %}<span class="name-fallback" title="No team name was set in Sleeper that season; the manager's display name is shown"> (display name)</span>{% endif %}{%- endmacro %}

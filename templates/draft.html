@@ -1,5 +1,5 @@
 {% extends "page.html" %}
-{% from "components.html" import player_link, chip, crumbs, prev_next, sname %}
+{% from "components.html" import player_link, chip, crumbs, prev_next %}
 {% block body_class %}tier-analytical{% endblock %}
 {% block crumbs %}{{ crumbs([('Home', base ~ 'index.html'), ('Drafts', base ~ 'drafts/index.html'), (draft.season ~ ' draft', None)]) }}{% endblock %}
 {% block page %}
@@ -24,7 +24,7 @@
     <tr data-round="{{ p.round }}" data-franchise="{{ p.roster_id }}" data-pos="{{ p.position or '' }}">
       <td class="num">{{ p.pick_no }}</td>
       <td class="num">{{ p.round }}</td>
-      <td><a href="{{ base }}franchises/{{ p.roster_id }}.html">{{ sname(p.team_name or p.display_name, not p.team_name) }}</a></td>
+      <td><a href="{{ base }}franchises/{{ p.roster_id }}.html">{{ p.team_name or p.display_name }}</a></td>
       <td>{{ player_link(p.player_id, p.player_name, base, position=p.position) }}</td>
       <td>{{ p.position or '—' }}</td>
       <td>{{ p.nfl_team or '—' }}</td>
