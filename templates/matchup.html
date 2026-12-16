@@ -19,9 +19,9 @@
     <div class="club">
       {{ logo(franchises[game.roster_a], 96, base) }}
       <div>
-        <p class="kicker">Franchise {{ game.roster_a }}</p>
+        <p class="kicker">{{ manager_name(game.display_a) }}</p>
         <p class="name" style="font-family:var(--display);text-transform:uppercase;margin:0"><a href="{{ base }}franchises/{{ game.roster_a }}.html">{{ game.team_a }}</a></p>
-        <p class="owner">{{ game.display_a }}</p>
+        {% if game.display_a != game.team_a %}<p class="owner">{{ game.display_a }}</p>{% endif %}
       </div>
     </div>
     <div class="scoreline">
@@ -38,9 +38,9 @@
     <div class="club">
       {{ logo(franchises[game.roster_b], 96, base) }}
       <div>
-        <p class="kicker">Franchise {{ game.roster_b }}</p>
+        <p class="kicker">{{ manager_name(game.display_b) }}</p>
         <p class="name" style="font-family:var(--display);text-transform:uppercase;margin:0"><a href="{{ base }}franchises/{{ game.roster_b }}.html">{{ game.team_b }}</a></p>
-        <p class="owner">{{ game.display_b }}</p>
+        {% if game.display_b != game.team_b %}<p class="owner">{{ game.display_b }}</p>{% endif %}
       </div>
     </div>
   </div>
@@ -56,7 +56,7 @@
 
   <section class="section">
     <h2>Starting lineups</h2>
-    <p><span class="label-official">Official Sleeper result</span> Starters by official slot, with official starters_points.</p>
+    <p><span class="label-official">Official Sleeper result</span> Starting players and points by lineup slot.</p>
     <div class="lineup-pair">
       {% for side, lineup, bench, high, split, opt, mismatch, ssum in [
         ('a', game.lineup_a, game.bench_a, game.highest_a, game.split_a, game.optimal_a, game.starters_sum_mismatch_a, game.starters_sum_a),
@@ -78,7 +78,7 @@
           {% endfor %}
           </tbody>
         </table>
-        {% if mismatch %}<p class="caveat">Warning: sum of starters_points ({{ '%.2f'|format(ssum) }}) does not equal the official matchup total.</p>{% endif %}
+        {% if mismatch %}<p class="caveat">Sum of starter scores ({{ '%.2f'|format(ssum) }}) does not equal the official matchup total.</p>{% endif %}
         {% else %}
         <p class="caveat">Starting lineup data is not available for this side.</p>
         {% endif %}
@@ -95,13 +95,13 @@
 
         {% if high %}
         <p class="kicker" style="margin-top:1rem">Highest-scoring player</p>
-        <p><span class="label-official">Official Sleeper result</span> From this week’s players_points, including bench.</p>
+        <p><span class="label-official">Official Sleeper result</span> Includes bench players.</p>
         <ul>{% for p in high %}<li>{% if p.path %}<a href="{{ base }}{{ p.path }}">{{ p.player_name }}</a>{% else %}{{ p.player_name }}{% endif %} {{ '%.2f'|format(p.points) }}{% if p.position %} ({{ p.position }}){% endif %}</li>{% endfor %}</ul>
         {% endif %}
 
         {% if bench %}
         <p class="kicker" style="margin-top:1rem">Bench</p>
-        <p><span class="label-official">Official Sleeper result</span> Players listed on the matchup roster minus starters, with official players_points.</p>
+        <p><span class="label-official">Official Sleeper result</span> Scores for players outside the starting lineup.</p>
         <table class="data">
           <thead><tr><th>Player</th><th>Pos</th><th class="num">Pts</th></tr></thead>
           <tbody>
@@ -169,7 +169,7 @@
   {% if game.nav and game.nav.franchise %}
   <p class="caveat">
     {% for rid, n in game.nav.franchise.items() %}
-      Franchise {{ rid }}:
+      <strong>{{ team_label(game.season, rid) }}</strong>
       {% if n.prev %}<a href="{{ base }}{{ n.prev.path }}">previous week {{ n.prev.week }}</a>{% else %}no prior game this season{% endif %}
       ·
       {% if n.next %}<a href="{{ base }}{{ n.next.path }}">next week {{ n.next.week }}</a>{% else %}no later game this season{% endif %}
@@ -177,6 +177,6 @@
     {% endfor %}
   </p>
   {% endif %}
-  <p class="caveat">Official figures are copied from Sleeper matchup points, starters, starters_points and players_points. Calculated sections are labeled and are omitted when a required input is missing. Names as of this season come from that season’s Sleeper standings. Franchise logos are current archive marks.</p>
+  <p class="caveat">Sleeper supplies the official matchup totals, lineups and player scores. Calculated sections are labeled and are omitted when a required input is missing. Team names reflect the season shown. Franchise logos are current archive marks.</p>
 </div>
 {% endblock %}

@@ -11,7 +11,7 @@
     <p class="kicker">{{ player.position or 'Player' }}{% if player.nfl_team %} · NFL catalog team {{ player.nfl_team }}{% endif %}</p>
     <h1 class="page-title">{{ player.full_name }}</h1>
     <div class="hero-meta">
-      <span>Sleeper ID <strong>{{ player.player_id }}</strong></span>
+
       {% if player.current_franchise %}
       <span>Current franchise (2026 roster)
         <strong>{{ logo(franchises[player.current_franchise.roster_id], 28, base) }}
@@ -68,11 +68,11 @@
             <li>
               {% if a.kind == 'player' %}
                 {% if a.path %}<a href="{{ base }}{{ a.path }}">{{ a.player_name or a.player_id }}</a>{% else %}{{ a.player_name }}{% endif %}
-                to <a href="{{ base }}franchises/{{ a.to_roster_id }}.html">franchise {{ a.to_roster_id }}</a>
+                to <a href="{{ base }}franchises/{{ a.to_roster_id }}.html">{{ team_label(ev.season, a.to_roster_id) }}</a>
               {% elif a.kind == 'draft_pick' %}
                 {{ a.season }} round {{ a.round }} pick
-                {% if a.original_roster_id %}(originally franchise {{ a.original_roster_id }}){% endif %}
-                to <a href="{{ base }}franchises/{{ a.to_roster_id }}.html">franchise {{ a.to_roster_id }}</a>
+                {% if a.original_roster_id %}(originally {{ team_label(ev.season, a.original_roster_id) }}){% endif %}
+                to <a href="{{ base }}franchises/{{ a.to_roster_id }}.html">{{ team_label(ev.season, a.to_roster_id) }}</a>
               {% elif a.kind == 'faab' %}
                 FAAB{% if a.amount is not none %} {{ a.amount }}{% endif %}
               {% else %}{{ a }}{% endif %}

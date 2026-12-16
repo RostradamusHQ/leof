@@ -18,7 +18,7 @@
 <h2>Former managers</h2>
 {% for fr in directory %}
 {% for h in fr.history if h.manager == 'Amy' and h.season|string == '2025' %}
-<p><a href="{{ base }}franchises/{{ fr.roster_id }}.html#name-history">Amy · {{ h.display_name }}</a> managed franchise {{ fr.roster_id }} from 2023 through 2025. Nate took over in 2026 as Natrix Reloaded.</p>
+<p><a href="{{ base }}franchises/{{ fr.roster_id }}.html#name-history">Amy · {{ h.display_name }}</a> managed this team from 2023 through 2025. Nate took over in 2026 as Natrix Reloaded.</p>
 {% endfor %}
 {% endfor %}
 <p>Franchise records follow the same roster across seasons. Each season keeps its own team name and manager.</p>

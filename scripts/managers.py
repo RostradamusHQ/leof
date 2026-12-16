@@ -31,3 +31,19 @@ def attach_managers(franchises):
             h['manager'] = accounts.get(h.get('owner_id'))
     return sorted(franchises.values(), key=lambda fr: (
         fr['manager'] or fr['display_name'], fr.get('team_name') or fr['display_name']))
+
+
+def identity_helpers(franchises):
+    """Use the owner and name recorded that season, including for old trades."""
+    histories = {(str(h['season']), str(rid)): h for rid, fr in franchises.items()
+                 for h in fr['history']}
+    handles = {h['display_name']: h['manager'] for h in histories.values() if h.get('manager')}
+
+    def team_label(year, rid):
+        h = histories[(str(year), str(rid))]
+        return h.get('team_name') or h['display_name']
+
+    def manager_name(handle):
+        return handles.get(handle, handle)
+
+    return dict(team_label=team_label, manager_name=manager_name)

@@ -11,7 +11,7 @@
   {{ logo(fr, 36, base) }}
   <span>
     <a href="{{ base }}franchises/{{ row.roster_id }}.html">{{ row.team_name or row.display_name }}</a>
-    <span class="sub">{{ row.display_name }}</span>
+    <span class="sub">{{ manager_name(row.display_name) }}</span>
   </span>
 </span>
 {%- endmacro %}
@@ -27,7 +27,7 @@
       {% if side.roster_id %}
       <span class="team">{{ side.team_name or side.display_name }}</span>
       {% if side.is_bye %}<span class="bye-chip" title="This seed did not play in the first playoff round">First-round bye</span>{% endif %}
-      <span class="mgr">{{ side.display_name }}</span>
+      <span class="mgr">{{ manager_name(side.display_name) }}</span>
       {% else %}
       <span class="team">{{ side.from_label or 'TBD' }}</span>
       {% endif %}
