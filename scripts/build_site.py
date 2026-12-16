@@ -133,11 +133,18 @@ def scored_weeks(season):
     return out
 
 
+def display_case(value):
+    """Apply historical capitalization only to rendered labels."""
+    if isinstance(value, str) and 'amygedden' in value:
+        return re.sub(r'\bamygedden\b', 'Amygedden', value)
+    return value
+
+
 def build_search(ctx, franchise_list, seasons, champions, records, trades, drafts, h2h):
     """Static client-side search index. Compact keys: t=type, n=name, u=url, x=extra, k=keywords."""
     items = []
     def add(t, n, u, x="", k=""):
-        items.append({"t": t, "n": n, "u": u, **({"x": x} if x else {}), **({"k": k} if k else {})})
+        items.append({"t": t, "n": display_case(n), "u": u, **({"x": display_case(x)} if x else {}), **({"k": display_case(k)} if k else {})})
     add("Franchise", "Manager directory", "managers.html", "Current and former managers", "owners co-commissioners")
     add("Franchise", "Amy · amygedden", "franchises/4.html#name-history", "Former manager · 2023–2025")
     for fr in franchise_list:
@@ -204,7 +211,7 @@ from honours import read_season, summarize
 
 def main():
     base = base_path()
-    env = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=select_autoescape(["html"]))
+    env = Environment(finalize=display_case, loader=FileSystemLoader(TEMPLATES), autoescape=select_autoescape(["html"]))
     env.filters["public_notes"] = public_notes
     current = load_json(PUB / "current.json")
     enrich(current["standings"], current, PUB)

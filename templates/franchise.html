@@ -73,7 +73,7 @@
       <tbody>
       {% for h in fr.history %}
         <tr><td><a href="{{ base }}seasons/{{ h.season }}.html">{{ h.season }}</a></td>
-          <td>{% if h.team_name %}{{ h.team_name }}{% else %}<span class="name-fallback">{{ h.display_name }} (display name)</span>{% endif %}</td>
+          <td>{% if h.team_name %}{{ h.team_name }}{% else %}<span class="name-fallback">{{ h.display_name }}</span>{% endif %}</td>
           <td>{% if h.manager %}<strong>{{ h.manager }}</strong> · {% endif %}{{ h.display_name }}</td></tr>
       {% endfor %}
       </tbody>
