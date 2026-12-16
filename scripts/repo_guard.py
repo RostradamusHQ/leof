@@ -115,7 +115,11 @@ def main() -> int:
         if any(part in DISALLOWED_DIR_PARTS for part in r.split("/")) or r.startswith("assets/players/"):
             failures.append(f"disallowed directory: {r}")
         ext = Path(r).suffix.lower()
-        if ext not in ALLOWED_EXT and Path(r).name not in ALLOWED_NOEXT:
+        if r == "assets/chronicles/LOEF_2026_The_Reckoning_Modern_Edition.pdf":
+            import hashlib
+            if hashlib.sha256((ROOT / r).read_bytes()).hexdigest() != "8d0fa376b55ff6e7a380f0f44b2a8071bc55b83a1b958341b94b93e191ddf04d":
+                failures.append(f"unreviewed Chronicle PDF: {r}")
+        elif ext not in ALLOWED_EXT and Path(r).name not in ALLOWED_NOEXT:
             failures.append(f"file type not allowed: {r}")
 
     # 2. images
