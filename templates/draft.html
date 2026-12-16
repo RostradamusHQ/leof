@@ -6,6 +6,7 @@
 {{ prev_next((prev_draft ~ ' draft', base ~ 'drafts/' ~ prev_draft ~ '.html') if prev_draft else None, (next_draft ~ ' draft', base ~ 'drafts/' ~ next_draft ~ '.html') if next_draft else None, 'draft') }}
 <section class="section">
 <p class="lede">{{ draft.type | capitalize }} draft · {{ draft.rounds }} rounds{% if draft.start_local %} · started {{ draft.start_local }}{% endif %}. Column headings sort the board.</p>
+{% if steals %}<p><a href="#steals">See draft steals by places gained ↓</a></p>{% endif %}
 {% set poss = draft.picks | map(attribute='position') | select | unique | sort | list %}
 {% set frs = draft.picks | map(attribute='roster_id') | unique | sort | list %}
 <form class="filters" data-filter-target="#draft-board" hidden>
@@ -34,4 +35,14 @@
 </div>
 <p class="sec-link-row"><a href="{{ base }}seasons/{{ draft.season }}.html">{{ draft.season }} season</a> · <a href="{{ base }}drafts/index.html">All drafts</a></p>
 </section>
+{% if steals %}
+<section id="steals" class="section">
+<h2>Draft steals · {{ draft.season }}</h2>
+<p>Who beat their pick? Rank all {{ draft.picks|length }} selections by LOEF regular-season points scored in starting lineups since this draft, across all franchises. Subtract that rank from the pick number. Tied scores share a rank.</p>
+<p>Only positive gains with positive starter points appear. This measures production so far. Playing time, position and small samples matter.</p>
+<div class="table-wrap" tabindex="0"><table class="data sortable">
+<thead><tr><th>Player</th><th class="num">Gain</th><th class="num">Pick</th><th class="num">Rank</th><th class="num">Starts</th><th class="num">Points</th></tr></thead>
+<tbody>{% for p in steals %}<tr><td>{{ player_link(p.player_id, p.player_name, base, position=p.position) }}</td><td class="num" data-v="{{ p.gain }}">+{{ p.gain }}</td><td class="num">{{ p.pick_no }}</td><td class="num">{{ p.rank }}</td><td class="num">{{ p.starts }}</td><td class="num">{{ '%.2f'|format(p.points) }}</td></tr>{% endfor %}</tbody></table></div>
+</section>
+{% endif %}
 {% endblock %}

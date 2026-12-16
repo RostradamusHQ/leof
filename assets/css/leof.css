@@ -1137,3 +1137,11 @@ a.mcard-link .mc-score, a.mcard-link:hover .mc-score { text-decoration: none; }
   .lineup-pair .data th,.lineup-pair .data td {padding:.5rem .35rem}
   .archive-links a {font-size:.88rem}
 }
+
+@media (max-width: 640px) {
+  .quick-links { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); padding:.8rem; }
+  .quick-links a { display:grid; place-items:center; min-height:44px; padding:.3rem; text-align:center; font-size:clamp(.72rem,3.4vw,.95rem); }
+  .quick-links a:last-child:nth-child(odd) { grid-column:1/-1; }
+}
+#feedback-text { display:block; width:100%; margin:.75rem 0; padding:1rem; font:inherit; color:var(--ivory); background:var(--card-hi); border:1px solid var(--gold); border-radius:.6rem; }
+#copy-note { padding:.75rem 1rem; border-radius:2rem; background:var(--gold); color:#161320; font-weight:bold; cursor:pointer; }

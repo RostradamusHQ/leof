@@ -260,3 +260,21 @@
   });
   showTeam();
 })();
+
+(function () {
+  const button = document.getElementById('copy-note');
+  if (!button) return;
+  button.hidden = false;
+  button.addEventListener('click', async function () {
+    const note = document.getElementById('feedback-text');
+    const status = document.getElementById('copy-status');
+    try {
+      await navigator.clipboard.writeText(note.value);
+      status.textContent = 'Copied. Paste into a private Sleeper message.';
+    } catch {
+      note.focus();
+      note.select();
+      status.textContent = 'Message selected. Use Copy on your device.';
+    }
+  });
+})();
