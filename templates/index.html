@@ -34,6 +34,7 @@
   <a href="#champion">Defending champion</a>
   <a href="#franchises">Franchises</a>
   <a href="{{ base }}championships.html">Championship history</a>
+  <a href="{{ base }}feedback.html">Feedback &amp; logos</a>
 </nav>
 <section class="section tier-competitive" id="week">
   <div class="wrap">
@@ -55,7 +56,7 @@
   </div>
 </section>
 <section class="section tier-analytical" id="standings">
-  <div class="wrap grid-2">
+  <div class="wrap">
     <div>
       <p class="kicker">{{ current.season }} season</p>
       <h2>Standings</h2>
@@ -63,18 +64,7 @@
       {{ standings_table(current.standings, franchises, base, 6, None, True) }}
       <div class="warn" role="note"><div>Points for are official Sleeper roster totals. Three 2026 franchises’ weekly scores sum to slightly different figures; the official totals are used.</div></div>
     </div>
-    <div>
-      <p class="kicker">Playoff picture</p>
-      <h2>Field of six</h2>
-      <p><a href="{{ base }}seasons/{{ current.season }}.html#consolation">Consolation bracket and draft stakes →</a></p>
-      <div class="playoff-card">
-        <p class="provisional">Provisional pairings from Sleeper’s championship bracket. Results update after each round is scored.</p>
-        {% if bracket_preview %}
-          <p class="seed"><strong>Byes.</strong> {{ bracket_preview.byes | join('; ') }}</p>
-          <p class="seed"><strong>Opening round.</strong> {{ bracket_preview.round1 | join('; ') }}</p>
-        {% endif %}
-      </div>
-    </div>
+    <p class="archive-links"><a href="{{ base }}seasons/{{ current.season }}.html#bracket">Playoff bracket</a> <a href="{{ base }}seasons/{{ current.season }}.html#consolation">Consolation bracket and draft stakes</a></p>
   </div>
 </section>
 
@@ -158,7 +148,7 @@
   <div class="wrap">
     <p class="kicker">All-time</p>
     <h2>Records and franchise legacies</h2>
-    <p class="lede">Career figures below cover completed seasons (2023–2025) only. {{ current.season }} is still being played.</p>
+    <p class="lede">Single-season records below cover completed seasons (2023–2025) only. {{ current.season }} is still being played.</p>
     {% if records.single_season_most_wins %}
     <div class="grid-3">
       <div class="panel">

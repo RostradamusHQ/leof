@@ -4,6 +4,7 @@
 {% block body_class %}tier-competitive{% endblock %}
 {% block page %}
 <p><a href="{{ base }}managers.html">Manager directory and ownership history →</a></p>
+<p>Championships first, then regular-season win percentage and points for. <a href="{{ base }}feedback.html">Submit a logo for review →</a></p>
 <h2 class="sr-only">The twelve franchises</h2>
 <div class="legacy-grid franchise-grid">
 {% for fr in franchise_list %}
@@ -16,5 +17,5 @@
   </a>
 {% endfor %}
 </div>
-{% call method_note('About team names and logos') %}<p>Team names are the current Sleeper team names. Logos are each manager’s Sleeper team upload; a monogram stands in only where no original is on file.</p>{% endcall %}
+{% call method_note('About team names and logos') %}<p>Team names are the current Sleeper team names. Logos are reviewed by the commissioners. A monogram stands in only where no original is on file.</p>{% endcall %}
 {% endblock %}

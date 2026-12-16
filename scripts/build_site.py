@@ -215,7 +215,9 @@ def main():
     franchises = fr_map(branding)
     directory = attach_managers(franchises)
     env.globals.update(identity_helpers(franchises))
-    franchise_list = sorted(franchises.values(), key=lambda x: x["roster_id"])
+    from league_views import careers, opening_override, steals
+    records["career"] = careers(records["career"], current)
+    franchise_list = [franchises[r["roster_id"]] for r in records["career"]]
     h2h = load_json(PUB / "h2h.json")
     trades = load_json(PUB / "trades" / "all.json")
     drafts = []
@@ -296,6 +298,7 @@ def main():
 
     import hashlib
     ctx["update_id"] = hashlib.sha256((TEMPLATES / "updates.html").read_bytes()).hexdigest()[:12]
+    render("feedback.html", "feedback.html", page_title="Feedback and logos", lede="Send a note to Chad or Orien")
     render("updates.html", "updates.html", page_title="What’s New", lede="Website changes and new features")
     periods = [str(s["season"]) for s in reversed(seasons)] + ["all"]
     history = []
@@ -357,7 +360,7 @@ def main():
                prev_season=(str(seasons[idx - 1]["season"]) if idx > 0 else None),
                next_season=(str(seasons[idx + 1]["season"]) if idx + 1 < len(seasons) else None),
                latest_story=next((w for w in ((ctx["story_by_season"].get(sid) or {}).get("weeks") or []) if w["week"] == latest_wk), None),
-               page_title=f"{s['season']} season", lede=None, season=s, standings=st, pick_holders=holders, champion=ch, weekly=weekly,
+               page_title=f"{s['season']} season", lede=None, season=s, standings=st, custom_opening=opening_override(ch), pick_holders=holders, champion=ch, weekly=weekly,
                story=ctx["story_by_season"].get(str(s["season"])),
                outcomes=season_outcomes.get(str(s["season"])))
     # Week pages: one scoreboard page per scored week, with prev/next week navigation
@@ -457,7 +460,7 @@ def main():
     render("drafts.html", "drafts/index.html", page_title="Drafts", lede="Every Sleeper draft on file, with player names from the NFL player catalog.", drafts=drafts)
     for d in drafts:
         _di = drafts.index(d)
-        render("draft.html", f"drafts/{d['season']}.html", page_title=f"{d['season']} draft", lede=None, draft=d,
+        render("draft.html", f"drafts/{d['season']}.html", page_title=f"{d['season']} draft", lede=None, draft=d, steals=steals(d, PUB, current),
                prev_draft=(drafts[_di - 1]["season"] if _di > 0 else None), next_draft=(drafts[_di + 1]["season"] if _di + 1 < len(drafts) else None))
     render("trades.html", "trades.html", page_title="Completed trades", lede=None, trades=trades,
            trade_seasons=sorted({t["season"] for t in trades}, reverse=True))

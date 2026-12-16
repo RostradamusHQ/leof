@@ -1,11 +1,20 @@
 {% set games = champion.losers_bracket %}
-{% if games %}
+{% if games or custom_opening %}
 <section class="section tier-competitive" id="consolation">
   <p class="kicker">Postseason · {{ season.season }}</p>
   <h2>Consolation bracket</h2>
   {% if season.status != 'complete' %}
   <p>Consolation results affect draft lottery weighting. Later matchups may change with reseeding. Chad and Orien must both approve the draw after the playoffs.</p>
   {% endif %}
+  {% if custom_opening %}
+  <h3>LOEF opening round · Week 15</h3>
+  <p class="provisional">Sleeper currently lists different pairings. Confirm the matchups with the commissioners before kickoff. Results and later rounds are on hold here.</p>
+  {% for pair in [(4,1),(5,9)] %}
+  <p>{% for id in pair %}{% set team = standings|selectattr('roster_id','equalto',id)|first %}{% if not loop.first %} vs. {% endif %}<a href="{{ base }}franchises/{{ id }}.html">#{{ team.rank }} {{ team.team_name or team.display_name }}</a>{% endfor %}</p>
+  {% endfor %}
+  {% set field = [4,1,5,9,10,12] %}
+  {% set byes = standings|selectattr('roster_id','in',[10,12])|list %}
+  {% else %}
   {% for round, group in games|groupby('r') %}
   {% set known = group|selectattr('t1')|selectattr('t2')|list %}
   {% if known %}
@@ -20,6 +29,7 @@
   {% set played = opening|map(attribute='t1')|list + opening|map(attribute='t2')|list %}
   {% set field = games|map(attribute='t1')|list + games|map(attribute='t2')|list %}
   {% set byes = standings|selectattr('roster_id','in',field)|rejectattr('roster_id','in',played)|list %}
+  {% endif %}
   {% if byes %}<p><strong>First-round byes</strong> · {% for row in byes %}{{ row.team_name or row.display_name }}{% if not loop.last %} and {% endif %}{% endfor %}</p>{% endif %}
   {% if pick_holders and season.status != 'complete' %}
   <h3>Who holds the first-round picks?</h3>

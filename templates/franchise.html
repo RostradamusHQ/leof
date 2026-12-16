@@ -13,7 +13,7 @@
       <h1 class="page-title">{{ fr.team_name or fr.display_name }}</h1>
       <div class="hero-meta">
         <span><a href="{{ base }}managers.html">Manager</a> <strong>{{ fr.manager or fr.display_name }}</strong>{% if fr.manager %} · {{ fr.display_name }}{% endif %}{% if fr.commissioner %} · Co-commissioner{% endif %}</span>
-        {% if career %}<span>{{ career.seasons }} completed seasons</span>{% endif %}
+        {% if career %}<span>{{ career.seasons }} seasons</span>{% endif %}
         {% if fr.logo_source == 'temporary_original_emblem' %}<span>Temporary original emblem</span>{% elif fr.logo_temporary %}<span>Original crest not yet on file — monogram shown</span>{% endif %}
       </div>
       <p class="hero-meta"><span><span class="color-chip" style="background:{{ fr.primary }}"></span>{{ fr.primary }}</span> <span><span class="color-chip" style="background:{{ fr.accent }}"></span>{{ fr.accent }}</span> <span>{{ fr.color_name }}</span></p>
@@ -27,12 +27,12 @@
     <div class="stat-grid">
       {{ stat_card('Championships', career.titles, 'League titles (winners bracket)', 'gold' if career.titles else '', base ~ 'championships.html' if career.titles else '') }}
       {{ stat_card('Runner-up', career.runner_up, 'Lost the championship game', '') }}
-      {{ stat_card('Playoff appearances', career.playoff_apps, 'of ' ~ career.seasons ~ ' completed seasons', 'playoff') }}
-      {{ stat_card('Record', career.wins ~ '–' ~ career.losses ~ ('–' ~ career.ties if career.ties else ''), ('%.1f'|format(career.wins / games * 100) ~ '% wins') if games else '', 'win') }}
+      {{ stat_card('Playoff appearances', career.playoff_apps, 'of ' ~ career.seasons ~ ' seasons', 'playoff') }}
+      {{ stat_card('Record', career.wins ~ '–' ~ career.losses ~ ('–' ~ career.ties if career.ties else ''), ('%.1f'|format(career.pct * 100) ~ '% wins') if games else '', 'win') }}
       {{ stat_card('Points for', '{:,.0f}'.format(career.fpts), 'Official PF · ' ~ ('%.1f'|format(career.fpts / games)) ~ ' per game (calculated)' if games else '', '') }}
       {{ stat_card('Third place', career.third, '', '') }}
     </div>
-    <p class="caveat">Completed seasons only (2023–2025). The in-progress season is shown in the season cards below.</p>
+    <p class="caveat">Regular-season totals include {{ current.season }} through the latest refresh. Playoff games are excluded from W–L and points.</p>
   </section>
   {% endif %}
 
