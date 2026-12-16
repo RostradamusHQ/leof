@@ -78,3 +78,8 @@ assets/franchises/6/emblem-small.svg
 assets/franchises/6/logo-small.png
 assets/franchises/8/emblem-small.svg
 assets/franchises/8/logo-small.png
+
+# Commissioner-supplied 2026 Chronicle
+assets/chronicles/LOEF_2026_Chronicle_Page-1.webp
+assets/chronicles/LOEF_2026_Chronicle_Page-2.webp
+assets/chronicles/LOEF_2026_Chronicle_Page-3.webp

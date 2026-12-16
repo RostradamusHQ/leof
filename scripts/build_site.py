@@ -145,6 +145,7 @@ def build_search(ctx, franchise_list, seasons, champions, records, trades, draft
     items = []
     def add(t, n, u, x="", k=""):
         items.append({"t": t, "n": display_case(n), "u": u, **({"x": display_case(x)} if x else {}), **({"k": display_case(k)} if k else {})})
+    add("Page", "The Chronicles · The Reckoning of the Twelve Houses", "recaps.html", "2026 season review and playoff preview", "recap chronicle pdf")
     add("Franchise", "Manager directory", "managers.html", "Current and former managers", "owners co-commissioners")
     add("Franchise", "Amy · amygedden", "franchises/4.html#name-history", "Former manager · 2023–2025")
     for fr in franchise_list:
@@ -502,8 +503,8 @@ def main():
     }
     render("rules.html", "rules.html", page_title="Rules and settings", lede=None, settings=rules_settings)
     render("data.html", "data/index.html", page_title="Data & downloads", lede=None)
+    render("chronicle.html", "recaps.html", page_title="The Chronicles", lede=None)
     for title, dest, path in (
-        ("Weekly recaps", "recaps.html", "content/recaps.md"),
         ("Power rankings", "power-rankings.html", "content/power-rankings.md"),
         ("Announcements", "announcements.html", "content/announcements.md"),
     ):

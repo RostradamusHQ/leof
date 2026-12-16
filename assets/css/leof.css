@@ -1145,3 +1145,7 @@ a.mcard-link .mc-score, a.mcard-link:hover .mc-score { text-decoration: none; }
 }
 #feedback-text { display:block; width:100%; margin:.75rem 0; padding:1rem; font:inherit; color:var(--ivory); background:var(--card-hi); border:1px solid var(--gold); border-radius:.6rem; }
 #copy-note { padding:.75rem 1rem; border-radius:2rem; background:var(--gold); color:#161320; font-weight:bold; cursor:pointer; }
+
+.chronicle { max-width: 56rem; margin: 0 auto 3rem; text-align: center; }
+.chronicle .folio { display: block; margin: 1.4rem auto; scroll-margin-top: 6rem; cursor: zoom-in; }
+.chronicle .folio img { display: block; width: 100%; height: auto; box-shadow: 0 8px 24px #0005; }

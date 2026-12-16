@@ -5,6 +5,7 @@
 {% block crumbs %}{{ crumbs([('Home', base ~ 'index.html'), ('Seasons', base ~ 'seasons/index.html'), (season.season ~ ' season', None)]) }}{% endblock %}
 {% block page %}
 {{ prev_next((prev_season ~ ' season', base ~ 'seasons/' ~ prev_season ~ '.html') if prev_season else None, (next_season ~ ' season', base ~ 'seasons/' ~ next_season ~ '.html') if next_season else None, 'season') }}
+{% if season.season|string == '2026' %}<p><a href="{{ base }}recaps.html">Read the 2026 Chronicle →</a></p>{% endif %}
 <div class="page-top tier-ceremonial-lite">
   {% if champion and champion.status == 'complete' %}
   <p>{{ chip('champ', season.season ~ ' champion') }}

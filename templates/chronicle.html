@@ -1,0 +1,21 @@
+{% extends "page.html" %}
+{% block page %}
+{% set folder = base ~ 'assets/chronicles/' %}
+{% set pdf = folder ~ 'LOEF_2026_The_Reckoning_Modern_Edition.pdf' %}
+<article class="chronicle">
+  <p class="kicker">December 15, 2026 · Playoff preview</p>
+  <h2>The Reckoning of the Twelve Houses</h2>
+  <nav class="archive-links" aria-label="Chronicle pages">
+    <a href="#campaign">I · Season review</a>
+    <a href="#houses">II · Standings</a>
+    <a href="#siege">III · Playoffs</a>
+  </nav>
+  <p><a href="{{ pdf }}">Open PDF</a> · <a href="{{ pdf }}" download>Download PDF (2 MB)</a></p>
+  <p class="caveat">Tap a page to open it at full size.</p>
+  {% for anchor, title in [('campaign','The 2026 season in review'),('houses','The Roll of the Twelve Houses · Final standings'),('siege','The Siege for the Crown · Playoff preview and trades')] %}
+  {% set src = folder ~ 'LOEF_2026_Chronicle_Page-' ~ loop.index ~ '.webp' %}
+  <a class="folio" id="{{ anchor }}" href="{{ src }}"><img src="{{ src }}" width="1530" height="1980" alt="Page {{ loop.index }} of 3 · {{ title }}. Open full size." {% if not loop.first %}loading="lazy"{% endif %}></a>
+  {% endfor %}
+  <p><a href="#campaign">Back to page I</a> · <a href="{{ base }}seasons/2026.html">2026 season archive</a></p>
+</article>
+{% endblock %}
