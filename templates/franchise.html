@@ -12,7 +12,7 @@
       <p class="kicker">Franchise {{ fr.roster_id }}</p>
       <h1 class="page-title">{{ fr.team_name or fr.display_name }}</h1>
       <div class="hero-meta">
-        <span>Manager <strong>{{ fr.display_name }}</strong></span>
+        <span><a href="{{ base }}managers.html">Manager</a> <strong>{{ fr.manager or fr.display_name }}</strong>{% if fr.manager %} · {{ fr.display_name }}{% endif %}{% if fr.commissioner %} · Co-commissioner{% endif %}</span>
         {% if career %}<span>{{ career.seasons }} completed seasons</span>{% endif %}
         {% if fr.logo_source == 'temporary_original_emblem' %}<span>Temporary original emblem</span>{% elif fr.logo_temporary %}<span>Original crest not yet on file — monogram shown</span>{% endif %}
       </div>
@@ -66,7 +66,7 @@
   </section>
 
   <section class="section tier-analytical" id="name-history">
-    <h2>Name history</h2>
+    <h2>Name history and managers</h2>
     <p class="lede">Team name as recorded in Sleeper’s users file for each season. Games, draft picks and trades on the site use the name from their own season. Where no team name was set, the manager’s display name is shown.</p>
     <table class="data name-history">
       <thead><tr><th>Season</th><th>Team name that season</th><th>Manager</th></tr></thead>
@@ -74,7 +74,7 @@
       {% for h in fr.history %}
         <tr><td><a href="{{ base }}seasons/{{ h.season }}.html">{{ h.season }}</a></td>
           <td>{% if h.team_name %}{{ h.team_name }}{% else %}<span class="name-fallback">{{ h.display_name }} (display name)</span>{% endif %}</td>
-          <td>{{ h.display_name }}</td></tr>
+          <td>{% if h.manager %}<strong>{{ h.manager }}</strong> · {% endif %}{{ h.display_name }}</td></tr>
       {% endfor %}
       </tbody>
     </table>

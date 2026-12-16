@@ -1112,3 +1112,10 @@ a.mcard-link .mc-score, a.mcard-link:hover .mc-score { text-decoration: none; }
   .hon-team summary{gap:.4rem;font-size:.9rem}
   #podiums th:first-child,#podiums td:first-child,#median-table th:first-child,#median-table td:first-child{position:sticky;left:0;background:var(--surface);max-width:8rem;white-space:normal;z-index:1}
 }
+.manager-list {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:.85rem;margin:1.5rem 0}
+.manager-list .legacy {display:flex;align-items:center;gap:1rem;padding:1.1rem;overflow-wrap:anywhere}
+.manager-list img {flex:none}
+.manager-list strong,.manager-list span,.manager-list small {display:block}
+.manager-list strong {font-size:1.2rem;color:var(--gold-hi)}
+.manager-list small {color:var(--text-3);margin-top:.2rem}
+.manager-list .role {color:var(--text-2);font-weight:600}

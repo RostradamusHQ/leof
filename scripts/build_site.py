@@ -138,12 +138,18 @@ def build_search(ctx, franchise_list, seasons, champions, records, trades, draft
     items = []
     def add(t, n, u, x="", k=""):
         items.append({"t": t, "n": n, "u": u, **({"x": x} if x else {}), **({"k": k} if k else {})})
+    add("Franchise", "Manager directory", "managers.html", "Current and former managers", "owners co-commissioners")
+    add("Franchise", "Amy · amygedden", "franchises/4.html#name-history", "Former manager · 2023–2025")
     for fr in franchise_list:
         names = {fr.get("team_name") or "", fr.get("display_name") or ""}
         names |= {h.get("team_name") or "" for h in fr.get("history") or []}
         names |= {h.get("display_name") or "" for h in fr.get("history") or []}
+        if fr.get("manager"):
+            label = fr.get("team_name") or fr["display_name"]
+            add("Franchise", f"{fr['manager']} · {label}", f"franchises/{fr['roster_id']}.html#name-history",
+                "Manager · " + fr["display_name"])
         names.discard("")
-        add("Franchise", fr.get("team_name") or fr["display_name"], f"franchises/{fr['roster_id']}.html", f"Manager {fr['display_name']}", " ".join(sorted(names)))
+        add("Franchise", fr.get("team_name") or fr["display_name"], f"franchises/{fr['roster_id']}.html", f"Manager {fr.get('manager') or fr['display_name']}", " ".join(sorted(names)))
     for c in champions:
         if c.get("status") == "complete" and c.get("champion"):
             ch = c["champion"]
@@ -192,6 +198,7 @@ def build_search(ctx, franchise_list, seasons, champions, records, trades, draft
     return len(items), len(raw.encode("utf-8"))
 
 
+from managers import attach_managers
 from opposition import enrich
 from honours import read_season, summarize
 
@@ -206,6 +213,7 @@ def main():
     records = load_json(PUB / "records.json")
     branding = load_json(BRAND)
     franchises = fr_map(branding)
+    directory = attach_managers(franchises)
     franchise_list = sorted(franchises.values(), key=lambda x: x["roster_id"])
     h2h = load_json(PUB / "h2h.json")
     trades = load_json(PUB / "trades" / "all.json")
@@ -367,6 +375,8 @@ def main():
                    is_current=bool(in_season and sid == str(current["season"])),
                    prev_week=(wlist[i - 1] if i > 0 else None), next_week=(wlist[i + 1] if i + 1 < len(wlist) else None),
                    all_weeks=wlist)
+    render("managers.html", "managers.html", page_title="Manager directory",
+           lede="The Extraordinary Gentlemen", directory=directory)
     render("franchises.html", "franchises/index.html", page_title="Franchises",
            lede="Twelve franchises, tracked by a stable roster ID across seasons.")
 

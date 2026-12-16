@@ -1,0 +1,26 @@
+{% extends "page.html" %}
+{% from "macros.html" import logo %}
+{% block page %}
+<p class="kicker">Co-commissioners · Chad and Orien</p>
+<p>Choose a team to see who managed it each season and what it was called.</p>
+<div class="manager-list">
+{% for fr in directory %}
+<a class="legacy" href="{{ base }}franchises/{{ fr.roster_id }}.html#name-history">
+  {{ logo(fr,48,base) }}
+  <span><strong>{{ fr.manager or fr.display_name }}</strong>
+  <span>{{ fr.team_name or fr.display_name }}</span>
+  {% if fr.team_name and fr.team_name != fr.display_name %}<small>{{ fr.display_name }}</small>{% endif %}
+  {% if fr.commissioner %}<small class="role">Co-commissioner</small>{% endif %}</span>
+</a>
+{% endfor %}
+</div>
+<section class="section">
+<h2>Former managers</h2>
+{% for fr in directory %}
+{% for h in fr.history if h.manager == 'Amy' and h.season|string == '2025' %}
+<p><a href="{{ base }}franchises/{{ fr.roster_id }}.html#name-history">Amy · {{ h.display_name }}</a> managed franchise {{ fr.roster_id }} from 2023 through 2025. Nate took over in 2026 as Natrix Reloaded.</p>
+{% endfor %}
+{% endfor %}
+<p>Franchise records follow the same roster across seasons. Each season keeps its own team name and manager.</p>
+</section>
+{% endblock %}
