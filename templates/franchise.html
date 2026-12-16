@@ -9,7 +9,7 @@
   <div class="franchise-hero">
     {{ logo(fr, 180, base) }}
     <div>
-      <p class="kicker">Franchise {{ fr.roster_id }}</p>
+      <p class="kicker">Franchise history</p>
       <h1 class="page-title">{{ fr.team_name or fr.display_name }}</h1>
       <div class="hero-meta">
         <span><a href="{{ base }}managers.html">Manager</a> <strong>{{ fr.manager or fr.display_name }}</strong>{% if fr.manager %} · {{ fr.display_name }}{% endif %}{% if fr.commissioner %} · Co-commissioner{% endif %}</span>

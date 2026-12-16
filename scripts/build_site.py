@@ -96,7 +96,7 @@ def bracket_preview(champions, franchises, standings):
     names = {r["roster_id"]: (r.get("team_name") or r.get("display_name")) for r in standings}
     for g in current.get("winners_bracket") or []:
         if g.get("r") == 2 and g.get("t1") and not g.get("t2"):
-            byes.append(f"{names.get(g['t1'], 'Franchise '+str(g['t1']))} (roster {g['t1']})")
+            byes.append(names[g['t1']])
         if g.get("r") == 1 and g.get("t1") and g.get("t2"):
             round1.append(
                 f"{names.get(g['t1'], g['t1'])} vs {names.get(g['t2'], g['t2'])}"
@@ -198,7 +198,7 @@ def build_search(ctx, franchise_list, seasons, champions, records, trades, draft
     return len(items), len(raw.encode("utf-8"))
 
 
-from managers import attach_managers
+from managers import attach_managers, identity_helpers
 from opposition import enrich
 from honours import read_season, summarize
 
@@ -214,6 +214,7 @@ def main():
     branding = load_json(BRAND)
     franchises = fr_map(branding)
     directory = attach_managers(franchises)
+    env.globals.update(identity_helpers(franchises))
     franchise_list = sorted(franchises.values(), key=lambda x: x["roster_id"])
     h2h = load_json(PUB / "h2h.json")
     trades = load_json(PUB / "trades" / "all.json")
@@ -378,7 +379,7 @@ def main():
     render("managers.html", "managers.html", page_title="Manager directory",
            lede="The Extraordinary Gentlemen", directory=directory)
     render("franchises.html", "franchises/index.html", page_title="Franchises",
-           lede="Twelve franchises, tracked by a stable roster ID across seasons.")
+           lede="Follow each franchise through team names, ownership changes and championships.")
 
     career = {r["roster_id"]: r for r in records.get("career") or []}
     # draft picks by roster

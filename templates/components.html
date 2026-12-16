@@ -102,7 +102,7 @@
 {% macro match_card(g, franchises, base, tag='') -%}
 {%- set fa = franchises[g.roster_a] -%}{%- set fb = franchises[g.roster_b] -%}
 {%- set na = g.team_a or fa.team_name or fa.display_name -%}{%- set nb = g.team_b or fb.team_name or fb.display_name -%}
-{%- set ma = g.display_a or fa.display_name -%}{%- set mb = g.display_b or fb.display_name -%}
+{%- set ma = manager_name(g.display_a or fa.display_name) -%}{%- set mb = manager_name(g.display_b or fb.display_name) -%}
 {%- set played = g.winner or g.points_a or g.points_b -%}
 {%- set margin = (g.points_a - g.points_b)|abs -%}
 {%- set wa = played and g.points_a > g.points_b -%}{%- set wb = played and g.points_b > g.points_a -%}
@@ -195,12 +195,12 @@
   {%- for p in t.parties %}
     {%- if not loop.first %}<span class="t-swap" aria-hidden="true">⇄</span>{% endif %}
     <div class="t-side">
-      <p class="t-team"><a href="{{ base }}franchises/{{ p.roster_id }}.html">{{ logo(franchises[p.roster_id], 40, base) }}<span class="t-name">{{ p.team_name or p.display_name }}</span></a>{% if p.display_name|lower != (p.team_name or p.display_name)|lower %}<span class="t-mgr">{{ p.display_name }}</span>{% endif %}</p>
+      <p class="t-team"><a href="{{ base }}franchises/{{ p.roster_id }}.html">{{ logo(franchises[p.roster_id], 40, base) }}<span class="t-name">{{ p.team_name or p.display_name }}</span></a>{% if manager_name(p.display_name)|lower != (p.team_name or p.display_name)|lower %}<span class="t-mgr">{{ manager_name(p.display_name) }}</span>{% endif %}</p>
       <p class="t-label">Receives</p>
       <ul class="t-assets">
       {%- for a in t.assets %}{% if a.to_roster_id == p.roster_id or a.receiver == p.roster_id %}
         {%- if a.kind == 'player' %}<li class="t-player">{{ player_link(a.player_id, a.player_name, base, position=a.position) }}{% if a.position %} <span class="pos">{{ a.position }}</span>{% endif %}</li>
-        {%- elif a.kind == 'draft_pick' %}<li class="t-pick">{{ a.season }} round {{ a.round }} pick{% if a.original_roster_id and a.original_roster_id != a.from_roster_id %} <small>(originally {{ franchises[a.original_roster_id].team_name or franchises[a.original_roster_id].display_name }}’s)</small>{% endif %}</li>
+        {%- elif a.kind == 'draft_pick' %}<li class="t-pick">{{ a.season }} round {{ a.round }} pick{% if a.original_roster_id and a.original_roster_id != a.from_roster_id %} <small>(originally {{ team_label(t.season, a.original_roster_id) }}’s)</small>{% endif %}</li>
         {%- elif a.kind == 'faab' %}<li class="t-faab">{% if a.amount is not none %}${{ a.amount }} {% endif %}FAAB</li>
         {%- endif %}
       {%- endif %}{% endfor %}
